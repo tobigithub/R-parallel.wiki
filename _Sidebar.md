@@ -1,1 +1,0 @@
-R parallel package installations under Windows
