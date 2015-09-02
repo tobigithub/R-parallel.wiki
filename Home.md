@@ -3,6 +3,7 @@ The use of parallelism in R is imminent and urgent, for many years R coders have
 
 *  R-parallel [Setups] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Setups)
 *  R-parallel [Benchmarks] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Benchmarks)
+*  R-parallel [Errors] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Errors)
 *  R-parallel Links and blogs ()
 *  R-parallel [Books] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Books)
 
