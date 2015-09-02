@@ -1,4 +1,4 @@
-This is a loose collection of multiple R packages and potential solutions
+This is a loose collection of errors thrown from multiple R packages and potential solutions
 
 ### RMPI
 ````
