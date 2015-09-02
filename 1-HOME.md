@@ -1,3 +1,4 @@
+## HOME of the R parallel WIKI!
 The use of parallelism in R is imminent and urgent, for many years R coders have ignored parallelism and slowed down the deployment of fast R code. This also lead to a number (plethora) of parallel packages, which are in many cases incompatible with certain operating systems or R versios, stop functioning after R upgrades, refuse to be installed and simply do not work. This gist will address a few issues of the tremendous speed-up of slow R code when using multiple CPUs or threads.
 
 *  R-parallel [Setups] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Setups)
