@@ -1,0 +1,6 @@
+* [Parallel R] (http://proquest.safaribooksonline.com/book/programming/r/9781449317850)
+* [] ()
+* [] ()
+* [] ()
+* [] () 
+* [] ()
