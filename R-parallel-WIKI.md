@@ -1,2 +1,1 @@
-######### Welcome to the R-parallel wiki!
-----
+R parallelism aspects
