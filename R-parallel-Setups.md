@@ -1,10 +1,9 @@
 To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
 ```R
-    library(caret)
-    library(rpart)              # CART algorithm for decision trees
-    library(partykit)           # Plotting trees
+library(caret)
+library(rpart)              # CART algorithm for decision trees
+library(partykit)           # Plotting trees
  
-
 data(segmentationData)      # Load the segmentation data set
 dim(segmentationData)
 #
