@@ -1,6 +1,6 @@
 This is a loose collection of multiple R packages and potential solutions
 
-RMPI
+### RMPI
 ````
 Error in mpi.comm.spawn(slave = mpitask, slavearg = args, nslaves = count,  : 
   Other MPI error, error stack:
