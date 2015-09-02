@@ -3,13 +3,10 @@ To create a paragraph, simply create a block of text that is not separated by on
     library(caret)
     library(rpart)              # CART algorithm for decision trees
     library(partykit)           # Plotting trees
-library(gbm)                  # Boosting algorithms
-library(doParallel)     # parallel processing
-library(pROC)                 # plot the ROC curve
-library(corrplot)           # plot correlations
+ 
 
-data(segmentationData)      # Load the segmentation data set
-dim(segmentationData)
+   data(segmentationData)      # Load the segmentation data set
+   dim(segmentationData)
 #
 trainIndex <- createDataPartition(segmentationData$Case,p=.5,list=FALSE)
 trainData <- segmentationData[trainIndex,]
