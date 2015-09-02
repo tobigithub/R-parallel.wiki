@@ -1,6 +1,6 @@
 Welcome to the R-parallel wiki!
 
-*  Setups
-*  Benchmarks
-*  Links and blogs
-*  Books
+*  R-parallel Setups
+*  R-parallel Benchmarks
+*  R-parallel Links and blogs
+*  R-parallel Books
