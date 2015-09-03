@@ -21,5 +21,6 @@ The **24,000 samples** were **processed in 8 hours**, hence the processing speed
 The below CPU screenshot memory requirement is somewhat misleading, only 4 Gbyte RAM were used by XCMS and parallel threads which are in fact spawned RScript.exe files (and their Windows conhost.exe helpers). 
 ![](https://cloud.githubusercontent.com/assets/2569565/9665273/06a5db02-5224-11e5-99f5-37422101aac6.png)
 
-***Source code***: [XCMS-TK-demo-snow-cluster.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster.R)
+**Source code**: [XCMS-TK-demo-snow-cluster.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster.R)
+
 ----
