@@ -1,6 +1,6 @@
 ## XCMS with 24,000 samples on 32 threads
 
-The [xcms package] (https://bioconductor.org/packages/release/bioc/html/xcms.html) is used in life sciences for alignment of LC-MS and GC-MS datasets. XCMS is using the snow library under Windows and RMPI LINUX. The peak finding algorithm distributes the tasks to all available processors and then collects the data for final alignment.
+The [xcms package] (https://bioconductor.org/packages/release/bioc/html/xcms.html) is used in life sciences for alignment of LC-MS and GC-MS datasets. XCMS is using the snow library under Windows and RMPI LINUX. The peak finding algorithm distributes the tasks to all available processors and then collects the data for final alignment. For this example the 12 faahKO samples were simply replicated (copied).
 
 ![](https://cloud.githubusercontent.com/assets/2569565/9664762/cae69078-5220-11e5-9fe4-674b76b06258.PNG)
 
@@ -15,7 +15,7 @@ Subsequent xcms routines processes are not parallelized. The memory requirement 
 user   	  system  elapsed [s]
 25672.34  2135.20 31232.23 
 ````
-The processing speed is surprisingly around 1.3 second per sample, hence **24,000 samples** (copys of the faahKO dataset) were **processed in 8 hours**. The final xcms processing time for 24,000 samples or system time of 31232.23 seconds equals 8 hours 40 minutes 32.23 seconds. There was no file system bottleneck, all 32 threads were processing at 100%, disk system was a SSD RAID system with 4 SSDs.
+The processing speed is surprisingly around 1.3 second per sample, hence **24,000 samples** were **processed in 8 hours**. The final xcms processing time for 24,000 samples or system time of 31232.23 seconds equals 8 hours 40 minutes 32.23 seconds. There was no file system bottleneck, all 32 threads were processing at 100%, disk system was a SSD RAID system with 4 SSDs.
 
 ![](https://cloud.githubusercontent.com/assets/2569565/9664792/f5c95514-5220-11e5-96d8-1923d1a26ec3.png)
 ----
