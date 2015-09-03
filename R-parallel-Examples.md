@@ -17,4 +17,4 @@ user   	  system  elapsed [s]
 ````
 The processing speed is surprisingly around 1.3 second per sample, hence 24,000 samples (copys of the faahKO dataset) were processed in 8 hours. The final xcms processing time for 24,000 samples or system time of 31232.23 seconds equals 8 hours 40 minutes 32.23 seconds.
 
-![]https://cloud.githubusercontent.com/assets/2569565/9664792/f5c95514-5220-11e5-96d8-1923d1a26ec3.png
+![](https://cloud.githubusercontent.com/assets/2569565/9664792/f5c95514-5220-11e5-96d8-1923d1a26ec3.png)
