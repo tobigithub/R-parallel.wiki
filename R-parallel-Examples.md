@@ -8,7 +8,7 @@ The [xcms package] (https://bioconductor.org/packages/release/bioc/html/xcms.htm
  ### finds peaks in NetCDF, use number of slaves to distribute
      xset <- xcmsSet(nSlaves=myCPUs)
 ````
-Subsequent xcms routines processes are not parallelized. The memory requirement is 120 MByte per thread, so for 32 threads around 4 Gbyte which is very convenient for small datafiles, however larger files will require more. 
+Subsequent xcms routines processes are not fully parallelized. The memory requirement is 120 MByte per thread, so for 32 threads around 4 Gbyte which is very convenient for small datafiles, however larger files will require more. 
 
 ![](https://cloud.githubusercontent.com/assets/2569565/9664792/f5c95514-5220-11e5-96d8-1923d1a26ec3.png)
 
