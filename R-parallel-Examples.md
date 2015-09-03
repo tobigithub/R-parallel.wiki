@@ -16,7 +16,11 @@ Subsequent xcms routines processes are not fully parallelized. The **memory requ
 user   	  system  elapsed [s]
 25672.34  2135.20 31232.23 
 ````
-The **24,000 samples** were **processed in 8 hours**, hence the processing speed is surprisingly around 1.3 second per sample. This is due to the case that the LC-MS data files only contain a subset of scans and are quite small. The final xcms processing time for 24,000 samples or system time of 31232.23 seconds equals 8 hours 40 minutes 32.23 seconds. There was no file system bottleneck, all 32 threads were processing at 100%, disk system was a SSD RAID system with 4 SSDs. The final result file could not be loaded into EXCEL or OpenOffice, both of them have a column limit of 16k, however Dell Statistica was able to open the file myAlign.tsv (375x24879 matrix) with a small filesize of 144 MByte.
+The **24,000 samples** were **processed in 8 hours**, hence the processing speed is surprisingly around 1.3 second per sample. This is due to the case that the LC-MS data files only contain a subset of scans and are quite small. 
+
+Here for additional benchmark reasons the somewhat more recent [mtbls2] (https://github.com/sneumann/mtbls2) package can be used. These are 20 minute LC-MS runs obtained on a QTOF instrument [info here] (http://www.ebi.ac.uk/metabolights/MTBLS2). The however memory requirement is still 8 Gbyte for 32 threads and 
+
+The final xcms processing time for 24,000 samples or system time of 31232.23 seconds equals 8 hours 40 minutes 32.23 seconds. There was no file system bottleneck, all 32 threads were processing at 100%, disk system was a SSD RAID system with 4 SSDs. The final result file could not be loaded into EXCEL or OpenOffice, both of them have a column limit of 16k, however Dell Statistica was able to open the file myAlign.tsv (375x24879 matrix) with a small filesize of 144 MByte.
 
 The below CPU screenshot memory requirement is somewhat misleading, only 4 Gbyte RAM were used by XCMS and parallel threads which are in fact spawned RScript.exe files (and their Windows conhost.exe helpers). 
 ![](https://cloud.githubusercontent.com/assets/2569565/9665273/06a5db02-5224-11e5-99f5-37422101aac6.png)
