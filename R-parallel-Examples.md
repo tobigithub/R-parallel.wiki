@@ -6,7 +6,7 @@ The [xcms package] (https://bioconductor.org/packages/release/bioc/html/xcms.htm
 
 ````
  ### finds peaks in NetCDF, use number of slaves to distribute
-    xset <- xcmsSet(nSlaves=myCPUs)
+     xset <- xcmsSet(nSlaves=myCPUs)
 ````
 Subsequent xcms routines processes are not parallelized. **Memory requirement** is 120 MByte per thread, so for 32 threads around 4 Gbyte which is very convenient for small datafiles, however larger files will require more. The processing speed is surprisingly around 1.3 second per sample, hence 24,000 samples (copys of the faahKO dataset) were processed in 8 hours. 
 
