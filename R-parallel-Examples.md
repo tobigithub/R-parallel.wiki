@@ -17,4 +17,3 @@ user   	  system  elapsed [s]
 ````
 
 The final xcms processing time for 24,000 samples or system time of 31232.23 seconds equals 8 hours 40 minutes 32.23 seconds.
----
