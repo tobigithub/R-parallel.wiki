@@ -1,8 +1,8 @@
-* [A brief foray into parallel processing with R]
+* [A brief foray into parallel processing with R] - BlogPost
 (https://beckmw.wordpress.com/2014/01/21/a-brief-foray-into-parallel-processing-with-r/)
 
-* [A Survey of R Software for Parallel Computing] - Esam Mahdi
-(http://pubs.sciepub.com/ajams/2/4/9/)
+* [A Survey of R Software for Parallel Computing] (http://pubs.sciepub.com/ajams/2/4/9/) - Esam Mahdi
+
 
 * []
 ()
