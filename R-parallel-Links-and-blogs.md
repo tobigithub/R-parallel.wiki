@@ -4,11 +4,8 @@
 * [A Survey of R Software for Parallel Computing] (http://pubs.sciepub.com/ajams/2/4/9/) - Esam Mahdi
 
 
-* [High Performance Computing with R] (https://cran.r-project.org/web/views/HighPerformanceComputing.html) - An overview of different R packages 
-
+* [High Performance Computing with R] (https://cran.r-project.org/web/views/HighPerformanceComputing.html) - An overview of different R packages and explicit parallelism, implicit parallelism, grid computing, MapReduce and HaDOOP and applications. 
 
 * [RevolutionAnalytics MKL Engine] (http://www.r-bloggers.com/how-the-mkl-speeds-up-revolution-r-open/)
 
-
-* []
-()
+* [Parallel computing in R](http://www.r-bloggers.com/parallel-computing-in-r/) - a comparison of snow, mclapply, snowfall and parLapply.
