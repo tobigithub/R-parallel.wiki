@@ -4,11 +4,11 @@
 * [A Survey of R Software for Parallel Computing] (http://pubs.sciepub.com/ajams/2/4/9/) - Esam Mahdi
 
 
-* []
-()
+* [High Performance Computing with R] (https://cran.r-project.org/web/views/HighPerformanceComputing.html) - An overview of different R packages 
 
-* []
-()
+
+* [RevolutionAnalytics MKL Engine] (http://www.r-bloggers.com/how-the-mkl-speeds-up-revolution-r-open/)
+
 
 * []
 ()
