@@ -13,11 +13,13 @@ The **memory requirement** is 120 MByte per thread, so for 32 threads **around 4
 
 ![](https://cloud.githubusercontent.com/assets/2569565/9664792/f5c95514-5220-11e5-96d8-1923d1a26ec3.png)
 
+
+The **24,000 samples** were **processed in 8 hours**, hence the processing speed is surprisingly around 1.3 second per sample. This is due to the case that the LC-MS data files only contain a subset of scans and are quite small. 
+
 ````
 user   	  system  elapsed [s]
 25672.34  2135.20 31232.23 
 ````
-The **24,000 samples** were **processed in 8 hours**, hence the processing speed is surprisingly around 1.3 second per sample. This is due to the case that the LC-MS data files only contain a subset of scans and are quite small. 
 
 Here for additional benchmark reasons the somewhat more recent [mtbls2] (https://github.com/sneumann/mtbls2) package can be used. These are 20 minute LC-MS runs obtained on a [QTOF instrument] http://www.ebi.ac.uk/metabolights/MTBLS2). Using a replicate number of 400 samples, the memory requirement has grown to 8 Gbyte for 32 threads and processing time slightly increases to 2.5 seconds per sample. There are many more settings possible such as deisotoping and other deconvolution methods, however the power of parallelism is shown quite beautifully. The IPO package can be used to optimize XCMS parameters. Metabonexus can be utilized for preconfigured XCMS settings.
 
