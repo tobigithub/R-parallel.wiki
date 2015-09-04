@@ -6,5 +6,5 @@ The use of parallelism in R is imminent and urgent, for many years R coders have
 *  R-parallel [Examples] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Examples)
 *  R-parallel [Errors] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Errors)
 *  R-parallel [Links and blogs] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Links-and-blogs)
-*  R-parallel [Books] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Books)
+
 
