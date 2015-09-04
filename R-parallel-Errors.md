@@ -14,7 +14,7 @@ In special case of xcms, uninstall Rmpi and snow will be used.
 ---
 
 ### SNOW
-This happens when snow is invoked by xcms with 128 threads under WIndows. Error output is different from R to R version (funny).
+This happens when snow is invoked by xcms with 128 threads under WIndows. Error output is different from R to R version.. [XCMS library](https://github.com/sneumann/xcms/blob/master/R/MPI.R)
 ````
 Starting snow cluster with 128 local sockets.
 Error in file(con, "w") : all connections are in use
