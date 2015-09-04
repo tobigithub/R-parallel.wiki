@@ -13,3 +13,14 @@ In special case of xcms, uninstall Rmpi and snow will be used.
 
 ---
 
+### SNOW
+This happens when snow is invoked by xcms with 128 threads under WIndows. Error output is different from R to R version (funny).
+````
+Starting snow cluster with 128 local sockets.
+Error in file(con, "w") : all connections are in use
+Timing stopped at: 1.47 0.35 69.5 
+>   sessionInfo()
+Error in gzfile(file, "rb") : all connections are in use
+
+````
+**Solution:** None, its not a Windows threading limitation, not a memory limitation.
