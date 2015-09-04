@@ -1,4 +1,4 @@
-* **Parallel R** - A book by: Q. Ethan McCallum; Stephen Weston, Publisher: O'Reilly Media, Inc., Pub. Date: 2011
+* **[Parallel R](http://proquest.safaribooksonline.com/book/programming/r/9781449317850)** - A book by: Q. Ethan McCallum; Stephen Weston, Publisher: O'Reilly Media, Inc., Pub. Date: 2011
 
 
 * [A brief foray into parallel processing with R] 
