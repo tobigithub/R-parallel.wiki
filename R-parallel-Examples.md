@@ -29,6 +29,18 @@ The below CPU screenshot memory requirement is somewhat misleading, only 4 Gbyte
 
 ![](https://cloud.githubusercontent.com/assets/2569565/9665273/06a5db02-5224-11e5-99f5-37422101aac6.png)
 
+Interestining, when calculating the performance or efficiency only of the peak finding algorithm (xcmsSet) we can come to the conclusion that the efficiency when using xcmsSet(nCPUs) with the snow library equals **xcms-speed = nCPU/2**, hence with 16 CPUS a maximum 8-fold speedup can be observed, with 8 CPUs a maximum 4-fold speedup can be obtained. 
+
+![](https://cloud.githubusercontent.com/assets/2569565/9700619/1b767032-53be-11e5-94ab-c44e8ebfb8ba.png)
+
+The above picture was obtained by using only 200 samples and only benchmarking the peak finding section.
+
+````
+     ### finds peaks in NetCDF, use number of slaves to distribute
+    xset <- xcmsSet(nSlaves=myCPUs)
+````    
+
+
 
 * [snow] (https://cran.r-project.org/web/packages/snow/) and [xcms] (https://bioconductor.org/packages/release/bioc/html/xcms.html) - the packages used here
 * [IPO] (https://github.com/glibiseller/IPO) - for using design of experiment to optimize XCMS parameters
