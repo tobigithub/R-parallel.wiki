@@ -53,7 +53,10 @@ Because the Dual socket Intel Xeon E5-2687W (3.1 GHz) workstation (16 CPUs, 32 t
 | 64      | 73.1             | 0.37       | 2.74        |             |
 | 128     | NA               | NA         | NA          | error       |
 
-MarkDownTable generated with [MD Generator](http://www.tablesgenerator.com/markdown_tables).
+Table generated with [MarkDownTableGenerator](http://www.tablesgenerator.com/markdown_tables).
+
+To come to an conclusion, the obtained time of 1.3 seconds per sample for the overall xcms run is far away from the 4 samples per second that we could obtain theoretically here. 
+
 
 * [snow] (https://cran.r-project.org/web/packages/snow/) and [xcms] (https://bioconductor.org/packages/release/bioc/html/xcms.html) - the packages used here
 * [IPO] (https://github.com/glibiseller/IPO) - for using design of experiment to optimize XCMS parameters
