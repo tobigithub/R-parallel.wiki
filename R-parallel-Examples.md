@@ -14,7 +14,7 @@ The **memory requirement** is 120 MByte per thread, so for 32 threads **around 4
 ![](https://cloud.githubusercontent.com/assets/2569565/9664792/f5c95514-5220-11e5-96d8-1923d1a26ec3.png)
 
 
-The **24,000 samples** were **processed in 8 hours**, hence the processing speed is surprisingly around 1.3 second per sample. This is due to the case that the LC-MS data files only contain a subset of scans and are quite small. 
+The **24,000 samples** were **processed in 8 hours**, hence the processing speed is surprisingly only around 1.3 second per sample. Looking into the sections which are actually parallelized we will see where the overhead is coming from. Also these LC-MS data files only contain a subset of scans and are quite small. 
 
 ````
 user   	  system  elapsed [s]
@@ -55,7 +55,7 @@ Because the Dual socket Intel Xeon E5-2687W (3.1 GHz) workstation (16 CPUs, 32 t
 
 Table generated with [MarkDownTableGenerator](http://www.tablesgenerator.com/markdown_tables).
 
-To come to an conclusion, the obtained time of 1.3 seconds per sample for the overall xcms run is far away from the 4 samples per second that we could obtain theoretically here. 
+To come to an conclusion, the obtained time of 1.3 seconds per sample for the overall xcms run is far away from the 0.24 seconds per samples that we could obtain theoretically here. Basically without parallel overhead and the additional retention time grouping calculations of XCMS the run of 24,000 samples could be finished in 1.6 hours. 
 
 
 * [snow] (https://cran.r-project.org/web/packages/snow/) and [xcms] (https://bioconductor.org/packages/release/bioc/html/xcms.html) - the packages used here
