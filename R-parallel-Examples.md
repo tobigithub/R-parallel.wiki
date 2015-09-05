@@ -39,23 +39,23 @@ The above picture was obtained by using only 200 samples and only benchmarking t
      ### finds peaks in NetCDF, use number of slaves to distribute
     xset <- xcmsSet(nSlaves=myCPUs)
 ````    
-Because the Dual socket Intel Xeon E5-2687W (3.1 GHz) workstation (16 CPUs, 32 threads) we can see that the maximum performance is obtained with 16 threads, however not the theoretical 16-fold speedup, and that over-saturating the task with >16 threads the performance actually drops. 
+Using a dual socket Intel Xeon E5-2687W (3.1 GHz) workstation (16 CPUs, 32 threads) we can see that the maximum performance is obtained with 16 threads, however not the theoretical 16-fold speedup, and that over-saturating the CPUs with >16 threads the performance actually drops. 
 
-| Threads | time elapsed [s] | sec/sample | samples/sec | Comment     |
-|---------|------------------|------------|-------------|-------------|
-| 1       | 351.47           | 1.76       | 0.57        | 200 samples |
-| 2       | 188.39           | 0.94       | 1.06        |             |
-| 4       | 102.88           | 0.51       | 1.94        |             |
-| 8       | 60.45            | 0.3        | 3.31        |             |
-| 16      | 48.95            | 0.24       | 4.09        | nCPUs       |
-| 24      | 51.58            | 0.26       | 3.88        |             |
-| 32      | 53.88            | 0.27       | 3.71        | nthreads    |
-| 64      | 73.1             | 0.37       | 2.74        |             |
-| 128     | NA               | NA         | NA          | error       |
+| Threads | time elapsed [s] | speedup | sec/sample | samples/sec | Comment     |
+|---------|------------------|---------|------------|-------------|-------------|
+| 1       | 351.47           | 1.00    | 1.76       | 0.57        | 200 samples |
+| 2       | 188.39           | 1.87    | 0.94       | 1.06        |             |
+| 4       | 102.88           | 3.42    | 0.51       | 1.94        |             |
+| 8       | 60.45            | 5.81    | 0.3        | 3.31        |             |
+| 16      | 48.95            | 7.18    | 0.24       | 4.09        | nCPUs       |
+| 24      | 51.58            | 6.81    | 0.26       | 3.88        |             |
+| 32      | 53.88            | 6.52    | 0.27       | 3.71        | nthreads    |
+| 64      | 73.1             | 4.81    | 0.37       | 2.74        |             |
+| 128     | NA               | NA      | NA         | NA          | error       |
 
 Table generated with [MarkDownTableGenerator](http://www.tablesgenerator.com/markdown_tables).
 
-To come to an conclusion, the obtained time of 1.3 seconds per sample for the overall xcms run is far away from the 0.24 seconds per samples that we could obtain theoretically here. Basically without parallel overhead and the additional retention time grouping calculations of XCMS the run of 24,000 samples could be finished in 1.6 hours. 
+To come to an conclusion, the obtained average time of 1.3 seconds per sample for the overall xcms run is far away from the 0.24 seconds per samples that we could obtain theoretically here only from the parallelized section. Basically without parallel overhead and the additional retention time grouping calculations of XCMS the run of 24,000 samples could be finished in 1.6 hours. 60% of the total time during the processing of the 24,000 samples was used for other tasks and computational overhead. Here techniques such as line-by-line time and memory profiling with the [library(lineprof)](http://adv-r.had.co.nz/Profiling.html) could help to further improve the parallel performance of any R package.
 
 
 * [snow] (https://cran.r-project.org/web/packages/snow/) and [xcms] (https://bioconductor.org/packages/release/bioc/html/xcms.html) - the packages used here
