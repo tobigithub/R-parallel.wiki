@@ -64,9 +64,10 @@ Is there any advantage of using a fast disk system with xcms? A small subset of 
 * [IPO] (https://github.com/glibiseller/IPO) - for using design of experiment to optimize XCMS parameters
 * [metabonexus] (http://www.sph.nus.edu.sg/index.php/research-services/research-centres/ceohr/metabonexus) - for optimized LC and GC XCMS parameters
 
-**Source code**: [XCMS-TK-demo-snow-cluster.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster.R)
+**Source code**: 
+1. [XCMS-TK-demo-snow-cluster.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster.R)
 
-[XCMS-TK-demo-snow-cluster-timings.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster-timings.R)
+2. [XCMS-TK-demo-snow-cluster-timings.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster-timings.R)
 
 
 ----
