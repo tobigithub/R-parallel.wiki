@@ -60,6 +60,22 @@ To come to an conclusion, the obtained average time of 1.3 seconds per sample fo
 Is there any advantage of using a fast disk system with xcms? A small subset of 200 samples running the whole 
 [XCMS-TK-demo-snow-cluster.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster.R) xcms script with 16 CPUs, revealed that there is almost no difference. DISK RAID > SSD RAID > RamDisK or for 200 samples 149sec >143sec >144sec. This is despite the fact that the [RAMDISK](http://fiehnlab.ucdavis.edu/staff/kind/Collector/Benchmark/RamDisk/)  is almost 1000-fold faster than a simple disk system in 4k sequential speed. Hence xcms is mostly computational active and has very little disk overhead, plus the OS disk caching with enough RAM can sufficiently cache all data input/output.
 
+The table below shows the specific run times for each xcms command (16 threads used). Only the xcmsSet()	find peak section is parallelized, nothing else. It becomes clear that when running more than 5000 samples the peak finding algorithm only contributes 20% of the total time, but the reporting function increases almost exponentially. Of course the peak finding can have additional deconvolution parameters that will change the whole statistics, but using a more detailed time profiling even going in more detail on the sub-routine level could reveal many many more sections that could be potentially parallelized. 
+
+|     |             | samples          | 100      | 200      | 400      | 800      | 1600     | 3200     | 6400     | 12800    |
+|-----|-------------|------------------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Num | xcms task   | info             | time [s] | time [s] | time [s] | time [s] | time [s] | time [s] | time [s] | time [s] |
+| 1   | xcmsSet()   | find peaks       | 47.46    | 49.34    | 84.43    | 160.63   | 306.27   | 611.19   | 1296.72  | 2357.73  |
+| 2   | group()     | group peaks      | 8.65     | 8.50     | 11.52    | 17.22    | 27.66    | 51.94    | 79.48    | 187.08   |
+| 3   | retcor()    | RT deviations    | 1.69     | 1.85     | 3.95     | 11.15    | 33.84    | 110.10   | 355.32   | 1377.49  |
+| 4   | group()     | group samples    | 1.11     | 1.07     | 1.25     | 1.41     | 2.05     | 3.10     | 4.24     | 9.21     |
+| 5   | fillPeaks() | peak groups      | 32.12    | 35.27    | 60.65    | 139.69   | 265.45   | 498.92   | 997.20   | 1978.40  |
+| 6   | reporttab() | write report     | 29.22    | 33.75    | 60.05    | 145.76   | 296.69   | 717.02   | 2504.96  | 6750.80  |
+| 7   | -           | Total time [s]   | 121.02   | 130.39   | 222.51   | 476.61   | 932.59   | 1993.23  | 5239.44  | 12662.70 |
+| 8   | -           | Total time [min] | 2.02     | 2.17     | 3.71     | 7.94     | 15.54    | 33.22    | 87.32    | 211.05   |
+| 9   | -           | Total time [h]   | 0.0      | 0.0      | 0.1      | 0.1      | 0.3      | 0.6      | 1.46     | 3.52     |
+
+
 **Additional material**: 
 
 * [snow] (https://cran.r-project.org/web/packages/snow/) and [xcms] (https://bioconductor.org/packages/release/bioc/html/xcms.html) - the packages used here
