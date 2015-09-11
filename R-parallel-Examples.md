@@ -79,7 +79,7 @@ The table below shows the specific run times for each xcms command (16 threads u
 
 A final investigation of different peak finding options reveals a slight correlation between the time spent and the number of found peaks (R^2=0.6). MetaboNexus, IPO and MetaXCMS and MS-Dial seem to be good starters for further investigation. One would need to determine if these are real "peaks" or just all m/z-RT pairs listed, hence all subsequent xcms steps are not considered here. The table below used 32 samples of the faahKO dataset and 32 samples of the mtbl2 datasets with 16 CPUs in parallel. Be aware that due to the copy procedure different files can be copied, so peak numbers can differ slightly. The related R-scripts can be found on the bottom. 
 
-| #  | XCMS Peakfinding method            | faahKO Time [s] | faahKO Peaks found | mtbl2 Time [s] | mtbl2 Peaks found |
+| #  | XCMS Peakfinding method            | faahKO Time [s] | faahKO Peaks found | mtbls2 Time [s] | mtbls2 Peaks found |
 |----|------------------------------------|-----------------|--------------------|----------------|-------------------|
 | 1  | xcmsFindPeaksTime original         | 16.94           | 12,892             | 40.51          | 36,754            |
 | 2  | HP_QTOF 30 ppm                     | 46.26           | 57,998             | 521.41         | 145,028           |
@@ -95,7 +95,7 @@ A final investigation of different peak finding options reveals a slight correla
 | 12 | IPO centwave initial               | 59.21           | 70,474             | 36.68          | 26,657            |
 | 13 | IPO MatchedFilter initial (lowres) | 26.30           | 50,692             | 87.65          | 143,752           |
 
-The table above basically shows that for an estimated 1000 samples of the faahKO dataset the peak finding part can be finished in less than 1h for all methods. In the case of the high-resolution UPLC-QTOF mtbl2 set all peak finding methods for an estimated 1000-set can finish in around 1h with the exception of a number of approaches. The peak numbers do not relate to the true number of compounds or peaks in the set, rather the first round of parallelized xcms peak finding. All computations were performed with the [Revolution R] (http://www.revolutionanalytics.com/) (PRO) engine.
+The table above basically shows that for an estimated 1000 samples of the faahKO dataset the peak finding part can be finished in less than 1h for all methods. In the case of the high-resolution UPLC-QTOF mtbls2 set nine peak finding methods can finish within 1h for an estimated 1000-set with the exception of four methods. The peak numbers do not relate to the true number of compounds or peaks in the set, rather the first round of parallelized xcms peak finding. All computations were performed with the [Revolution R] (http://www.revolutionanalytics.com/) (PRO) engine.
 
 
 **Additional material**: 
