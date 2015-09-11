@@ -77,21 +77,21 @@ The table below shows the specific run times for each xcms command (16 threads u
 
 A final investigation of different peak finding options reveals a slight correlation between the time spent and the number of found peaks (R^2=0.6). MetaboNexus, IPO and MetaXCMS and MS-Dial seem to be good starters for further investigation. One would need to determine if these are real "peaks" or just all m/z-RT pairs listed, hence all subsequent xcms steps are not considered here. The table below used 32 samples of the faahKO dataset with 16 CPUs in parallel. The related R-scripts can be found on the bottom. 
 
-| Num | XCMS Peakfinding method            | Time [s] | Peaks found |
-|-----|------------------------------------|----------|-------------|
-| 1   | xcmsFindPeaksTime original         | 16.94    | 12,892      |
-| 7   | UP_Orbi  2.5 ppm                   | 17.31    | 23,326      |
-| 10  | massifquant 10 ppm                 | 18.87    | 8,210       |
-| 4   | HP_Orbi 2.5 ppm                    | 22.89    | 20,562      |
-| 13  | IPO MatchedFilter initial (lowres) | 26.30    | 50,692      |
-| 5   | UP_QTOF 30 ppm                     | 36.76    | 75,276      |
-| 6   | UP_QTOF_high 15 ppm                | 38.79    | 75,276      |
-| 2   | HP_QTOF 30 ppm                     | 46.26    | 57,998      |
-| 3   | HP_QTOF_high 15 ppm                | 46.77    | 57,998      |
-| 11  | Trust Metabolomics                 | 56.65    | 30,052      |
-| 12  | IPO centwave initial               | 59.21    | 70,474      |
-| 9   | CentWave Generic 30 ppm            | 73.84    | 103,840     |
-| 8   | mzMatch 2.0 ppm                    | 110.98   | 99,798      |
+| Num | XCMS Peakfinding method            | faahKO Time [s] | faahKO Peaks found | mtbl2 Time [s] | mtbl2 Peaks found |
+|-----|------------------------------------|-----------------|--------------------|----------------|-------------------|
+| 1   | xcmsFindPeaksTime original         | 16.94           | 12,892             | 36             | 9,195             |
+| 2   | HP_QTOF 30 ppm                     | 46.26           | 57,998             | 127            | 154,678           |
+| 3   | HP_QTOF_high 15 ppm                | 46.77           | 57,998             | 153            | 162,876           |
+| 4   | HP_Orbi 2.5 ppm                    | 22.89           | 20,562             | 106            | 155,439           |
+| 5   | UP_QTOF 30 ppm                     | 36.76           | 75,276             | 58             | 174,317           |
+| 6   | UP_QTOF_high 15 ppm                | 38.79           | 75,276             | 65             | 171,340           |
+| 7   | UP_Orbi  2.5 ppm                   | 17.31           | 23,326             | 60             | 193,382           |
+| 8   | mzMatch 2.0 ppm                    | 110.98          | 99,798             | 370            | 181,402           |
+| 9   | CentWave Generic 30 ppm            | 73.84           | 103,840            | 129            | 154,678           |
+| 10  | massifquant 10 ppm                 | 18.87           | 8,210              | 269            | 102,807           |
+| 11  | Trust Metabolomics                 | 56.65           | 30,052             | 63             | 213,219           |
+| 12  | IPO centwave initial               | 59.21           | 70,474             | 53             | 71,682            |
+| 13  | IPO MatchedFilter initial (lowres) | 26.30           | 50,692             | 61             | 40,232            |
 
 **Additional material**: 
 
