@@ -1,5 +1,7 @@
 ## XCMS with 24,000 samples on 32 threads
 
+**Tobias Kind (2015) **
+
 The [xcms package] (https://bioconductor.org/packages/release/bioc/html/xcms.html) is used in life sciences for alignment of LC-MS and GC-MS datasets. XCMS uses the snow library under Windows and RMPI under LINUX. The peak finding algorithm distributes the tasks to all available processors and then collects the data for final alignment. For this example the 12 faahKO samples were simply replicated (copied) so that  more than 24,000 files with a total **85 Gbyte size** was obtained (12k in WT and KO respectively).
 
 ![](https://cloud.githubusercontent.com/assets/2569565/9664762/cae69078-5220-11e5-9fe4-674b76b06258.PNG)
@@ -92,6 +94,9 @@ A final investigation of different peak finding options reveals a slight correla
 | 11  | Trust Metabolomics                 | 56.65           | 30,052             | 63             | 213,219           |
 | 12  | IPO centwave initial               | 59.21           | 70,474             | 53             | 71,682            |
 | 13  | IPO MatchedFilter initial (lowres) | 26.30           | 50,692             | 61             | 40,232            |
+
+The table above basically shows that for an estimated 1000 samples of the faahKO dataset the peak finding part can be finished in less than 1h for all methods. In the case of the high-resolution UPLC-QTOF mtbl2 set all peak finding methods for an estimated 1000-set can finish in around 1h with the exception of mzmatch (3h) and massifquant Kalman filter (2h). The peak numbers do not relate to the true number of compounds or peaks in the set, rather the first round of parallelized peak finding.
+
 
 **Additional material**: 
 
