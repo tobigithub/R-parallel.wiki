@@ -77,25 +77,25 @@ The table below shows the specific run times for each xcms command (16 threads u
 | 8   | -           | Total time [min] | 2.02     | 2.17     | 3.71     | 7.94     | 15.54    | 33.22    | 87.32    | 211.05   |
 | 9   | -           | Total time [h]   | 0.0      | 0.0      | 0.1      | 0.1      | 0.3      | 0.6      | 1.46     | 3.52     |
 
-A final investigation of different peak finding options reveals a slight correlation between the time spent and the number of found peaks (R^2=0.6). MetaboNexus, IPO and MetaXCMS and MS-Dial seem to be good starters for further investigation. One would need to determine if these are real "peaks" or just all m/z-RT pairs listed, hence all subsequent xcms steps are not considered here. The table below used 32 samples of the faahKO dataset with 16 CPUs in parallel. The related R-scripts can be found on the bottom. 
+A final investigation of different peak finding options reveals a slight correlation between the time spent and the number of found peaks (R^2=0.6). MetaboNexus, IPO and MetaXCMS and MS-Dial seem to be good starters for further investigation. One would need to determine if these are real "peaks" or just all m/z-RT pairs listed, hence all subsequent xcms steps are not considered here. The table below used 32 samples of the faahKO dataset and 32 samples of the mtbl2 datasets with 16 CPUs in parallel. Be aware that due to the copy procedure different files can be copied, so peak numbers can differ slightly. The related R-scripts can be found on the bottom. 
 
-| Num | XCMS Peakfinding method            | faahKO Time [s] | faahKO Peaks found | mtbl2 Time [s] | mtbl2 Peaks found |
-|-----|------------------------------------|-----------------|--------------------|----------------|-------------------|
-| 1   | xcmsFindPeaksTime original         | 16.94           | 12,892             | 36             | 9,195             |
-| 2   | HP_QTOF 30 ppm                     | 46.26           | 57,998             | 127            | 154,678           |
-| 3   | HP_QTOF_high 15 ppm                | 46.77           | 57,998             | 153            | 162,876           |
-| 4   | HP_Orbi 2.5 ppm                    | 22.89           | 20,562             | 106            | 155,439           |
-| 5   | UP_QTOF 30 ppm                     | 36.76           | 75,276             | 58             | 174,317           |
-| 6   | UP_QTOF_high 15 ppm                | 38.79           | 75,276             | 65             | 171,340           |
-| 7   | UP_Orbi  2.5 ppm                   | 17.31           | 23,326             | 60             | 193,382           |
-| 8   | mzMatch 2.0 ppm                    | 110.98          | 99,798             | 370            | 181,402           |
-| 9   | CentWave Generic 30 ppm            | 73.84           | 103,840            | 129            | 154,678           |
-| 10  | massifquant 10 ppm                 | 18.87           | 8,210              | 269            | 102,807           |
-| 11  | Trust Metabolomics                 | 56.65           | 30,052             | 63             | 213,219           |
-| 12  | IPO centwave initial               | 59.21           | 70,474             | 53             | 71,682            |
-| 13  | IPO MatchedFilter initial (lowres) | 26.30           | 50,692             | 61             | 40,232            |
+| #  | XCMS Peakfinding method            | faahKO Time [s] | faahKO Peaks found | mtbl2 Time [s] | mtbl2 Peaks found |
+|----|------------------------------------|-----------------|--------------------|----------------|-------------------|
+| 1  | xcmsFindPeaksTime original         | 16.94           | 12,892             | 40.51          | 36,754            |
+| 2  | HP_QTOF 30 ppm                     | 46.26           | 57,998             | 521.41         | 145,028           |
+| 3  | HP_QTOF_high 15 ppm                | 46.77           | 57,998             | 373.72         | 100,890           |
+| 4  | HP_Orbi 2.5 ppm                    | 22.89           | 20,562             | 28.79          | 4,454             |
+| 5  | UP_QTOF 30 ppm                     | 36.76           | 75,276             | 143.72         | 218,856           |
+| 6  | UP_QTOF_high 15 ppm                | 38.79           | 75,276             | 126.53         | 184,432           |
+| 7  | UP_Orbi  2.5 ppm                   | 17.31           | 23,326             | 24.27          | 17,620            |
+| 8  | mzMatch 2.0 ppm                    | 110.98          | 99,798             | 27.34          | 2,692             |
+| 9  | CentWave Generic 30 ppm            | 73.84           | 103,840            | 578.79         | 156,956           |
+| 10 | massifquant 10 ppm                 | 18.87           | 8,210              | 36.13          | 43,382            |
+| 11 | Trust Metabolomics                 | 56.65           | 30,052             | 324.66         | 463,928           |
+| 12 | IPO centwave initial               | 59.21           | 70,474             | 36.68          | 26,657            |
+| 13 | IPO MatchedFilter initial (lowres) | 26.30           | 50,692             | 87.65          | 143,752           |
 
-The table above basically shows that for an estimated 1000 samples of the faahKO dataset the peak finding part can be finished in less than 1h for all methods. In the case of the high-resolution UPLC-QTOF mtbl2 set all peak finding methods for an estimated 1000-set can finish in around 1h with the exception of mzmatch (3h) and massifquant Kalman filter (2h). The peak numbers do not relate to the true number of compounds or peaks in the set, rather the first round of parallelized peak finding.
+The table above basically shows that for an estimated 1000 samples of the faahKO dataset the peak finding part can be finished in less than 1h for all methods. In the case of the high-resolution UPLC-QTOF mtbl2 set all peak finding methods for an estimated 1000-set can finish in around 1h with the exception of mzmatch (3h) and massifquant Kalman filter (2h). The peak numbers do not relate to the true number of compounds or peaks in the set, rather the first round of parallelized peak finding. All computations were performed with the Revolution R (PRO) engine.
 
 
 **Additional material**: 
