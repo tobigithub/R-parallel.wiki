@@ -1,6 +1,6 @@
 ## XCMS with 24,000 samples on 32 threads
 
-**Tobias Kind (2015) **
+****Tobias Kind (2015) ****
 
 The [xcms package] (https://bioconductor.org/packages/release/bioc/html/xcms.html) is used in life sciences for alignment of LC-MS and GC-MS datasets. XCMS uses the snow library under Windows and RMPI under LINUX. The peak finding algorithm distributes the tasks to all available processors and then collects the data for final alignment. For this example the 12 faahKO samples were simply replicated (copied) so that  more than 24,000 files with a total **85 Gbyte size** was obtained (12k in WT and KO respectively).
 
