@@ -1,6 +1,6 @@
 ## XCMS with 24,000 samples on 32 threads
 
-The [xcms package] (https://bioconductor.org/packages/release/bioc/html/xcms.html) is used in life sciences for alignment of LC-MS and GC-MS datasets. XCMS is using the snow library under Windows and RMPI under LINUX. The peak finding algorithm distributes the tasks to all available processors and then collects the data for final alignment. For this example the 12 faahKO samples were simply replicated (copied) so that  more than 24,000 files with a total **85 Gbyte size** was obtained (12k in WT and KO respectively).
+The [xcms package] (https://bioconductor.org/packages/release/bioc/html/xcms.html) is used in life sciences for alignment of LC-MS and GC-MS datasets. XCMS uses the snow library under Windows and RMPI under LINUX. The peak finding algorithm distributes the tasks to all available processors and then collects the data for final alignment. For this example the 12 faahKO samples were simply replicated (copied) so that  more than 24,000 files with a total **85 Gbyte size** was obtained (12k in WT and KO respectively).
 
 ![](https://cloud.githubusercontent.com/assets/2569565/9664762/cae69078-5220-11e5-9fe4-674b76b06258.PNG)
 
@@ -75,11 +75,10 @@ The table below shows the specific run times for each xcms command (16 threads u
 | 8   | -           | Total time [min] | 2.02     | 2.17     | 3.71     | 7.94     | 15.54    | 33.22    | 87.32    | 211.05   |
 | 9   | -           | Total time [h]   | 0.0      | 0.0      | 0.1      | 0.1      | 0.3      | 0.6      | 1.46     | 3.52     |
 
-A final investigation of different peak finding options reveals a slight correlation between the time spent and the number of found peaks (R^2=0.6).
+A final investigation of different peak finding options reveals a slight correlation between the time spent and the number of found peaks (R^2=0.6). The related R-scripts can be found on the bottom. MetaboNexus, IPO and MetaXCMS seem to be good starters for further investigation. 
 
-                                           | faahKO (32 samples) | faahKO (32 samples) |
-|-----|------------------------------------|---------------------|---------------------|
-| Num | XCMS Peakfinding method            | Time [s]            | Peaks found         |
+|     |                                    | Time [s]            | Peaks found         | 
+| Num | XCMS Peakfinding method            | faahKO (32 samples) | faahKO (32 samples) |
 |-----|------------------------------------|---------------------|---------------------|
 | 1   | xcmsFindPeaksTime original         | 16.94               | 12,892              |
 | 7   | UP_Orbi  2.5 ppm                   | 17.31               | 23,326              |
@@ -93,7 +92,7 @@ A final investigation of different peak finding options reveals a slight correla
 | 11  | Trust Metabolomics                 | 56.65               | 30,052              |
 | 12  | IPO centwave initial               | 59.21               | 70,474              |
 | 9   | CentWave Generic 30 ppm            | 73.84               | 103,840             |
-| 8   | mzMatch 2.0 ppm                    | 110.98              | 99,798              |
+| 8   | mzMatch 2.0 ppm                    | 110.98              | 99,798              | 
 
 
 **Additional material**: 
