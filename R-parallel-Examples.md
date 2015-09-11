@@ -21,7 +21,7 @@ user   	  system  elapsed [s]
 25672.34  2135.20 31232.23 
 ````
 
-Here for additional benchmark reasons the somewhat more recent [mtbls2] (https://github.com/sneumann/mtbls2) package can be used. These are 20 minute LC-MS runs obtained on a [QTOF instrument] http://www.ebi.ac.uk/metabolights/MTBLS2). Using a replicate number of 400 samples, the memory requirement has grown to 8 Gbyte for 32 threads and processing time slightly increases to 2.5 seconds per sample. There are many more settings possible such as deisotoping and other deconvolution methods, however the power of parallelism is shown quite beautifully. The IPO package can be used to optimize XCMS parameters. Metabonexus can be utilized for preconfigured XCMS settings.
+Here for additional benchmark reasons the somewhat more recent [mtbls2] (https://github.com/sneumann/mtbls2) package can be used. These are 20 minute LC-MS runs obtained on a [QTOF instrument] (http://www.ebi.ac.uk/metabolights/MTBLS2). Using a replicate number of 400 samples, the memory requirement has grown to 8 Gbyte for 32 threads and processing time slightly increases to 2.5 seconds per sample. There are many more settings possible such as deisotoping and other deconvolution methods, however the power of parallelism is shown quite beautifully. The IPO package can be used to optimize XCMS parameters. Metabonexus can be utilized for preconfigured XCMS settings.
 
 The final xcms processing time for 24,000 samples or system time of 31232.23 seconds equals 8 hours 40 minutes 32.23 seconds. There was no file system bottleneck, all 32 threads were processing at 100%, disk system was a SSD RAID system with 4 SSDs. The final result file could not be loaded into EXCEL or OpenOffice, both of them have a column limit of 16k, however Dell Statistica was able to open the file myAlign.tsv (375x24879 matrix) with a small filesize of 144 MByte.
 
@@ -81,6 +81,7 @@ The table below shows the specific run times for each xcms command (16 threads u
 * [snow] (https://cran.r-project.org/web/packages/snow/) and [xcms] (https://bioconductor.org/packages/release/bioc/html/xcms.html) - the packages used here
 * [IPO] (https://github.com/glibiseller/IPO) - for using design of experiment to optimize XCMS parameters
 * [metabonexus] (http://www.sph.nus.edu.sg/index.php/research-services/research-centres/ceohr/metabonexus) - for optimized LC and GC XCMS parameters
+* [MetaXCMS] (http://www.nature.com/nprot/journal/v7/n3/full/nprot.2011.454.html)
 
 **Source code**: 
 
