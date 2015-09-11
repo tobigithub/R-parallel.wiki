@@ -89,5 +89,6 @@ The table below shows the specific run times for each xcms command (16 threads u
 
 * [XCMS-TK-demo-snow-cluster-timings.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster-timings.R)
 
+* [XCMS-TK-peak-finding-timings.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-peak-finding-timings.R)
 
 ----
