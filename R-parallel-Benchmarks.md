@@ -3,7 +3,7 @@ The simplest way to introduce an (uncontrolled) level of parallelism is to use t
 
 **Code**
 
-**Links**  
-* [MKL blog] (http://blog.revolutionanalytics.com/2014/10/revolution-r-open-mkl.html) - Microbenchmark of the Pro R engine
+**Links**
+[MKL blog] (http://blog.revolutionanalytics.com/2014/10/revolution-r-open-mkl.html) - Microbenchmark of the Pro R engine
 ----
 More to follow...
