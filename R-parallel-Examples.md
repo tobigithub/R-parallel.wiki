@@ -75,25 +75,23 @@ The table below shows the specific run times for each xcms command (16 threads u
 | 8   | -           | Total time [min] | 2.02     | 2.17     | 3.71     | 7.94     | 15.54    | 33.22    | 87.32    | 211.05   |
 | 9   | -           | Total time [h]   | 0.0      | 0.0      | 0.1      | 0.1      | 0.3      | 0.6      | 1.46     | 3.52     |
 
-A final investigation of different peak finding options reveals a slight correlation between the time spent and the number of found peaks (R^2=0.6). The related R-scripts can be found on the bottom. MetaboNexus, IPO and MetaXCMS seem to be good starters for further investigation. 
+A final investigation of different peak finding options reveals a slight correlation between the time spent and the number of found peaks (R^2=0.6). MetaboNexus, IPO and MetaXCMS and MS-Dial seem to be good starters for further investigation. One would need to determine if these are real "peaks" or just all m/z-RT pairs listed, hence all subsequent xcms steps are not considered here. The table below used 32 samples of the faahKO dataset with 16 CPUs in parallel. The related R-scripts can be found on the bottom. 
 
-|     |                                    | Time [s]            | Peaks found         | 
-| Num | XCMS Peakfinding method            | faahKO (32 samples) | faahKO (32 samples) |
-|-----|------------------------------------|---------------------|---------------------|
-| 1   | xcmsFindPeaksTime original         | 16.94               | 12,892              |
-| 7   | UP_Orbi  2.5 ppm                   | 17.31               | 23,326              |
-| 10  | massifquant 10 ppm                 | 18.87               | 8,210               |
-| 4   | HP_Orbi 2.5 ppm                    | 22.89               | 20,562              |
-| 13  | IPO MatchedFilter initial (lowres) | 26.30               | 50,692              |
-| 5   | UP_QTOF 30 ppm                     | 36.76               | 75,276              |
-| 6   | UP_QTOF_high 15 ppm                | 38.79               | 75,276              |
-| 2   | HP_QTOF 30 ppm                     | 46.26               | 57,998              |
-| 3   | HP_QTOF_high 15 ppm                | 46.77               | 57,998              |
-| 11  | Trust Metabolomics                 | 56.65               | 30,052              |
-| 12  | IPO centwave initial               | 59.21               | 70,474              |
-| 9   | CentWave Generic 30 ppm            | 73.84               | 103,840             |
-| 8   | mzMatch 2.0 ppm                    | 110.98              | 99,798              | 
-
+| Num | XCMS Peakfinding method            | Time [s] | Peaks found |
+|-----|------------------------------------|----------|-------------|
+| 1   | xcmsFindPeaksTime original         | 16.94    | 12,892      |
+| 7   | UP_Orbi  2.5 ppm                   | 17.31    | 23,326      |
+| 10  | massifquant 10 ppm                 | 18.87    | 8,210       |
+| 4   | HP_Orbi 2.5 ppm                    | 22.89    | 20,562      |
+| 13  | IPO MatchedFilter initial (lowres) | 26.30    | 50,692      |
+| 5   | UP_QTOF 30 ppm                     | 36.76    | 75,276      |
+| 6   | UP_QTOF_high 15 ppm                | 38.79    | 75,276      |
+| 2   | HP_QTOF 30 ppm                     | 46.26    | 57,998      |
+| 3   | HP_QTOF_high 15 ppm                | 46.77    | 57,998      |
+| 11  | Trust Metabolomics                 | 56.65    | 30,052      |
+| 12  | IPO centwave initial               | 59.21    | 70,474      |
+| 9   | CentWave Generic 30 ppm            | 73.84    | 103,840     |
+| 8   | mzMatch 2.0 ppm                    | 110.98   | 99,798      |
 
 **Additional material**: 
 
@@ -101,6 +99,7 @@ A final investigation of different peak finding options reveals a slight correla
 * [IPO] (https://github.com/glibiseller/IPO) - for using design of experiment to optimize XCMS parameters
 * [metabonexus] (http://www.sph.nus.edu.sg/index.php/research-services/research-centres/ceohr/metabonexus) - for optimized LC and GC XCMS parameters
 * [MetaXCMS] (http://www.nature.com/nprot/journal/v7/n3/full/nprot.2011.454.html) - contains recommendations for QTOF and Orbitraps
+* [MS-Dial] (http://www.nature.com/nmeth/journal/v12/n6/full/nmeth.3393.html) - true LC-MS/MS based mass spectral deconvolution
 
 **Source code**: 
 
