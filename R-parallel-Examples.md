@@ -2,7 +2,7 @@
 
 ****Tobias Kind (2015) ****
 
-The [xcms package] (https://bioconductor.org/packages/release/bioc/html/xcms.html) is used in life sciences for alignment of LC-MS and GC-MS datasets. XCMS uses the snow library under Windows and RMPI under LINUX. The peak finding algorithm distributes the tasks to all available processors and then collects the data for final alignment. For this example the 12 faahKO samples were simply replicated (copied) so that  more than 24,000 files with a total **85 Gbyte size** was obtained (12k in WT and KO respectively).
+The [xcms package] (https://bioconductor.org/packages/release/bioc/html/xcms.html) is used in life sciences for alignment of LC-MS and GC-MS datasets. XCMS uses the snow library under Windows and RMPI under LINUX. The peak finding algorithm distributes the tasks to all available processors and then collects the data for final alignment. For this example the faahKO samples were simply replicated (copied) so that  more than 24,000 files with a total **85 Gbyte size** was obtained (12k in WT and KO respectively).
 
 ![](https://cloud.githubusercontent.com/assets/2569565/9664762/cae69078-5220-11e5-9fe4-674b76b06258.PNG)
 
@@ -95,7 +95,7 @@ A final investigation of different peak finding options reveals a slight correla
 | 12 | IPO centwave initial               | 59.21           | 70,474             | 36.68          | 26,657            |
 | 13 | IPO MatchedFilter initial (lowres) | 26.30           | 50,692             | 87.65          | 143,752           |
 
-The table above basically shows that for an estimated 1000 samples of the faahKO dataset the peak finding part can be finished in less than 1h for all methods. In the case of the high-resolution UPLC-QTOF mtbl2 set all peak finding methods for an estimated 1000-set can finish in around 1h with the exception of mzmatch (3h) and massifquant Kalman filter (2h). The peak numbers do not relate to the true number of compounds or peaks in the set, rather the first round of parallelized peak finding. All computations were performed with the Revolution R (PRO) engine.
+The table above basically shows that for an estimated 1000 samples of the faahKO dataset the peak finding part can be finished in less than 1h for all methods. In the case of the high-resolution UPLC-QTOF mtbl2 set all peak finding methods for an estimated 1000-set can finish in around 1h with the exception of a number of approaches. The peak numbers do not relate to the true number of compounds or peaks in the set, rather the first round of parallelized xcms peak finding. All computations were performed with the [Revolution R] (http://www.revolutionanalytics.com/) (PRO) engine.
 
 
 **Additional material**: 
