@@ -1,6 +1,18 @@
 ### Revolution Analytics R
 The simplest way to introduce an (automatic) level of parallelism without any code change is to use the MKL libraries (Intel Math Kernel Library) within the freely available [Revolution Analytics R] (http://www.revolutionanalytics.com/). Not all calculational procedures will take advantage of the MKL, nevertheless the speed-ups are impressive.
 
+```R
+16 MKLthreads
+Matrix creation: 2.747148  sec. 
+Matrix multiply: 1.395878  sec. 
+Cholesky Factorization: 0.3190181  sec. 
+Singular Value Deomposition: 2.043302  sec. 
+Principal Components Analysis: 7.013975  sec. 
+Linear Discriminant Analysis:    18.6924  sec. 
+Total:  32.21173  sec. 
+
+```
+
 **Code:**
 
 **Links:**
