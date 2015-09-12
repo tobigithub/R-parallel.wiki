@@ -2,6 +2,7 @@
 The simplest way to introduce an (automatic) level of parallelism without any code change is to use the MKL libraries (Intel Math Kernel Library) within the freely available [Revolution Analytics R] (http://www.revolutionanalytics.com/). Not all calculational procedures will take advantage of the MKL, nevertheless the speed-ups are impressive.
 
 ```R
+# RRO Rgui 3.2.2 64-bit
 16 MKLthreads
 Matrix creation: 2.747148  sec. 
 Matrix multiply: 1.395878  sec. 
