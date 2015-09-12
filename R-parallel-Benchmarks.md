@@ -34,7 +34,7 @@ Total:  534.2654  sec.
 
 [Revo R] (http://www.revolutionanalytics.com/revolution-revor-enterprise-benchmark-details) - Info about RevoR
 
-[Pro R] (https://mran.revolutionanalytics.com/documents/rro/multithread/) - enefits of Multithreaded Performance with RRO
+[Pro R] (https://mran.revolutionanalytics.com/documents/rro/multithread/) - Benefits of Multithreaded Performance with RRO
  
 ----
 More to follow...
