@@ -10,6 +10,8 @@ The simplest way to introduce an (automatic) level of parallelism without any co
 [MKL bench] (https://github.com/ozzyjohnson/docker-rro) - Additional MKL Revo R benchmarks
 
 [Revo R] (http://www.revolutionanalytics.com/revolution-revor-enterprise-benchmark-details) - Info about RevoR
+
+[Pro R] (https://mran.revolutionanalytics.com/documents/rro/multithread/) - enefits of Multithreaded Performance with RRO
  
 ----
 More to follow...
