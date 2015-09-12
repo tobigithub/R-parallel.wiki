@@ -1,7 +1,9 @@
 ### Revolution Analytics R
-The simplest way to introduce an (automatic) level of parallelism without any code change is to use the MKL libraries (Intel Math Kernel Library) within the freely available [Revolution Analytics R] (http://www.revolutionanalytics.com/). Unfortunately not all calculational procedures will take advantage of the MKL, nevertheless the speedups are simply impressive. It basically shows that *not* using parallelism is a big scam, one looses a 100-fold speed advantage for specific calculations such as the Matrix multiply. The picture below shows the speedups for RRO Rgui 3.2.2 (64-bit) compared to the normal R 3.2.2 running on a 16 CPU (2x Xeon 2687W 3.1 GHz) workstation.
+The simplest way to introduce an (automatic) level of parallelism without any code change is to use the MKL libraries (Intel Math Kernel Library) within the freely available [Revolution Analytics R] (http://www.revolutionanalytics.com/). Unfortunately not all calculational procedures will take advantage of the MKL, nevertheless the speedups are simply impressive. It basically shows that *not* using parallelism is a big scam, one looses a 100-fold speed advantage for specific calculations such as the Matrix multiply. 
 
 ![RRR](https://cloud.githubusercontent.com/assets/2569565/9829712/97567be6-58c5-11e5-8c44-0d918c41ef3f.png)
+
+The picture above shows the speedups for RRO Rgui 3.2.2 (64-bit) compared to the normal R 3.2.2 running on a 16 CPU (2x Xeon 2687W 3.1 GHz) workstation. Unfortunately this benchmark is a micro-benchmark, because it does not allow for enough time to fire up threads and finishes too fast on the R PRo Engine. Furthermore the LDA is not really well parallelized and does not use many threads, plus the 
 
 ```R 
 # RRO Rgui 3.2.2 64-bit
@@ -28,6 +30,7 @@ Total:  534.2654  sec.
 
 **Code:**
 
+[MKL-benchmark.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/MKL-benchmark.R)
 **Links:**
 
 [MKL blog] (http://blog.revolutionanalytics.com/2014/10/revolution-r-open-mkl.html) - Microbenchmark of the Pro R engine
