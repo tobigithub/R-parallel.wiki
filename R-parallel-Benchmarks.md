@@ -8,6 +8,8 @@ The simplest way to introduce an (automatic) level of parallelism without any co
 [MKL blog] (http://blog.revolutionanalytics.com/2014/10/revolution-r-open-mkl.html) - Microbenchmark of the Pro R engine
 
 [MKL bench] (https://github.com/ozzyjohnson/docker-rro) - Additional MKL Revo R benchmarks
+
+[Revo R] (http://www.revolutionanalytics.com/revolution-revor-enterprise-benchmark-details) - Info about RevoR
  
 ----
 More to follow...
