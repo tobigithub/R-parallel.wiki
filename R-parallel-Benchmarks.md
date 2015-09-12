@@ -1,6 +1,7 @@
 ### Revolution Analytics R
 The simplest way to introduce an (automatic) level of parallelism without any code change is to use the MKL libraries (Intel Math Kernel Library) within the freely available [Revolution Analytics R] (http://www.revolutionanalytics.com/). Not all calculational procedures will take advantage of the MKL, nevertheless the speedups are simply impressive. It basically shows that *not* using parallelism is a big scam, one looses a 100-fold speed advantage for specific calculations such as the Matrix multiply.
 ![RRR](https://cloud.githubusercontent.com/assets/2569565/9829712/97567be6-58c5-11e5-8c44-0d918c41ef3f.png)
+xxx
 (https://cloud.githubusercontent.com/assets/2569565/9829712/97567be6-58c5-11e5-8c44-0d918c41ef3f.png)
 ```R 
 # RRO Rgui 3.2.2 64-bit
