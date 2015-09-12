@@ -30,7 +30,8 @@ Total:  534.2654  sec.
 
 **Code:**
 
-[MKL-benchmark.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/MKL-benchmark.R)
+[MKL-benchmark.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/MKL-benchmark.R) - download the code for above R Pro MKL benchmark
+
 **Links:**
 
 [MKL blog] (http://blog.revolutionanalytics.com/2014/10/revolution-r-open-mkl.html) - Microbenchmark of the Pro R engine
