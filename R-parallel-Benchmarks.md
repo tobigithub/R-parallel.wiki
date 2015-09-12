@@ -12,6 +12,16 @@ Principal Components Analysis: 7.013975  sec.
 Linear Discriminant Analysis:    18.6924  sec. 
 Total:  32.21173  sec. 
 
+# R 3.2.2 64-bit
+# No MKLthreads (2x Xeon 2687W 3.1 GHz)
+Matrix creation: 2.636405  sec. 
+Matrix multiply: 150.7625  sec. 
+Cholesky Factorization: 18.19884  sec. 
+Singular Value Deomposition: 44.15803  sec. 
+Principal Components Analysis: 183.521  sec. 
+Linear Discriminant Analysis:    134.9886  sec. 
+Total:  534.2654  sec. 
+
 ```
 
 **Code:**
