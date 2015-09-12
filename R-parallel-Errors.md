@@ -1,6 +1,6 @@
 This is a loose collection of errors thrown from multiple R packages and potential solutions
 ### R engine killed or unresponsive
-In case of the snow() and other parallel libraries make sure to kill the zombie processes to. If for example the Rgui.exe is killed, the associated (independent) Rscript.exe processes are still alive as zombie processes and may eat CPU or memory. In case of more than 60 threads to be removed use "**taskkill /IM rscript.exe**" under the command line.
+In case of the snow() and other parallel libraries make sure to kill the zombie processes to. If for example the Rgui.exe is killed, the associated (independent) Rscript.exe processes are still alive as zombie processes and may eat CPU or memory. In case of more than 60 threads to be removed use "**taskkill /IM rscript.exe**" under the command line or download the [PSTools with PSKill] (https://technet.microsoft.com/en-us/sysinternals/bb896683.aspx).
 
 ---
 
