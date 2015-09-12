@@ -27,6 +27,16 @@ Linear Discriminant Analysis:    134.9886  sec.
 Total:  534.2654  sec. 
 
 ```
+For further entertainment please also run those two lines, which create a matrix and multiply data. If no-run decrease m and n accordingly. The matrix creation seems highly inefficient.
+
+```R
+# Matrix creation
+m <- 100000; n <- 100000
+system.time (A <- matrix (runif (m*n),m,n))
+
+# Matrix multiply
+system.time (B <- crossprod(A))
+```
 
 **Code:**
 
