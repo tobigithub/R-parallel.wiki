@@ -63,6 +63,47 @@ source(url("http://r.research.att.com/benchmarks/R-benchmark-25.R"))
 ```
 Unfortunately it is a micro-benchmark and runs only millisecond wise on newer CPUs or systems. That means times are variable, because threads are not allowed to fire up completely and many CPUs have energy saver on, so these short runs will have a high error rate. The benchmark is also used by Microsoft to showcase the [Revolution R (PRO)] (http://www.revolutionanalytics.com/) engine, so I extended the current ATT Benchmark 3.0 to match a modern 16 core CPU workstation (2x Xeon E5-2687W 3.1 GHz). It is not the latest CPU from Intel and also not the biggest or oldest see [Dual CPU setups] (https://www.cpubenchmark.net/multi_cpu.html), just an 2 year old high end dual-CPU workstation. Interestingly even the latest Desktop Core i7 such as the [Intel Core i7-5960X] (https://www.cpubenchmark.net/high_end_cpus.html) are now faster than that system, at least in single CPU mode.
 
+```
+   R Benchmark 3.0
+   ===============
+Number of times each test is run______________________________:  10
+
+   I. Matrix calculation
+   ---------------------
+Creation, transp., deformation of a  2600 x 2600  matrix (sec):  1.07599999999993 
+4000 x 4000  normal distributed random matrix ^1000_____ (sec):  0.96200000000008 
+Sorting of  1.1e+07  random values______________________ (sec):  1.06800000000012 
+5500 x 5500  cross-product matrix (b = a' * a)__________ (sec):  1.02499999999991 
+Linear regr. over a  4800 x 4800  matrix (c = a \ b')___ (sec):  0.965999999999985 
+                      --------------------------------------------
+                    Trimmed geom. mean (2 extremes eliminated):  1.01880425043882 
+
+   II. Matrix functions
+   --------------------
+FFT over  5500000  random values________________________ (sec):  0.994000000000142 
+Eigenvalues of a  1200 x 1200  random matrix____________ (sec):  1.17099999999991 
+Determinant of a  6500 x 6500  random matrix____________ (sec):  1.05500000000011 
+Cholesky decomposition of a  8000 x 8000  matrix________ (sec):  1.00400000000027 
+Inverse of a  3600 x 3600  random matrix________________ (sec):  0.971999999999753 
+                      --------------------------------------------
+                    Trimmed geom. mean (2 extremes eliminated):  1.01731985091094 
+
+   III. Programmation
+   ------------------
+5500000  Fibonacci numbers calculation (vector calc)____ (sec):  0.989999999999964 
+Creation of a  6200 x 6200  Hilbert matrix (matrix calc) (sec):  1.07100000000028 
+Grand common divisors of  950000  pairs (recursion)_____ (sec):  1.08899999999976 
+Creation of a  800 x 800  Toeplitz matrix (loops)_______ (sec):  0.996999999999753 
+Escoufier's method on a 45x45 matrix (mixed)____________ (sec):  0.860000000000582 
+                      --------------------------------------------
+                    Trimmed geom. mean (2 extremes eliminated):  1.01868507029692 
+
+
+Total time for all 15 tests_____________________________ (sec):  15.3000000000005 
+Overall mean (sum of I, II and III trimmed means/3)_____ (sec):  1.01826950113436 
+                      --- End of test ---
+
+```
 **Code:**
 
 ----
