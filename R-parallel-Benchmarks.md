@@ -54,14 +54,16 @@ system.time (B <- crossprod(A))
 
 ----
 ###The ATT R benchmark revisited
-The original [R2.5 benchmark] (http://r.research.att.com/benchmarks/R-benchmark-25.R) has been extended and modified for a number of years. I can be invoked to run directly in R via   
+The original [R2.5 benchmark] (http://r.research.att.com/benchmarks/R-benchmark-25.R) has been extended and modified for a number of years. I can be invoked directly in R via the following single line:  
 
 ```R
-#Run R Benchmaerk v2.5
-source(url("http://r.research.att.com/benchmarks/R-benchmark-25.R")
-
+# Run R Benchmaerk v2.5
+source(url("http://r.research.att.com/benchmarks/R-benchmark-25.R"))
+# Total time: 5.5 seconds on (2x Xeon E5-2687W 3.1 GHz)
 ```
+Unfortunately it is a micro-benchmark and runs only millisecond wise on newer CPUs or systems. That means times are variable, because threads are not allowed to fire up completely and many CPUs have energy saver on, so these short runs will have a high error rate. The benchmark is also used by Microsoft to showcase the [Revolution R (PRO)] (http://www.revolutionanalytics.com/) engine, so I extended the current ATT Benchmark 3.0 to match a modern 16 core CPU workstation (2x Xeon E5-2687W 3.1 GHz). It is not the latest CPU from Intel and also not the biggest or oldest see [Dual CPU setups] (https://www.cpubenchmark.net/multi_cpu.html), just an 2 year old high end dual-CPU workstation. Interestingly even the latest Desktop Core i7 such as the [Intel Core i7-5960X] (https://www.cpubenchmark.net/high_end_cpus.html) are now faster than that system, at least in single CPU mode.
 
+**Code:**
 
 ----
 More to follow...
