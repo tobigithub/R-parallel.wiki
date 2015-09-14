@@ -61,7 +61,9 @@ The original [R2.5 benchmark] (http://r.research.att.com/benchmarks/R-benchmark-
 source(url("http://r.research.att.com/benchmarks/R-benchmark-25.R"))
 # Total time: 5.5 seconds on (2x Xeon E5-2687W 3.1 GHz)
 ```
-Unfortunately it is a micro-benchmark and runs only millisecond wise on newer CPUs or systems. That means times are variable, because threads are not allowed to fire up completely and many CPUs have energy saver on, so these short runs will have a high error rate. The benchmark is also used by Microsoft to showcase the [Revolution R (PRO)] (http://www.revolutionanalytics.com/) engine, so I extended the current ATT Benchmark 3.0 to match a modern 16 core CPU workstation (2x Xeon E5-2687W 3.1 GHz). It is not the latest CPU from Intel and also not the biggest or oldest see [Dual CPU setups] (https://www.cpubenchmark.net/multi_cpu.html), just an 2 year old high end dual-CPU workstation. Interestingly even the latest Desktop Core i7 such as the [Intel Core i7-5960X] (https://www.cpubenchmark.net/high_end_cpus.html) are now faster than that system, at least in single CPU mode. The new ATT benchmark v3.0 matches 1 second for each test on this system and runs a total of 15 seconds (still micro-benchmark) and it can be invoked here via copy/paste to R. The code is also available below.
+Unfortunately it is a micro-benchmark and runs only millisecond wise on newer CPUs or systems. That means times are variable, because threads are not allowed to fire up completely and many CPUs have energy saver on, so these short runs will have a high error rate. The benchmark is also used by Microsoft to showcase the [Revolution R (PRO)] (http://www.revolutionanalytics.com/) engine, so I extended the current ATT Benchmark 3.0 to match a modern 16 core CPU workstation (2x Xeon E5-2687W 3.1 GHz). It is not the latest CPU from Intel and also not the biggest or oldest see [Dual CPU setups] (https://www.cpubenchmark.net/multi_cpu.html), just an 2 year old high end dual-CPU workstation. Interestingly even the latest Desktop Core i7 such as the [Intel Core i7-5960X] (https://www.cpubenchmark.net/high_end_cpus.html) are now faster than that system, at least in single CPU mode. 
+
+The new ATT benchmark v3.0 matches one second for each test on this system and runs a total of 15 seconds (still micro-benchmark) and it can be invoked here via copy/paste to R.
 
 ```R
 # Run the new R Benchmark v3.0 (recommended)
@@ -75,7 +77,7 @@ source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R
 ```
    R Benchmark 3.0
    ===============
-Number of times each test is run______________________________:  10
+Number of times each test is run______________________________:  3
 
    I. Matrix calculation
    ---------------------
