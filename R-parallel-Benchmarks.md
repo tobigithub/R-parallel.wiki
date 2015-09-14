@@ -115,6 +115,9 @@ Overall mean (sum of I, II and III trimmed means/3)_____ (sec):  1.0182695011343
                       --- End of test ---
 
 ```
+
+Now this can be used as already showcased multiple times on the web to compare against the native R version. 
+
 **Code:**
 
 ----
