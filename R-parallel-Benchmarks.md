@@ -54,10 +54,10 @@ system.time (B <- crossprod(A))
 
 ----
 ###The ATT R benchmark revisited
-The original [R2.5 benchmark] (http://r.research.att.com/benchmarks/R-benchmark-25.R) has been extended and modified for a number of years. I can be invoked directly in R via the following single line:  
+The original [R2.5 benchmark] (http://r.research.att.com/benchmarks/R-benchmark-25.R) has been extended and modified for a number of years. It can be invoked directly in R via copy/paste of following single line:  
 
 ```R
-# Run R Benchmaerk v2.5
+# Run the old R Benchmark v2.5
 source(url("http://r.research.att.com/benchmarks/R-benchmark-25.R"))
 # Total time: 5.5 seconds on (2x Xeon E5-2687W 3.1 GHz)
 ```
