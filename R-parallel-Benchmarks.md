@@ -27,7 +27,7 @@ Linear Discriminant Analysis:    134.9886  sec.
 Total:  534.2654  sec. 
 
 ```
-For further entertainment please also run those two lines, which creates a matrix and performs a crossproduct calculation. If no-run decrease m and n accordingly. The matrix creation seems highly inefficient.
+For further entertainment please also run those two lines, which creates a matrix and performs a crossproduct calculation. If no-run decrease m and n accordingly. The matrix creation seems highly inefficient, plus truly depends on raw CPU and memory speed.
 
 ```R
 # Matrix creation requires > 100 GByte RAM
