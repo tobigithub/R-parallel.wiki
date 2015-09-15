@@ -15,7 +15,7 @@ install.packages("doParallel", dependencies = c("Depends", "Imports"))
 
 # load the doParallel for direct use
 library(doParallel)
-# make a cluster with all possible cores
+# make a cluster with all possible threads (not cores)
 cl <- makeCluster(detectCores())
 # register the number of parallel workers (here all CPUs)
 registerDoParallel(cl)
@@ -25,7 +25,7 @@ getDoParWorkers()
 # stop the cluster and remove  Rscript.exe childs (WIN)
 stopCluster(cl)
 ```
-Once this script is invoked for the first time the Windows firewall and all other personal firewalls will ask for permission. Windows Firewall has blocked some features of this program; Private Networks, ALLOW, Allow access
+Once this script is invoked for the first time, the Windows firewall and all other personal firewalls will ask for permission. Windows Firewall has blocked some features of this program; Private Networks, ALLOW, Allow access
 
 Allow Rscript.exe to access
 IP:127.0.0.1 Port 11414
