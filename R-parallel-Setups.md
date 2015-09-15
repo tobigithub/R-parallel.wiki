@@ -8,4 +8,4 @@ Simplified setups for the most common parallel packages are collected here. Many
 
 **Links:**
 
-[R and reproducibility] (http://www.slideshare.net/RevolutionAnalytics/r-reproducibility)
+[R and reproducibility] (http://www.slideshare.net/RevolutionAnalytics/r-reproducibility) - some slides with ideas about running reproducible R code 
