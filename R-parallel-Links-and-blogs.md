@@ -9,7 +9,7 @@
 
 * [High Performance Computing with R] (https://cran.r-project.org/web/views/HighPerformanceComputing.html) - An overview of different R packages and explicit parallelism, implicit parallelism, grid computing, MapReduce and HaDOOP and applications. 
 
-* [RevolutionAnalytics MKL Engine] (http://www.r-bloggers.com/how-the-mkl-speeds-up-revolution-r-open/)
+* [RevolutionAnalytics MKL Engine] (http://www.r-bloggers.com/how-the-mkl-speeds-up-revolution-r-open/) - how parallelism speeds up matrix operations
 
 * [Parallel computing in R](http://www.r-bloggers.com/parallel-computing-in-r/) - a comparison of snow, mclapply, snowfall and parLapply.
 
