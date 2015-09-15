@@ -63,17 +63,6 @@ source(url("http://r.research.att.com/benchmarks/R-benchmark-25.R"))
 ```
 Unfortunately it is a micro-benchmark and runs only millisecond wise on newer CPUs or systems. That means times are variable, because threads are not allowed to fire up completely and many CPUs have energy saver on, so these short runs will have a high error rate. The benchmark is also used by Microsoft to showcase the [Revolution R (PRO)] (http://www.revolutionanalytics.com/) engine, so I extended the current ATT Benchmark 3.0 to match a modern 16 core CPU workstation (2x Xeon E5-2687W 3.1 GHz). It is not the latest CPU from Intel and also not the biggest or oldest see [Dual CPU setups] (https://www.cpubenchmark.net/multi_cpu.html), just an 2 year old high end dual-CPU workstation. Interestingly even the latest Desktop Core i7 such as the [Intel Core i7-5960X] (https://www.cpubenchmark.net/high_end_cpus.html) are now faster than that system, at least in single CPU mode. 
 
-The new ATT benchmark v3.0 matches one second for each test on this system and runs a total of 15 seconds (still micro-benchmark) and it can be invoked here via copy/paste to R.
-
-```R
-# Run the new R Benchmark v3.0 (recommended)
-source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R-benchmark-30.R"))
-# Total time: 15.3 seconds on (2x Xeon E5-2687W 3.1 GHz)
-```
-
-
-
-
 ```
    R Benchmark 3.0
    ===============
@@ -119,6 +108,15 @@ Overall mean (sum of I, II and III trimmed means/3)_____ (sec):  1.0182695011343
 Now this can be used as already showcased multiple times on the web to compare against the native R version. On the same system (2x Xeon E5-2687W 3.1 GHz) running Revolution R vs original R we get the following results:
 
 ![RRR](https://cloud.githubusercontent.com/assets/2569565/9865201/d4366b86-5b07-11e5-93cc-b0ccba7bc181.png)
+
+
+The new ATT benchmark v3.0 matches one second for each test on this system and runs a total of 15 seconds (still micro-benchmark) and it can be invoked here via copy/paste to R.
+
+```R
+# Run the new R Benchmark v3.0 (recommended)
+source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R-benchmark-30.R"))
+# Total time: 15.3 seconds on (2x Xeon E5-2687W 3.1 GHz)
+```
 
 One could argue that the benchmark is not equal and prefers matrix operations, which it does, but then again, not parallelizing and not using processor options that are available since 10 years is the actual crime. Well, at least once people starting larger and longer calculations. Another question, why is the benchmark 24x faster and not 16-fold? Because the actual thread number is 32 and hyperthreading can have an positive effect on some calculations and the 24-fold effect is just an effect of that.
 
