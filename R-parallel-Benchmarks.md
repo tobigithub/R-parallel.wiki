@@ -118,12 +118,6 @@ Overall mean (sum of I, II and III trimmed means/3)_____ (sec):  1.0182695011343
 
 Now this can be used as already showcased multiple times on the web to compare against the native R version. On the same system (2x Xeon E5-2687W 3.1 GHz) running Revolution R vs original R we get the following results:
 
-| Engine         | Time      | 
-|----------------|-----------|
-| R PRO 3.2.2    | 15.30 [s] |
-| R 3.2.2        | 364.30[s] |
-| SpeedUp (fold) | 23.81     |
-
 ![RRR](https://cloud.githubusercontent.com/assets/2569565/9865201/d4366b86-5b07-11e5-93cc-b0ccba7bc181.png)
 
 One could argue that the benchmark is not equal and prefers matrix operations, which it does, but then again, not parallelizing and not using processor options that are available since 10 years is the actual crime. Well, at least once people starting larger and longer calculations. Another question, why is the benchmark 24x faster and not 16-fold? Because the actual thread number is 32 and hyperthreading can have an positive effect on some calculations and the 24-fold effect is just an effect of that.
