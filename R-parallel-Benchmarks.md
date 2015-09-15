@@ -120,10 +120,11 @@ Now this can be used as already showcased multiple times on the web to compare a
 
 R PRO 3.2.2	15.30	s  
 R 3.2.2	364.30	s  
-SpeedUp (fold)	23.81
+**SpeedUp (fold)	23.81**
 
 
 tdasdasd aasdasdasd **bold** sdasdasd
+
 **Code:**
 
 ----
