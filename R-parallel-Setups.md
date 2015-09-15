@@ -23,6 +23,8 @@ x = fft(rnorm(1E7))
 # stop the cluster and remove  Rscript.exe childs (WIN)
 stopCluster(cl)
 ```
+Once this script is invoked for the first time the Windows firewall and all other personal firewalls will ask for permission.
+![firewall-doparallel](https://cloud.githubusercontent.com/assets/2569565/9889785/08219386-5bb1-11e5-93ac-5fee5a563d79.png)
 
 -----
 
