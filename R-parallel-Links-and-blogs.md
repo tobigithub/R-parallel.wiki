@@ -12,3 +12,5 @@
 * [RevolutionAnalytics MKL Engine] (http://www.r-bloggers.com/how-the-mkl-speeds-up-revolution-r-open/)
 
 * [Parallel computing in R](http://www.r-bloggers.com/parallel-computing-in-r/) - a comparison of snow, mclapply, snowfall and parLapply.
+
+* [A Fundamental Turn Toward Concurrency in Software] (http://www.gotw.ca/publications/concurrency-ddj.htm) - essay by Herb Sutter 
