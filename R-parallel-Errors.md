@@ -42,5 +42,5 @@ Warning in install.packages("doParallel") :
   'lib = "C:/Program Files/R/R-3.2.2/library"' is not writable
 Error in install.packages("doParallel") : unable to install packages
 ````
-**Solution:** Packages under Windows 7, Win8, Win10 need to be installed into a user directory (C:\R\R-3.2.2), or R needs to be started as Administrator (in start menu or Explorer use mouse right-click, then start as Administrator).
+**Solution:** Packages under Windows 7, Win8, Win10 need to be installed into a user directory (C:\R\R-3.2.2), or R needs to be started as Administrator (in start menu or Explorer use mouse right-click, then _run as administrator_).
 
