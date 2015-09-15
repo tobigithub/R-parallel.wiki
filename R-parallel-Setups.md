@@ -6,6 +6,6 @@ Simplified setups for the most common parallel packages are collected here. Many
 ```
 -----
 
-Links:
+**Links:**
 
 [R and reproducibility] (http://www.slideshare.net/RevolutionAnalytics/r-reproducibility)
