@@ -118,12 +118,11 @@ Overall mean (sum of I, II and III trimmed means/3)_____ (sec):  1.0182695011343
 
 Now this can be used as already showcased multiple times on the web to compare against the native R version. On the same system running R we get the following results:
 
-R PRO 3.2.2	15.30	s  
-R 3.2.2	364.30	s  
-**SpeedUp (fold)	23.81**
+R PRO 3.2.2________ 15.30s  
+R 3.2.2 __________ 364.30s  
+**SpeedUp (fold)__  23.81**
 
-
-tdasdasd aasdasdasd **bold** sdasdasd
+ 
 
 **Code:**
 
