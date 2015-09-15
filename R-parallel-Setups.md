@@ -3,8 +3,27 @@ Simplified setups for the most common parallel packages are collected here. Many
 ### library (doParallel)
 ```R
 ### Installation of package with all dependent packages
+chooseCRANmirror()
 install.packages("doParallel", dependencies = c("Depends", "Imports")) 
+# also installing the dependencies ‘foreach’, ‘iterators’
+#package ‘foreach’ successfully unpacked and MD5 sums checked
+#package ‘iterators’ successfully unpacked and MD5 sums checked
+#package ‘doParallel’ successfully unpacked and MD5 sums checked
+
+# load the doParallel for direct use
+library(doParallel)
+# make a cluster with all possible cores
+cl <- makeCluster(detectCores())
+# register the number of parallel workers (here all CPUs)
+registerDoParallel(cl)
+# return number of parallel workers
+getDoParWorkers() 
+# do some calculations, just an FFT example to keep CPU running
+x = fft(rnorm(1E7))
+# stop the cluster and remove  Rscript.exe childs (WIN)
+stopCluster(cl)
 ```
+
 -----
 
 
