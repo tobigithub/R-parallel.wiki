@@ -21,8 +21,7 @@ cl <- makeCluster(detectCores())
 registerDoParallel(cl)
 # return number of parallel workers
 getDoParWorkers() 
-# insert parallel calculations here
-
+# **insert parallel calculations here**
 # stop the cluster and remove  Rscript.exe childs (WIN)
 stopCluster(cl)
 ```
