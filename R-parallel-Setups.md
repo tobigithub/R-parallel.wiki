@@ -2,7 +2,8 @@ Simplified setups for the most common parallel packages are collected here. Many
 
 ### library (doParallel)
 ```R
-
+### Installation of package with all dependent packages
+install.packages("doParallel", dependencies = c("Depends", "Imports")) 
 ```
 -----
 
@@ -12,6 +13,8 @@ Simplified setups for the most common parallel packages are collected here. Many
 
 ```
 -----
+
+**Other packages:** doMC, doSMP, doSNOW, foreach
 
 **Links:**
 
