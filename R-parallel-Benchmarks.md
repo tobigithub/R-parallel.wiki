@@ -120,9 +120,20 @@ source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R
 
 One could argue that the benchmark is not equal and prefers matrix operations, which it does, but then again, not parallelizing and not using processor options that are available since 10 years is the actual crime. Well, at least once people starting larger and longer calculations. Another question, why is the benchmark 24x faster and not 16-fold? Because the actual thread number is 32 and hyperthreading can have an positive effect on some calculations and the 24-fold effect is just an effect of that.
 
+![revolution-analytics-r-just-faster-r10s](https://cloud.githubusercontent.com/assets/2569565/9885715/8d44e84e-5b9b-11e5-8b68-5d15ddc5429f.png)
+
+The 10 second benchmark (each run optimized to run roughly 10 seconds) speaks volumes. 150 seconds or 2-3 minutes for the parallel speedup and **over one hour** or 69 minutes for the normal R version. Who wants to wait one hour, nobody. Again the benchmarks are quite dependent on raw CPU speed, so a CPU with 4-5 GHz (Intel -X or -K series) actually will meet and outperform many of these numbers even with lower thread count. Run the 10s R Benchmark example on your CPU to see what happens.
+
+# Run the new R Benchmark v3.0 (10s) (10 seconds each)
+source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R-benchmark-30.R"))
+# Total time: 150 seconds on (2x Xeon E5-2687W 3.1 GHz)
+```
+
 **Code:**
 
 [R-benchmark-30.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/R-benchmark-30.R)
+
+[R-benchmark-30-10s.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/R-benchmark-30-10s.R)
 
 **Links:**
 
