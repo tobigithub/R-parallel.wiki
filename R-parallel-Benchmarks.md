@@ -124,6 +124,7 @@ One could argue that the benchmark is not equal and prefers matrix operations, w
 
 The 10 second benchmark (each run optimized to run roughly 10 seconds) speaks volumes. 150 seconds or 2-3 minutes for the parallel speedup and **over one hour** or 69 minutes for the normal R version. Who wants to wait one hour, nobody. Again the benchmarks are quite dependent on raw CPU speed, so a CPU with 4-5 GHz (Intel -X or -K series) actually will meet and outperform many of these numbers even with lower thread count. Run the 10s R Benchmark example on your CPU to see what happens.
 
+```R
 # Run the new R Benchmark v3.0 (10s) (10 seconds each)
 source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R-benchmark-30.R"))
 # Total time: 150 seconds on (2x Xeon E5-2687W 3.1 GHz)
