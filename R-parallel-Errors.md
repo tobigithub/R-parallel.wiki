@@ -1,6 +1,9 @@
-This is a loose collection of errors thrown from multiple R packages and potential solutions
+This is a loose collection of errors thrown from multiple R packages and potential solutions.
+
 ### R engine killed or unresponsive
-In case of the snow() and other parallel libraries make sure to kill the zombie processes too, once the Rgui was crashed. If for example the Rgui.exe is killed, the associated (independent) Rscript.exe processes are still alive as zombie processes and may eat CPU or memory. In case of more than 60 threads to be removed use "**taskkill /IM rscript.exe**" under the command line or download the [PSTools with PSKill] (https://technet.microsoft.com/en-us/sysinternals/bb896683.aspx).
+In case of the snow() and other parallel libraries make sure to kill the zombie processes too, once the Rgui was crashed. If for example the Rgui.exe is killed, the associated (independent) Rscript.exe processes are still alive as zombie processes and may eat CPU or memory. 
+
+**Solution:** In case of more than 60 threads to be removed use "**taskkill /IM rscript.exe**" under the command line or download the [PSTools with PSKill] (https://technet.microsoft.com/en-us/sysinternals/bb896683.aspx).
 
 ---
 
@@ -30,7 +33,8 @@ Error in gzfile(file, "rb") : all connections are in use
 **Solution:** None, its not a Windows threading limitation, not a memory limitation.
 
 ----
-**lib is not writable**
+
+### lib is not writable
 
 ````R
 > install.packages("doParallel")
@@ -38,6 +42,5 @@ Warning in install.packages("doParallel") :
   'lib = "C:/Program Files/R/R-3.2.2/library"' is not writable
 Error in install.packages("doParallel") : unable to install packages
 ````
-Packages under Windows 7, Win8, Win10 need to be installed into a user directory (C:\R\R-3.2.2), or R needs to be started as Administrator (in start menu or Explorer use mouse right-click, then start as Administrator).
-
+**Solution:** Packages under Windows 7, Win8, Win10 need to be installed into a user directory (C:\R\R-3.2.2), or R needs to be started as Administrator (in start menu or Explorer use mouse right-click, then start as Administrator).
 
