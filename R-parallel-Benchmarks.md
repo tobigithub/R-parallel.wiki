@@ -110,7 +110,7 @@ Now this can be used as already showcased multiple times on the web to compare a
 ![RRR](https://cloud.githubusercontent.com/assets/2569565/9865201/d4366b86-5b07-11e5-93cc-b0ccba7bc181.png)
 
 
-The new ATT benchmark v3.0 matches one second for each test on this system and runs a total of 15 seconds (still micro-benchmark) and it can be invoked here via copy/paste to R.
+The new ATT benchmark v3.0 matches one second for each test on this system and runs a total of 15 seconds (still micro-benchmark) and it can be invoked here via copy/paste directly to PRO or R:
 
 ```R
 # Run the new R Benchmark v3.0 (recommended)
