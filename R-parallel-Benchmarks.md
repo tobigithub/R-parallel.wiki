@@ -128,5 +128,11 @@ One could argue that the benchmark is not equal and prefers matrix operations, w
 
 **Code:**
 
+[R-benchmark-30.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/R-benchmark-30.R)
+
+**Links:**
+
+[Benefits of Multithreaded Performance with RRO] (https://mran.revolutionanalytics.com/documents/rro/multithread/)
+
 ----
 More to follow...
