@@ -5,15 +5,15 @@ I understand that packages that support running code on large clusters need othe
 | Num | R package | WIN | LINUX | MAC | Information                    |
 |-----|--------------------|-----|-------|-----|--------------------------------|
 | 1   | [doParallel](https://cran.r-project.org/web/packages/doParallel/index.html)         | Y   | Y     | Y   | merger of doSNOW and doMC      |
-| 2   | parallel           |     |       |     | merger of snow and multicore   |
-| 3   | snowfall           |     |       |     | wrapper for snow               |
-| 4   | snow               |     |       |     |                                |
-| 5   | doSNOW             | Y   | Y     | Y   |                                |
-| 6   | doMC               | N   | Y     | Y   | use doParallel                 |
-| 7   | snowfall           |     |       |     |                                |
-| 8   | Rmpi               |     |       |     |                                |
-| 9   | doMPI              |     |       |     |                                |
-| 10  | do RNG             |     |       |     | parallel foreach loops         |
+| 2   | [parallel]           |     |       |     | merger of snow and multicore   |
+| 3   | [snowfall]           |     |       |     | wrapper for snow               |
+| 4   | [snow]               |     |       |     |                                |
+| 5   | [doSNOW]             | Y   | Y     | Y   |                                |
+| 6   | [doMC]               | N   | Y     | Y   | use doParallel                 |
+| 7   | [snowfall]           |     |       |     |                                |
+| 8   | [Rmpi]               |     |       |     |                                |
+| 9   | [doMPI]              |     |       |     |                                |
+| 10  | [doRNG]             |     |       |     | parallel foreach loops         |
 | 11  | rvpm               | -   | -     | -   | removed from CRAN (do not use) |
 | 12  | multicore          | -   | -     | -   | removed from CRAN (do not use) |
 
