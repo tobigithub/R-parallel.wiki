@@ -2,7 +2,7 @@ The world of parallel R packages is wonderfully cluttered and I think based on t
 
 I understand that packages that support running code on large clusters need other requirements than those for simple multi CPU workstations and therefore I can offer no remedy, just some simple guidance in tables and text.
 
-| Num | Rpackage  | WIN | LINUX | MAC | Information                    |
+| Num | Package  | WIN | LINUX | MAC | Information                    |
 |-----|--------------------|-----|-------|-----|--------------------------------|
 | 1   | [doParallel](https://cran.r-project.org/web/packages/doParallel/index.html)         | Y   | Y     | Y   | merger of doSNOW and doMC      |
 | 2   | [parallel](https://cran.r-project.org/web/packages/parallel/index.html)           |     |       |     | In R core (not CRAN), merger of snow and multicore   |
