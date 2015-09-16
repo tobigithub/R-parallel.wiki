@@ -140,5 +140,36 @@ source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R
 
 [Benefits of Multithreaded Performance with RRO] (https://mran.revolutionanalytics.com/documents/rro/multithread/)
 
+
 ----
+### Fire all threads benchmark
+Firing up threads can take a substantial amount of time, especially if the runtime in relation is very short,
+hence seconds are needed to invoke the parallel machinery, but the calculation itself is even shorter. In such a case running code sequential maybe preferred.
+
+````R
+  
+    # How long does it take to fire all threads
+    library(doParallel);
+    Sys.time()->start;
+    { 
+  	  cl <- makeCluster(detectCores()); 
+  	  registerDoParallel(cl);
+  	  getDoParWorkers(); 
+  	  stopCluster(cl); 
+  	  
+    } 
+    cl;
+    t=(Sys.time()-start);
+    cat(as.numeric(t)," sec. total\n")
+    cat(as.numeric(t/32),"sec. per thread\n")	
+    
+````
+The result for a 32 thread engine would be below and is a substantial amount of time:
+````R
+socket cluster with 32 nodes on host ‘localhost’
+14.33419  sec total
+0.4479435 sec. per thread
+````
+
+
 More to follow...
