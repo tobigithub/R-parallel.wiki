@@ -20,8 +20,8 @@ I understand that packages that support running code on large clusters need othe
 
 ---
 
-**Links: **
- 
+**Links**:
+**Source code**:  
 
 * [A Survey of R Software for Parallel Computing] (http://pubs.sciepub.com/ajams/2/4/9/) - Esam Mahdi
 
