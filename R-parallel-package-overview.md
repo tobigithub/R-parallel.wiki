@@ -1,4 +1,4 @@
-The world of parallel R packages is wonderfully cluttered and I think based on the OS divergence (Linux, Mac, Win) plus the history of clusters, grids and now clouds. 
+The world of parallel R packages is wonderfully cluttered and I think based on the OS divergence (Linux, Mac, Win) plus the history of clusters, grids and now clouds. The reason that many parallel code snippets do not work out of the box (see [stackexchange.com] (www.stackexchange.com) and [stackoverflow.com] (www.stackoverflow.com)) and endless discussions about simple parallel code is what we get. I can offer no remedy, just some simple guidance in tables and text.
 
 ---
 
