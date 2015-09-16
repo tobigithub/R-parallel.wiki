@@ -1,4 +1,4 @@
-The world of parallel R packages is wonderfully and overview
+The world of parallel R packages is wonderfully cluttered and I think based on the OS divergence (Linux, Mac, Win) plus the history of clusters, grids and now clouds. 
 
 ---
 
