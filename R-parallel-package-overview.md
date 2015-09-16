@@ -12,7 +12,7 @@ I understand that packages that support running code on large clusters need othe
 | 6   | [doMC](https://cran.r-project.org/web/packages/doMC/index.html)               | N   | Y     | Y   | use doParallel                 |
 | 7   | [snowfall](https://cran.r-project.org/web/packages/snowfall/index.html)           |     |       |     |                                |
 | 8   | [Rmpi](https://cran.r-project.org/web/packages/Rmpi/index.html)               |     |       |     |                                |
-| 9   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              |     |       |     |                                |
+| 9   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              | N     | Y        | Y      |                                |
 | 10  | [doRNG](https://cran.r-project.org/web/packages/doRNG/index.html)             |     |       |     | parallel foreach loops         |
 | 11  | rvpm               | -   | -     | -   | removed from CRAN (do not use) |
 | 12  | multicore          | -   | -     | -   | removed from CRAN (do not use) |
