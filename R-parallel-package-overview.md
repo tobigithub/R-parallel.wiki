@@ -11,11 +11,12 @@ I understand that packages that support running code on large clusters need othe
 | 5   | [doSNOW](https://cran.r-project.org/web/packages/doSNOW/index.html)             | Y   | Y     | Y   |                                |
 | 6   | [doMC](https://cran.r-project.org/web/packages/doMC/index.html)               | N   | Y     | Y   | use doParallel                 |
 |
-| 8   | [Rmpi](https://cran.r-project.org/web/packages/Rmpi/index.html)               |     |       |     |                                |
-| 9   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              | N     | Y        | Y      |                                |
-| 10  | [doRNG](https://cran.r-project.org/web/packages/doRNG/index.html)             |     |       |     | parallel foreach loops         |
-| 11  | rvpm               | -   | -     | -   | removed from CRAN (do not use) |
-| 12  | multicore          | -   | -     | -   | removed from CRAN (do not use) |
+| 7   | [Rmpi](https://cran.r-project.org/web/packages/Rmpi/index.html)               |     |       |     |                                |
+| 8   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              | N     | Y        | Y      |                                |
+| 9  | [doRNG](https://cran.r-project.org/web/packages/doRNG/index.html)             |     |       |     | parallel foreach loops         |
+|
+| 10  | rvpm               | -   | -     | -   | removed from CRAN (do not use) |
+| 11  | multicore          | -   | -     | -   | removed from CRAN (do not use) |
 
 
 ---
