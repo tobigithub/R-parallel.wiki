@@ -2,7 +2,7 @@ The world of parallel R packages is wonderfully cluttered and I think based on t
 
 I understand that packages that support running code on large clusters need other requirements than those for simple multi CPU workstations and therefore I can offer no remedy, just some simple guidance in tables and text.
 
-| Num | R parallel package | WIN | LINUX | MAC | Information                    |
+| Num | R package | WIN | LINUX | MAC | Information                    |
 |-----|--------------------|-----|-------|-----|--------------------------------|
 | 1   | doParallel         | Y   | Y     | Y   | merger of doSNOW and doMC      |
 | 2   | parallel           |     |       |     | merger of snow and multicore   |
