@@ -2,8 +2,8 @@ The world of parallel R packages is wonderfully cluttered and is based on OS div
 
 I understand that parallel packages that support large clusters have other requirements such as complex schedulers than those for simple multi CPU workstations and therefore I can offer no remedy, just some simple guidance in tables and text. There are also some OpenCL and CUDA packages, few have Windows support, the list below is a compilation of the most commonly used R packages.
 
-| Num | Package  | WIN | LINUX | MAC | Information                    |
-|-----|--------------------|-----|-------|-----|--------------------------------|
+| Num | Package  | WIN | LINUX | MAC | Information | GitHub LOC
+|-----|--------------------|-----|-------|-----|-----------------|-------|
 | 1   | [doParallel](https://cran.r-project.org/web/packages/doParallel/index.html)         | Y   | Y     | Y   | merger of doSNOW and doMC      |
 | 2   | [parallel](http://stat.ethz.ch/R-manual/R-devel/library/parallel/html/00Index.html)           | Y       | Y         | Y       | In R core (not CRAN), merger of snow and multicore   |
 | 3   | [snowfall](https://cran.r-project.org/web/packages/snowfall/index.html)           | Y       | Y         | Y       | wrapper for snow               |
