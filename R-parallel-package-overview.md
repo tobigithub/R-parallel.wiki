@@ -5,14 +5,14 @@ I understand that parallel packages that support large clusters have other requi
 | Num | Package  | WIN | LINUX | MAC | Information | GitHub LOC
 |-----|--------------------|-----|-------|-----|-----------------|-------|
 | 1   | [doParallel](https://cran.r-project.org/web/packages/doParallel/index.html)         | Y   | Y     | Y   | merger of doSNOW and doMC      |[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
-| 2   | [parallel](http://stat.ethz.ch/R-manual/R-devel/library/parallel/html/00Index.html)           | Y       | Y         | Y       | In R core (not CRAN), merger of snow and multicore   |
-| 3   | [snowfall](https://cran.r-project.org/web/packages/snowfall/index.html)           | Y       | Y         | Y       | wrapper for snow               |
-| 4   | [snow](https://cran.r-project.org/web/packages/snow/index.html)               | Y     | Y      | Y    |Network of Workstations                                |
-| 5   | [doSNOW](https://cran.r-project.org/web/packages/doSNOW/index.html)             | Y   | Y     | Y   | Foreach parallel for snow                               |
-| 6   | [doMC](https://cran.r-project.org/web/packages/doMC/index.html)               | N   | Y     | Y   | use doParallel                 |
-| 7   | [Rmpi](https://cran.r-project.org/web/packages/Rmpi/index.html)               | Y     | Y       | Y     | Message Passing Interface for R                                |
-| 8   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              | N     | Y        | Y      | Foreach parallel for Rmpi                               |
-| 9  | [doRNG](https://cran.r-project.org/web/packages/doRNG/index.html)             | Y     | Y       | Y     | parallel foreach loops         |
+| 2   | [parallel](http://stat.ethz.ch/R-manual/R-devel/library/parallel/html/00Index.html)           | Y       | Y         | Y       | In R core (not CRAN), merger of snow and multicore   |[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
+| 3   | [snowfall](https://cran.r-project.org/web/packages/snowfall/index.html)           | Y       | Y         | Y       | wrapper for snow |[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
+| 4   | [snow](https://cran.r-project.org/web/packages/snow/index.html)               | Y     | Y      | Y    |Network of Workstations |[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
+| 5   | [doSNOW](https://cran.r-project.org/web/packages/doSNOW/index.html)             | Y   | Y     | Y   | Foreach parallel for snow |[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
+| 6   | [doMC](https://cran.r-project.org/web/packages/doMC/index.html)               | N   | Y     | Y   | use doParallel|[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
+| 7   | [Rmpi](https://cran.r-project.org/web/packages/Rmpi/index.html)               | Y     | Y       | Y     | Message Passing Interface for R|[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
+| 8   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              | N     | Y        | Y      | Foreach parallel for Rmpi|[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
+| 9  | [doRNG](https://cran.r-project.org/web/packages/doRNG/index.html)             | Y     | Y       | Y     | parallel foreach loops|[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
 |
 | 10  | rvpm               | -   | -     | -   | removed from CRAN (do not use) |
 | 11  | multicore          | -   | -     | -   | removed from CRAN (do not use) |
