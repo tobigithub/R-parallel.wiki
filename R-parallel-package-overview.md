@@ -12,7 +12,7 @@ I understand that parallel packages that support large clusters have other requi
 | 6   | [doMC](https://cran.r-project.org/web/packages/doMC/index.html)               | N   | Y     | Y   | better use doParallel|[2347](https://github.com/search?l=r&q=%22library%28doMC%29%22&ref=searchresults&type=Code&utf8=%E2%9C%93) |
 | 7   | [Rmpi](https://cran.r-project.org/web/packages/Rmpi/index.html)               | Y     | Y       | Y     | Message Passing Interface for R|[329](https://github.com/search?l=r&q=%22library%28Rmpi%29%22&ref=searchresults&type=Code&utf8=%E2%9C%93) |
 | 8   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              | N     | Y        | Y      | Foreach parallel for Rmpi|[117](https://github.com/search?l=r&q=%22library%28doMPI%29%22&ref=searchresults&type=Code&utf8=%E2%9C%93) |
-| 9  | [doRNG](https://cran.r-project.org/web/packages/doRNG/index.html)             | Y     | Y       | Y     | parallel foreach loops|[979](https://github.com/search?l=r&q=%22library%28doRNG%29%22&ref=searchresults&type=Code&utf8=%E2%9C%93) |
+| 9  | [doRNG](https://cran.r-project.org/web/packages/doRNG/index.html)             | Y     | Y       | Y     | parallel foreach loops|[47](https://github.com/search?l=r&q=%22library%28doRNG%29%22&ref=searchresults&type=Code&utf8=%E2%9C%93) |
 |
 | 10  | rvpm               | -   | -     | -   | removed from CRAN (do not use) |
 | 11  | multicore          | -   | -     | -   | removed from CRAN (do not use) |
