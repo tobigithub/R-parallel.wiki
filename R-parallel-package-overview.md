@@ -5,15 +5,15 @@ I understand that packages that support running code on large clusters need othe
 | Num | R package | WIN | LINUX | MAC | Information                    |
 |-----|--------------------|-----|-------|-----|--------------------------------|
 | 1   | [doParallel](https://cran.r-project.org/web/packages/doParallel/index.html)         | Y   | Y     | Y   | merger of doSNOW and doMC      |
-| 2   | [parallel]           |     |       |     | merger of snow and multicore   |
-| 3   | [snowfall]           |     |       |     | wrapper for snow               |
-| 4   | [snow]               |     |       |     |                                |
-| 5   | [doSNOW]             | Y   | Y     | Y   |                                |
-| 6   | [doMC]               | N   | Y     | Y   | use doParallel                 |
-| 7   | [snowfall]           |     |       |     |                                |
-| 8   | [Rmpi]               |     |       |     |                                |
-| 9   | [doMPI]              |     |       |     |                                |
-| 10  | [doRNG]             |     |       |     | parallel foreach loops         |
+| 2   | [parallel](https://cran.r-project.org/web/packages/parallel/index.html)           |     |       |     | merger of snow and multicore   |
+| 3   | [snowfall](https://cran.r-project.org/web/packages/snowfall/index.html)           |     |       |     | wrapper for snow               |
+| 4   | [snow](https://cran.r-project.org/web/packages/snow/index.html)               |     |       |     |                                |
+| 5   | [doSNOW](https://cran.r-project.org/web/packages/doSNOW/index.html)             | Y   | Y     | Y   |                                |
+| 6   | [doMC](https://cran.r-project.org/web/packages/doMC/index.html)               | N   | Y     | Y   | use doParallel                 |
+| 7   | [snowfall](https://cran.r-project.org/web/packages/snowfall/index.html)           |     |       |     |                                |
+| 8   | [Rmpi](https://cran.r-project.org/web/packages/Rmpi/index.html)               |     |       |     |                                |
+| 9   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              |     |       |     |                                |
+| 10  | [doRNG](https://cran.r-project.org/web/packages/doRNG/index.html)             |     |       |     | parallel foreach loops         |
 | 11  | rvpm               | -   | -     | -   | removed from CRAN (do not use) |
 | 12  | multicore          | -   | -     | -   | removed from CRAN (do not use) |
 
