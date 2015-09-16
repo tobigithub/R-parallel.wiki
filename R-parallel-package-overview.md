@@ -11,7 +11,7 @@ I understand that packages that support running code on large clusters need othe
 | 5   | [doSNOW](https://cran.r-project.org/web/packages/doSNOW/index.html)             | Y   | Y     | Y   | Foreach parallel for snow                               |
 | 6   | [doMC](https://cran.r-project.org/web/packages/doMC/index.html)               | N   | Y     | Y   | use doParallel                 |
 | 7   | [Rmpi](https://cran.r-project.org/web/packages/Rmpi/index.html)               | Y     | Y       | Y     | Message Passing Interface for R                                |
-| 8   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              | N     | Y        | Y      |                                |
+| 8   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              | N     | Y        | Y      | Foreach parallel for Rmpi                               |
 | 9  | [doRNG](https://cran.r-project.org/web/packages/doRNG/index.html)             | Y     | Y       | Y     | parallel foreach loops         |
 |
 | 10  | rvpm               | -   | -     | -   | removed from CRAN (do not use) |
