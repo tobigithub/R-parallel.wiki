@@ -4,7 +4,8 @@ I understand that packages that support running code on large clusters need othe
 
 | Num | R package | WIN | LINUX | MAC | Information                    |
 |-----|--------------------|-----|-------|-----|--------------------------------|
-| 1   | doParallel         | Y   | Y     | Y   | merger of doSNOW and doMC      |
+| 1   | [doParallel]         | Y   | Y     | Y   | merger of doSNOW and doMC      |
+
 | 2   | parallel           |     |       |     | merger of snow and multicore   |
 | 3   | snowfall           |     |       |     | wrapper for snow               |
 | 4   | snow               |     |       |     |                                |
