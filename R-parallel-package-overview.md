@@ -10,7 +10,7 @@ I understand that packages that support running code on large clusters need othe
 | 4   | [snow](https://cran.r-project.org/web/packages/snow/index.html)               |     |       |     |                                |
 | 5   | [doSNOW](https://cran.r-project.org/web/packages/doSNOW/index.html)             | Y   | Y     | Y   |                                |
 | 6   | [doMC](https://cran.r-project.org/web/packages/doMC/index.html)               | N   | Y     | Y   | use doParallel                 |
-| 7   | [snowfall](https://cran.r-project.org/web/packages/snowfall/index.html)           |     |       |     |                                |
+|
 | 8   | [Rmpi](https://cran.r-project.org/web/packages/Rmpi/index.html)               |     |       |     |                                |
 | 9   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              | N     | Y        | Y      |                                |
 | 10  | [doRNG](https://cran.r-project.org/web/packages/doRNG/index.html)             |     |       |     | parallel foreach loops         |
