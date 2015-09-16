@@ -6,6 +6,9 @@ I understand that packages that support running code on large clusters need othe
 
 Links: 
 
+
 * [A Survey of R Software for Parallel Computing] (http://pubs.sciepub.com/ajams/2/4/9/) - Esam Mahdi
+
+* [CRAN Parallel package overview] (https://cran.r-project.org/web/views/HighPerformanceComputing.html) - High Performance Computing with R
 
 * [Difference or parallel packages] (http://stackoverflow.com/questions/28989855/the-difference-between-domc-and-doparallel-in-r) explains some heritage of R parallel packages
