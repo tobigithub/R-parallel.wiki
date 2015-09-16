@@ -4,7 +4,7 @@ I understand that parallel packages that support large clusters have other requi
 
 | Num | Package  | WIN | LINUX | MAC | Information | GitHub LOC
 |-----|--------------------|-----|-------|-----|-----------------|-------|
-| 1   | [doParallel](https://cran.r-project.org/web/packages/doParallel/index.html)         | Y   | Y     | Y   | merger of doSNOW and doMC      |
+| 1   | [doParallel](https://cran.r-project.org/web/packages/doParallel/index.html)         | Y   | Y     | Y   | merger of doSNOW and doMC      | |
 | 2   | [parallel](http://stat.ethz.ch/R-manual/R-devel/library/parallel/html/00Index.html)           | Y       | Y         | Y       | In R core (not CRAN), merger of snow and multicore   |
 | 3   | [snowfall](https://cran.r-project.org/web/packages/snowfall/index.html)           | Y       | Y         | Y       | wrapper for snow               |
 | 4   | [snow](https://cran.r-project.org/web/packages/snow/index.html)               | Y     | Y      | Y    |Network of Workstations                                |
