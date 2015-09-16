@@ -126,7 +126,7 @@ The 10 second benchmark (each run optimized to run roughly 10 seconds) speaks vo
 
 ```R
 # Run the new R Benchmark v3.0 (10s) (10 seconds each)
-source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R-benchmark-30.R"))
+source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R-benchmark-30-10s.R"))
 # Total time: 150 seconds on (2x Xeon E5-2687W 3.1 GHz)
 ```
 
