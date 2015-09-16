@@ -4,8 +4,8 @@ I understand that parallel packages that support large clusters have other requi
 
 | Num | R parallel package  | WIN | LINUX | MAC | Information | GitHub LOC
 |-----|--------------------|-----|-------|-----|-----------------|-------|
-| 1   | [doParallel](https://cran.r-project.org/web/packages/doParallel/index.html)         | Y   | Y     | Y   | merger of doSNOW and doMC      |[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
-| 2   | [parallel](http://stat.ethz.ch/R-manual/R-devel/library/parallel/html/00Index.html)           | Y       | Y         | Y       | In R core (not CRAN), merger of snow and multicore   |[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
+| 1   | [doParallel](https://cran.r-project.org/web/packages/doParallel/index.html)         | Y   | Y     | Y   | merger of doSNOW and doMC      |[979](https://github.com/search?l=r&q=doParallel&type=Code&utf8=%E2%9C%93) |
+| 2   | [parallel](http://stat.ethz.ch/R-manual/R-devel/library/parallel/html/00Index.html)           | Y       | Y         | Y       | In R core (not CRAN), merger of snow and multicore   |[979](https://github.com/search?l=r&q=parallel&type=Code&utf8=%E2%9C%93) |
 | 3   | [snowfall](https://cran.r-project.org/web/packages/snowfall/index.html)           | Y       | Y         | Y       | wrapper for snow |[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
 | 4   | [snow](https://cran.r-project.org/web/packages/snow/index.html)               | Y     | Y      | Y    |Network of Workstations |[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
 | 5   | [doSNOW](https://cran.r-project.org/web/packages/doSNOW/index.html)             | Y   | Y     | Y   | Foreach parallel for snow |[979](https://github.com/search?l=r&q=doSNOW&type=Code&utf8=%E2%9C%93) |
