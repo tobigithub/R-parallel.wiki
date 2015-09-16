@@ -142,9 +142,8 @@ source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R
 
 
 ----
-### Fire all threads benchmark
-Firing up threads can take a substantial amount of time, especially if the runtime in relation is very short,
-hence seconds are needed to invoke the parallel machinery, but the calculation itself is even shorter. In such a case running code sequential maybe preferred.
+### Firing all empty threads benchmark
+Firing up threads can take a substantial amount of time, so called overhead, especially if the runtime in relation is very short. Seconds are needed to invoke the parallel machinery, running actual computational code that only requires microseconds would not be useful to parallelize. In such a case running code sequential maybe preferred. The following benchmark calculates the overhead that is needed to run such computations. In the Windows Task Manager (Ctrl-Alt-Del) observe the multiple conhost.exe and rscript.exe child processes as they built up and are destroyed at the end of the (empty) calculation.
 
 ````R
   
