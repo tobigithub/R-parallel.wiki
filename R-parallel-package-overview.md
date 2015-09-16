@@ -5,7 +5,7 @@ I understand that packages that support running code on large clusters need othe
 | Num | R package | WIN | LINUX | MAC | Information                    |
 |-----|--------------------|-----|-------|-----|--------------------------------|
 | 1   | [doParallel](https://cran.r-project.org/web/packages/doParallel/index.html)         | Y   | Y     | Y   | merger of doSNOW and doMC      |
-| 2   | [parallel](https://cran.r-project.org/web/packages/parallel/index.html)           |     |       |     | merger of snow and multicore   |
+| 2   | [parallel](https://cran.r-project.org/web/packages/parallel/index.html)           |     |       |     | R core, merger of snow and multicore   |
 | 3   | [snowfall](https://cran.r-project.org/web/packages/snowfall/index.html)           |     |       |     | wrapper for snow               |
 | 4   | [snow](https://cran.r-project.org/web/packages/snow/index.html)               |     |       |     |                                |
 | 5   | [doSNOW](https://cran.r-project.org/web/packages/doSNOW/index.html)             | Y   | Y     | Y   |                                |
