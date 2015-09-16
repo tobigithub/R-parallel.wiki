@@ -1,6 +1,6 @@
 The world of parallel R packages is wonderfully cluttered and I think based on the OS divergence (Linux, Mac, Win) plus the history of clusters, grids and now clouds. The reason that many parallel code snippets do not work out of the box (see R parallel issues on [stackexchange.com] (www.stackexchange.com) and [stackoverflow.com] (www.stackoverflow.com)) and endless discussions about simple parallel code is what we get. 
 
-I understand that packages that support running code on large clusters need other requirements than those for simple multi CPU workstations and therefore I can offer no remedy, just some simple guidance in tables and text. There are some OpenCL and CUDA packages, few have Windows support, the list below is a compilation of commonly used packages.
+I understand that packages that support running code on large clusters need other requirements than those for simple multi CPU workstations and therefore I can offer no remedy, just some simple guidance in tables and text. There are some OpenCL and CUDA packages, few have Windows support, the list below is a compilation of the most commonly used R packages.
 
 | Num | Package  | WIN | LINUX | MAC | Information                    |
 |-----|--------------------|-----|-------|-----|--------------------------------|
