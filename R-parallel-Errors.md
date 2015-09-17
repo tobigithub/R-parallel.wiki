@@ -76,6 +76,7 @@ Error in get(name, envir = asNamespace(pkg), inherits = FALSE) :
   object 'mcfork' not found
 
 ````
+
+**Solution:** Do not use Windows, just kidding, no seriously, just kidding.
 See also example code that will [not run under Windows] (http://stackoverflow.com/questions/27726134/how-to-track-progress-in-mclapply-in-r-in-parallel-package)
 ----
-
