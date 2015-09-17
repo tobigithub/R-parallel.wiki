@@ -62,3 +62,15 @@ Timing stopped at: 0 0 0
 **Solution:** See [mclapply-WIN-hack] (http://www.stat.cmu.edu/~nmv/2014/07/14/implementing-mclapply-on-windows/)
 
 ----
+
+###  object 'mcfork' not found
+Explained in the [mcfork {parallel} documentation] (https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/mcfork.html), question is, why deploy it in the first place when it is not working under Windows? These errors really go on my nerves. Basically every second code snippet for R parallel does not work under Windows. Reminds me of the [DLL hell](http://www.drdobbs.com/windows/a-brief-history-of-windows-programming-r/225701475) under Windows. Now its R dependency and R library hell for the poor Windows guys (sob).
+
+````R
+# example code not working under Windows
++   if (inherits(parallel:::mcfork(), "masterProcess")) {
+````
+
+See also example code that will [not run under Windows] (http://stackoverflow.com/questions/27726134/how-to-track-progress-in-mclapply-in-r-in-parallel-package)
+----
+
