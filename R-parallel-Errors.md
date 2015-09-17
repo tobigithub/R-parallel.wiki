@@ -64,7 +64,7 @@ Timing stopped at: 0 0 0
 ----
 
 ###  object 'mcfork' not found
-Explained in the [mcfork {parallel} documentation] (https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/mcfork.html), question is, why deploy it in the first place when it is not working under Windows? These errors really go on my nerves. Basically every second code snippet for R parallel does not work under Windows. Reminds me of the [DLL hell](http://www.drdobbs.com/windows/a-brief-history-of-windows-programming-r/225701475) under Windows. Now its _R dependency hell_ and _R library hell_ for the poor Windows guys (sob).
+Explained in the [mcfork {parallel} documentation] (https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/mcfork.html). These are low-level functions, not available on Windows, and not exported from the namespace. Question is, why deploy it in the first place when it is not working under Windows? These errors really go on my nerves. Basically every second code snippet for R parallel does not work under Windows. Reminds me of the [DLL hell](http://www.drdobbs.com/windows/a-brief-history-of-windows-programming-r/225701475) under Windows. Now its _R dependency hell_ and _R library hell_ for the poor Windows guys (sob).
 
 ````R
 # example code not working under Windows
@@ -77,6 +77,6 @@ Error in get(name, envir = asNamespace(pkg), inherits = FALSE) :
 
 ````
 
-**Solution:** Do not use Windows, just kidding, no seriously, just kidding. See also example code that will [not run under Windows] (http://stackoverflow.com/questions/27726134/how-to-track-progress-in-mclapply-in-r-in-parallel-package)
+**Solution:** [Do not use Windows] ((https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/mcfork.html)), just kidding, no seriously, just kidding. See also example code that will [not run under Windows] (http://stackoverflow.com/questions/27726134/how-to-track-progress-in-mclapply-in-r-in-parallel-package)
 
 ----
