@@ -163,7 +163,8 @@ Firing up threads can take a substantial amount of time, so called overhead, esp
     cat(as.numeric(t/32),"sec. per thread\n")	
     
 ````
-The result for a 32 thread engine would be below and is a substantial amount of time:
+The result for a 32 thread engine would be below and is a substantial amount of time, under higher clocked systems such as > 4 Ghz the times can be as low as 0.04 sec per thread, furthermore such times for a local machine are ok as long as the true code runs long enough. 
+
 ````R
 socket cluster with 32 nodes on host ‘localhost’
 14.33419  sec total
