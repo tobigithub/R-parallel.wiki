@@ -34,7 +34,7 @@ Error in gzfile(file, "rb") : all connections are in use
 
 ----
 
-### lib is not writable
+### lib is not writable under Windows
 
 ````R
 > install.packages("doParallel")
