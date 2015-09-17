@@ -44,3 +44,21 @@ Error in install.packages("doParallel") : unable to install packages
 ````
 **Solution:** Packages under Windows 7, Win8, Win10 need to be installed into a user directory (C:\R\R-3.2.2), or R needs to be started as Administrator (in start menu or Explorer use mouse right-click, then _run as administrator_).
 
+----
+
+### 'mc.cores' > 1 is not supported on Windows under mclapply
+A command such as mclapply "mc.cores=8" will not run under Windows. 
+
+````R
+system.time({out=mclapply(X=1:n,FUN = f, mc.cores=8)
+out = unlist(out)})
+````
+````R
+Error in mclapply(X = 1:n, FUN = f, mc.cores = 8) : 
+  'mc.cores' > 1 is not supported on Windows
+Timing stopped at: 0 0 0 
+
+````
+**Solution:** See [mclapply-WIN-hack] (http://www.stat.cmu.edu/~nmv/2014/07/14/implementing-mclapply-on-windows/)
+
+----
