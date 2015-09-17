@@ -63,7 +63,7 @@ Timing stopped at: 0 0 0
 
 ----
 
-###  object 'mcfork' not found
+###  object 'mcfork' not found under Windows
 Explained in the [mcfork {parallel} documentation] (https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/mcfork.html). These are low-level functions, not available on Windows, and not exported from the namespace. Question is, why deploy it in the first place when it is not working under Windows? These errors really go on my nerves. Basically every second code snippet for R parallel does not work under Windows. Reminds me of the [DLL hell](http://www.drdobbs.com/windows/a-brief-history-of-windows-programming-r/225701475) under Windows. Now its _R dependency hell_ and _R library hell_ for the poor Windows guys (sob).
 
 ````R
