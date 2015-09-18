@@ -112,4 +112,6 @@ stopCluster(cl)
 ### foreach - Error in { : task 1 failed - could not find function
 
 Solution, the packages with the failing functions need to be distributed to all cluster nodes via the 
-switch (Example .packages='randomForest'). 
+switch (Example .packages='randomForest'). :+1: 
+
+----
