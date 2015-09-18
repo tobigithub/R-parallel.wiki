@@ -82,3 +82,30 @@ Error in get(name, envir = asNamespace(pkg), inherits = FALSE) :
 **Solution:** [Do not use Windows](https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/mcfork.html), just kidding, no seriously, just kidding. See also example code that will [not run under Windows] (http://stackoverflow.com/questions/27726134/how-to-track-progress-in-mclapply-in-r-in-parallel-package)
 
 ----
+
+### executing %dopar% sequentially: no parallel backend registered 
+
+````R
+Warning message:
+> rf <- foreach(ntree=rep(250, 4), .combine=combine, .packages='randomForest') %dopar%
++ randomForest(x, y, ntree=ntree)
+Warning message:
+executing %dopar% sequentially: no parallel backend registered 
+````
+**Solution:** Register a parallel backend using library(doParallel) or library(parallel) 
+
+````R
+### Load parallel libraries (doMc or snow also work)
+library(doParallel)
+library(foreach)
+### Register parallel backend
+cl <- makeCluster(detectCores())
+registerDoParallel(cl)
+getDoParWorkers()
+#insert code here
+### Stop cluster
+stopCluster(cl)
+````
+
+----
+
