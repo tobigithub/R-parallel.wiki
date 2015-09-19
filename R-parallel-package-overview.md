@@ -7,7 +7,6 @@ The world of parallel R packages is wonderfully cluttered and is based on OS div
 Photo: [Tony Hisgett@Flickr] (https://www.flickr.com/photos/hisgett/6959548877)   
 
 --
-
 I understand that parallel packages that support large clusters have other requirements such as complex schedulers than those for simple multi CPU workstations and therefore I can offer no remedy, just some simple guidance in tables and text. There are also some OpenCL and CUDA packages, few have Windows support, the list below is a compilation of the most commonly used R packages.
 
 | Num | R parallel package  | WIN | LINUX | MAC | Information | GitHub LOC
