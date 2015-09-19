@@ -11,6 +11,8 @@
 
 * [RevolutionAnalytics MKL Engine] (http://www.r-bloggers.com/how-the-mkl-speeds-up-revolution-r-open/) - how parallelism speeds up matrix operations
 
-* [Parallel computing in R](http://www.r-bloggers.com/parallel-computing-in-r/) - a comparison of snow, mclapply, snowfall and parLapply.
+* [Parallel computing in R] (http://www.r-bloggers.com/parallel-computing-in-r/) - a comparison of snow, mclapply, snowfall and parLapply.
+
+* [Benchmarking and profiling in R] (https://github.com/lgatto/R-bmark-prof-optim/blob/master/bmark-prof-optim.md) - instructions for R coders by Laurent Gatto, the repository also includes teaching material and R code.
 
 * [A Fundamental Turn Toward Concurrency in Software] (http://www.gotw.ca/publications/concurrency-ddj.htm) - essay by Herb Sutter 
