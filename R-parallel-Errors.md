@@ -118,7 +118,7 @@ stopCluster(cl)
 
 ### R has stopped working
 
-[!](https://cloud.githubusercontent.com/assets/2569565/9978300/21dcc4f2-5edc-11e5-8692-463dbe2264fd.png)
+![R has stopped working](https://cloud.githubusercontent.com/assets/2569565/9978300/21dcc4f2-5edc-11e5-8692-463dbe2264fd.png)
 
 **Solution:** Restart. You are doomed. People used to blame Windows for bugs etc, turned out the program writers and programmers of independent libraries and programs caused most errors.
 
