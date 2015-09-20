@@ -11,10 +11,11 @@ source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/c
 
 ![dosnow-120-nodes-cluster](https://cloud.githubusercontent.com/assets/2569565/9982138/b34c3cf6-5f86-11e5-9ab4-f201f91b9610.PNG)
 
-* Code: 
-[create-120node-doSNOW-cluster.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-snippets/create-120node-doSNOW-cluster.R) 
+##Source Code: 
 
-[create-64node-doSNOW-cluster.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-snippets/create-64node-doSNOW-cluster.R)
+* [create-120node-doSNOW-cluster.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-snippets/create-120node-doSNOW-cluster.R) 
+
+* [create-64node-doSNOW-cluster.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-snippets/create-64node-doSNOW-cluster.R)
 
 ----
 
