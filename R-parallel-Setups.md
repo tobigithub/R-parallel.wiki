@@ -83,8 +83,32 @@ stopCluster(cluster)
 ```
 -----
 
+### library () installation
+
+```R
+
+```
+-----
+
+### library () installation
+
+```R
+
+```
+-----
+
+### library () installation
+
+```R
+
+```
+-----
+
 **Other packages:** doMC, doSMP, doSNOW, foreach
 
 **Links:**
 
-[R and reproducibility] (http://www.slideshare.net/RevolutionAnalytics/r-reproducibility) - some slides with ideas about running reproducible R code 
+* [R and reproducibility] (http://www.slideshare.net/RevolutionAnalytics/r-reproducibility) - some slides with ideas about running reproducible R code 
+
+* [Docker for R - Rocker] (http://dirk.eddelbuettel.com/blog/2014/10/23/)
+
