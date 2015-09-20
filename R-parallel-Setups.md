@@ -36,13 +36,14 @@ IP:127.0.0.1 Port 11414
 It is important to make sure the stopCluster(cl) is always used at the end, because otherwise [Rscript zombies] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Errors#r-engine-killed-or-unresponsive) will linger around and harass the system by eating memory and CPU. Opening the taskmanager (Ctrl-Alt-Del) and show processes will allow to see a number of conhost.exe and rscript.exe child processes. 
 
 
------
+------
 
 
 ### library (doSNOW) installation
 The doSNOW package is a "foreach" parallel adaptor for the snow package. The installation of doSNOW requires a number of dependent packages including foreach, iterators and snow. The options for registering the doSNOW cluster include "SOCK", "PVM", "MPI", and "NWS", for multi-core computers and simple Windows clusters the "SOCK" type is recommended. 
 
 ```R
+
 ### Installation of the doSNOW parallel library with all dependencies
 chooseCRANmirror()
 install.packages("doSNOW", dependencies = c("Depends", "Imports")) 
@@ -58,7 +59,9 @@ install.packages("doSNOW", dependencies = c("Depends", "Imports"))
 # load doSnow library
 library(doSNOW)
 
-# create compute cluster of 
+# Create compute cluster of 4 (try 64)
+# One can increase up to 128 nodes
+# Each node requires 44 Mbyte RAM under WINDOWS.
 cluster = makeCluster(4, type = "SOCK")
 
 # register the cluster
@@ -68,8 +71,6 @@ registerDoSNOW(cluster)
 
 # stop cluster and remove clients
 stopCluster(cluster)
-
-
 ```
 
 -----
