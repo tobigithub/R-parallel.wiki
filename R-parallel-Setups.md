@@ -38,9 +38,10 @@ It is important to make sure the stopCluster(cl) is always used at the end, beca
 
 ------
 
-
 ### library (doSNOW) installation
-The doSNOW package is a "foreach" parallel adaptor for the snow package. The installation of doSNOW requires a number of dependent packages including foreach, iterators and snow. The options for registering the doSNOW cluster include "SOCK", "PVM", "MPI", and "NWS", for multi-core computers and simple Windows clusters the "SOCK" type is recommended. 
+The doSNOW package is a "foreach" parallel adaptor for the snow package. The installation of doSNOW requires a number of dependent packages including foreach, iterators and snow. The options for registering the doSNOW cluster include "SOCK", "PVM", "MPI", and "NWS", for multi-core computers and simple Windows clusters the "SOCK" type is recommended. The number of connections for snow and doSNOW is currently limited to 128 nodes (see R source code connections.c). 
+
+Once can simply increase the number of local cluster nodes to 128, each rscript.exe requires around 44 MByte RAM so around 6-8 GByte RAM are required to create a snow 128 node cluster. Even if the computer has a lower CPU core count the cluster can be started. Using a local workstation cluster with nNodes > nThreads will not increase performance.
 
 ```R
 
