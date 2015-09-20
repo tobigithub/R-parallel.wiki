@@ -32,7 +32,7 @@ Timing stopped at: 1.47 0.35 69.5
 Error in gzfile(file, "rb") : all connections are in use
 
 ````
-**Solution:** None, its a snow limitation for max 127 nodes (2015). Tts not a Windows threading limitation, however can be a memory limitation, because each rscript.exe  (+conhost.exe) require at leat 44 MByte RAM.
+**Solution:** None, its a snow limitation for max 127 nodes (2015). This is not a Windows threading limitation, however can be a memory limitation, because each rscript.exe  (+conhost.exe) require at least 44 MByte RAM each. For a local Windows snow cluster with 99 clients 4 Gbyte RAM are required.
 
 ----
 
