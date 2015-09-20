@@ -40,11 +40,38 @@ It is important to make sure the stopCluster(cl) is always used at the end, beca
 
 
 ### library (doSNOW) installation
-The doSNOW package is a "foreach" parallel adaptor for the snow package. The installation of doSNOW requires a number of dependent packages including foreach, iterators and snow. The options for registering the doSNOW cluster include "SOCK", "PVM", "MPI", and "NWS", for a simple Windows cluster the "SOCK" type is recommended. 
+The doSNOW package is a "foreach" parallel adaptor for the snow package. The installation of doSNOW requires a number of dependent packages including foreach, iterators and snow. The options for registering the doSNOW cluster include "SOCK", "PVM", "MPI", and "NWS", for multi-core computers and simple Windows clusters the "SOCK" type is recommended. 
 
 ```R
+### Installation of the doSNOW parallel library with all dependencies
+chooseCRANmirror()
+install.packages("doSNOW", dependencies = c("Depends", "Imports")) 
+
+##Loading required package: foreach
+##foreach: simple, scalable parallel programming from Revolution Analytics
+##Use Revolution R for scalability, fault tolerance and more.
+##http://www.revolutionanalytics.com
+##Loading required package: iterators
+##Loading required package: snow
+
+# Cluster
+# load doSnow library
+library(doSNOW)
+
+# create compute cluster of 
+cluster = makeCluster(4, type = "SOCK")
+
+# register the cluster
+registerDoSNOW(cluster)
+
+# insert parallel computation here
+
+# stop cluster and remove clients
+stopCluster(cluster)
+
 
 ```
+
 -----
 
 ### library () installation
