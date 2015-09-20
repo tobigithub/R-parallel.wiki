@@ -1,6 +1,6 @@
 Simplified setups for the most common parallel packages are collected here. Many of the examples will work on OSX, Windows and LINUX. For the sake of laziness ***I focus mostly on Windows***. R has a decent history of messing up working code after [package updates] (http://stackoverflow.com/search?q=R+package+update+), and although many problems can be solved by experts the setup and use of old working scripts can be quite frustrating. All setups were performed on a fresh install of R 3.2.2 under Windows. Here we go.
 
-### library (doParallel)
+### library (doParallel) installation
 This gist describes the installation of the doParallel package, if errors occur during installation check the R-parallel [error page] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Errors#lib-is-not-writable). Common installation errors include that R needs to be run as administrator or better installed into a different user directory.
 
 ```R
@@ -39,7 +39,16 @@ It is important to make sure the stopCluster(cl) is always used at the end, beca
 -----
 
 
-### library (doSNOW)
+### library (doSNOW) installation
+The installation of doSNOW requires a number of dependent packages including foreach, iterators and snow. The options for registering the doSNOW cluster include "SOCK", "PVM", "MPI", and "NWS", for a simple Windows cluster the "SOCK" type is recommended. 
+
+```R
+
+```
+-----
+
+### library () installation
+
 ```R
 
 ```
