@@ -110,5 +110,5 @@ stopCluster(cluster)
 
 * [R and reproducibility] (http://www.slideshare.net/RevolutionAnalytics/r-reproducibility) - some slides with ideas about running reproducible R code 
 
-* [Docker for R - Rocker] (http://dirk.eddelbuettel.com/blog/2014/10/23/)
+* [Docker for R - Rocker] (http://dirk.eddelbuettel.com/blog/2014/10/23/) - how to deplay R code with all dependencies and program settings for better reproducibility
 
