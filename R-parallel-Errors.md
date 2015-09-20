@@ -22,7 +22,7 @@ In special case of xcms, uninstall Rmpi and snow will be used.
 
 ---
 
-### SNOW
+### SNOW and doSNOW - all connections are in use
 This happens when snow is invoked by xcms with 128 threads under WIndows. Error output is different from R to R version.. [XCMS library](https://github.com/sneumann/xcms/blob/master/R/MPI.R)
 ````
 Starting snow cluster with 128 local sockets.
@@ -32,7 +32,7 @@ Timing stopped at: 1.47 0.35 69.5
 Error in gzfile(file, "rb") : all connections are in use
 
 ````
-**Solution:** None, its not a Windows threading limitation, not a memory limitation.
+**Solution:** None, its a snow limitation for max 127 nodes (2015). Tts not a Windows threading limitation, however can be a memory limitation, because each rscript.exe  (+conhost.exe) require at leat 44 MByte RAM.
 
 ----
 
