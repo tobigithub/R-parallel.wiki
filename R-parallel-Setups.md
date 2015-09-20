@@ -39,7 +39,7 @@ It is important to make sure the stopCluster(cl) is always used at the end, beca
 -----
 
 
-### library (snow)
+### library (doSNOW)
 ```R
 
 ```
