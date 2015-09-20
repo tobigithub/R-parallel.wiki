@@ -27,9 +27,9 @@ This happens when any parallel library such as snow is invoked with 128 threads 
 ````C
 *  Source: R/src/main/connections.c
 *  R : A Computer Language for Statistical Data Analysis
-#define NCONNECTIONS 128 /* snow needs one per slave node */
+   #define NCONNECTIONS 128 /* snow needs one per slave node */
 ````
-That means any local cluster will never be able to exceed 128 nodes, unless R is recompiled. The error can be seen below 
+That means any local cluster will never be able to exceed 127 nodes, unless R is recompiled. The error can be seen below 
 
 ````R
 Starting snow cluster with 128 local sockets.
