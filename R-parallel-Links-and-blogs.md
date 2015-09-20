@@ -2,12 +2,13 @@
 
 Photo: [(Alan Cleaver@Flickr)] (https://www.flickr.com/photos/alancleaver/2378525120)
 
----
-
+--
 
 * **[Parallel R](http://proquest.safaribooksonline.com/book/programming/r/9781449317850)** - A book by: Q. Ethan McCallum; Stephen Weston, Publisher: O'Reilly Media, Inc., Pub. Date: 2011
 
-* [R High Performance Programming] (https://www.packtpub.com/application-development/r-high-performance-programming) - A book by: Aloysius Lim, William Tjhi. Code examples from the book can be found [here] (https://github.com/r-high-performance-programming/rhpp-2015).
+*  **[R High Performance Programming] (https://www.packtpub.com/application-development/r-high-performance-programming)** - A book by: Aloysius Lim, William Tjhi. Code examples from the book can be found [here] (https://github.com/r-high-performance-programming/rhpp-2015).
+
+--
 
 * [High Performance Computing with R] (https://cran.r-project.org/web/views/HighPerformanceComputing.html) - An overview of different R packages and explicit parallelism, implicit parallelism, grid computing, MapReduce and HaDOOP and applications. 
 
