@@ -25,6 +25,11 @@ I understand that parallel packages that support large clusters have other requi
 | 12  | rvpm               | -   | -     | -   | removed from CRAN (do not use) |
 | 13  | multicore          | -   | -     | -   | removed from CRAN (do not use) |
 
+**Which library to use for Windows?** I think the R core library(parallel) and the library(doParallel), library(doSNOW) were the least painful to install and almost worked out of the box. 
+
+**Which libraries not to use for Windows?** I think all the code that requires the not supported libraries (rvpm or multicore) should not be used. Examples maybe ported. Also doMC is not supported under Windows and library(Rmpi) requires the installation of OpenMPI or MPICH. Both  OpenMPI or MPICH work fine under Windows, but once R gets involved the library settings, DLL calls and other setups will not work out of the box. 
+
+**Which parallel libraries to use for OSX and LINUX?** I think library(parallel) and those with the most examples or lines of code (LOC), see table  above, because that could provide some good examples. 
 
 ---
 
