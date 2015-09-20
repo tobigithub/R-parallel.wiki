@@ -40,7 +40,7 @@ It is important to make sure the stopCluster(cl) is always used at the end, beca
 
 
 ### library (doSNOW) installation
-The installation of doSNOW requires a number of dependent packages including foreach, iterators and snow. The options for registering the doSNOW cluster include "SOCK", "PVM", "MPI", and "NWS", for a simple Windows cluster the "SOCK" type is recommended. 
+The doSNOW package is a "foreach" parallel adaptor for the snow package. The installation of doSNOW requires a number of dependent packages including foreach, iterators and snow. The options for registering the doSNOW cluster include "SOCK", "PVM", "MPI", and "NWS", for a simple Windows cluster the "SOCK" type is recommended. 
 
 ```R
 
