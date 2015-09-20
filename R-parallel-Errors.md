@@ -55,7 +55,7 @@ Error in install.packages("doParallel") : unable to install packages
 ----
 
 ### 'mc.cores' > 1 is not supported on Windows under mclapply
-A command such as mclapply "mc.cores=8" will not run under Windows. 
+A command such as mclapply "mc.cores=8" will not run under Windows. That includes all forking commands from the library(parallel), these are library(multicore) solutions that are not supported under Windows. 
 
 ````R
 system.time({out=mclapply(X=1:n,FUN = f, mc.cores=8)
@@ -67,7 +67,8 @@ Error in mclapply(X = 1:n, FUN = f, mc.cores = 8) :
 Timing stopped at: 0 0 0 
 
 ````
-**Solution:** See [mclapply-WIN-hack] (http://www.stat.cmu.edu/~nmv/2014/07/14/implementing-mclapply-on-windows/)
+**Solution:** 
+See [mclapply-WIN-hack] (http://www.stat.cmu.edu/~nmv/2014/07/14/implementing-mclapply-on-windows/)
 
 ----
 
