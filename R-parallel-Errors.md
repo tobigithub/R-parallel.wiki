@@ -177,6 +177,21 @@ Error in makeMPIcluster(spec, ...) :
 ````
 **Solution:**: Use Revolution PRO R Engine (I guess). Or install RMPI correctly.
 
+---- Snow cluster: nodes produced errors; first error: object 'x' not found
+
+````R
+> loopMax = 100
+> cl <- makeCluster(4,type="SOCK")
+> tm1 <- snow.time(clusterCall(cl, loopMax, function(x) for (i in 1:loopMax) sum(x), x))
+Error in checkForRemoteErrors(lapply(cl, recvResult)) : 
+  4 nodes produced errors; first error: could not find function "fun"
+
+Error in checkForRemoteErrors(lapply(cl, recvResult)) : 
+  4 nodes produced errors; first error: object 'loopMax' not found
+
+````
+**Solution:**: Variables and constants must be exported to each node, before doing any calculation. Under library(snow) use function clusterExport(cl, "var1", var2", "...") all included in quotation marks (weird).
+
 ----
 ### R has stopped working
 
