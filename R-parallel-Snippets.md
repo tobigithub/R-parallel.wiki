@@ -57,7 +57,7 @@ source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/c
 
 ![dosnow-120-nodes-cluster](https://cloud.githubusercontent.com/assets/2569565/9982138/b34c3cf6-5f86-11e5-9ab4-f201f91b9610.PNG)
 
-The figure above shows on the x-axis the time spent for calclations (in seconds) and on the y-axis the number of deployed nodes. A very lovely figure indeed.
+The figure above shows on the x-axis the time spent for calclations (in seconds) and on the y-axis the number of deployed nodes. On a higher clocked (4Ghz) Xeon or Core-i7 system the time maybe as low as six seconds. A very lovely figure indeed.
 
 **Source code**: 
 
