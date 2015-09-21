@@ -153,21 +153,37 @@ source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R
 Firing up threads can take a substantial amount of time, so called overhead, especially if the runtime in relation is very short. Seconds are needed to invoke the parallel machinery, running actual computational code that only requires microseconds would not be useful to parallelize. In such a case running code sequential maybe preferred. The following benchmark calculates the overhead that is needed to run such computations. In the Windows Task Manager (Ctrl-Alt-Del) observe the multiple conhost.exe and rscript.exe child processes as they built up and are destroyed at the end of the (empty) calculation.
 
 ````R
-  
-    # How long does it take to fire all threads
-    library(doParallel);
-    Sys.time()->start;
-    { 
-  	  cl <- makeCluster(detectCores()); 
+# How long does it take to fire empty threads  
+# Installation of the required library with all dependencies
+doInstall <- TRUE # Change to FALSE if you don't want packages installed.
+toInstall <- c("doParallel") 
+if((doInstall) && (!is.element(toInstall, installed.packages()[,1])))
+{
+	cat("Please install required package. Select server:"); chooseCRANmirror();
+	install.packages(toInstall, dependencies = c("Depends", "Imports")) 
+}
+    
+library(doParallel);
+   
+# how often to repeat the test
+n = 3
+Sys.time()->start;
+for (i in 1:n)
+{ 
+ 	  cl <- makeCluster(detectCores()); 
   	  registerDoParallel(cl);
-  	  getDoParWorkers(); 
+  	  #getDoParWorkers(); 
   	  stopCluster(cl); 
   	  
-    } 
-    cl;
-    t=(Sys.time()-start);
-    cat(as.numeric(t)," sec. total\n")
-    cat(as.numeric(t/32),"sec. per thread\n")	
+} 
+cl;
+t=(Sys.time()-start);
+cat(round(as.numeric(t/n),2)," sec total\n")
+cat(round(as.numeric(t/n/detectCores()),2),"sec. per thread\n")	
+    
+# clean up memory
+invisible(gc())
+    
     
 ````
 The result for a 32 thread engine would be below and is a substantial amount of time, under higher clocked systems such as > 4 Ghz the times can be as low as 0.04 sec per thread, furthermore such times for a local machine are ok as long as the true code runs long enough. 
