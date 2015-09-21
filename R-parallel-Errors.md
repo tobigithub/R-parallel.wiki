@@ -133,6 +133,28 @@ Loading required package: nws
 Error in make.socket(serverHost, port) : socket not established
 In addition: Warning message:
 ````
+````R
+library(doParallel); library(doSNOW);
+{         # doParallel
+	  cl <- makeCluster(detectCores()); registerDoParallel(cl);
+	  getDoParWorkers(); stopCluster(cl); 
+	  
+	  # let it snow (doSNOW)
+	  cl <- makeCluster(32,type="SOCK")
+	  stopCluster(cl)
+} 
+  	  
+{         
+	 # let it snow first (doSNOW)
+	 cl <- makeCluster(32,type="SOCK"); stopCluster(cl)
+
+	 # doParallel
+	 cl <- makeCluster(detectCores()); registerDoParallel(cl);
+	 getDoParWorkers(); stopCluster(cl); registerDoSEQ()
+} 
+
+````
+
 **Solution:** Use [registerDoSEQ()] (http://stackoverflow.com/questions/25097729/un-register-a-doparallel-cluster) Do NOT mix variables. Do NOT randomly copy/paste code examples (like my own code snippets). Clean up after you(r) code in R. Remove all your unused objects with remove(x) or here remove(cl) (does not help here). 
 
 ----
