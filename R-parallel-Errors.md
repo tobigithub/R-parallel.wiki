@@ -177,7 +177,8 @@ Error in makeMPIcluster(spec, ...) :
 ````
 **Solution:**: Use Revolution PRO R Engine (I guess). Or install RMPI correctly.
 
----- Snow cluster: nodes produced errors; first error: object 'x' not found
+---- 
+###Snow cluster: nodes produced errors; first error: object 'x' not found
 
 ````R
 > loopMax = 100
