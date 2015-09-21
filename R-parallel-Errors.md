@@ -135,7 +135,7 @@ In addition: Warning message:
 ````
 ````R
 library(doParallel); library(doSNOW);
-{         # doParallel
+{	  # doParallel
 	  cl <- makeCluster(detectCores()); registerDoParallel(cl);
 	  getDoParWorkers(); stopCluster(cl); 
 	  
