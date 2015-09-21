@@ -116,14 +116,15 @@ getDoParWorkers()
 stopCluster(cl)
 ````
 
-----
+-----
 
 ### foreach - Error in { : task 1 failed - could not find function
 
 **Solution:** the packages with the failing functions need to be distributed to all cluster nodes via the 
 ".packages" switch (Example: .packages='randomForest'). :+1: 
 
-----
+-----
+
 ### doParallel - socket not established
 This is a very funny error, it is really reproducible, at least I wasted my time on it. It basically occurs if doSNOW and doParallel are freshly installed after one another and code examples for both are run sequentially using the "cl" variable as cluster object (class(cl) = [1] "SOCKcluster" "cluster"). If that object can not be overwritten, it will create the subsequent error. A classical [cluster-fuck] (https://andrewferguson.net/2005/09/08/one-hell-of-a-clusterfuck/) for lazy typed languages, if I may say so. I blame the user.
 ````R
@@ -133,6 +134,26 @@ Error in make.socket(serverHost, port) : socket not established
 In addition: Warning message:
 ````
 **Solution:** Do NOT mix variables. Do NOT randomly copy/paste code examples (like my own code snippets). Clean up after you(r) code in R. Remove all your unused objects with remove(x) or here remove(cl). 
+
+----
+### R MSMPI.dll is missing
+This error occurs under the normal R 3.2.1. installation, when mixing doParallel and doSNOW code.
+
+![msmpi-dll-missing](https://cloud.githubusercontent.com/assets/2569565/9986734/0f7ba606-5ff5-11e5-98b4-629040222a95.PNG)
+
+````R
+Loading required package: Rmpi
+Error : .onLoad failed in loadNamespace() for 'Rmpi', details:
+  call: inDL(x, as.logical(local), as.logical(now), ...)
+  error: unable to load shared object 'z:/R/R-3.2.1/library/Rmpi/libs/x64/Rmpi.dll':
+  LoadLibrary failure:  The specified module could not be found.
+
+In addition: Warning message:
+package ‘Rmpi’ was built under R version 3.2.2 
+Error in makeMPIcluster(spec, ...) : 
+  the `Rmpi' package is needed for MPI clusters.
+````
+**Solution:**: Use Revolution PRO R Engine (I guess). Or install RMPI correctly.
 
 ----
 ### R has stopped working
