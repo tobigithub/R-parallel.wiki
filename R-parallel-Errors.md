@@ -124,6 +124,17 @@ stopCluster(cl)
 ".packages" switch (Example: .packages='randomForest'). :+1: 
 
 ----
+### doParallel - socket not established
+This is a very funny error, it is not really reproducible, at least I did not waste my time on it. It basically occurs if doSNOW and doParallel are freshly installed after one another and code examples for both are run sequentially using the "cl" variable as cluster object. If that object can not be overwritten, it will create the subsequent error. A classical [cluster-fuck] (https://andrewferguson.net/2005/09/08/one-hell-of-a-clusterfuck/) for lazy typed languages, if I may say so. I blame the user.
+````R
+> library(doParallel);
+Loading required package: nws
+Error in make.socket(serverHost, port) : socket not established
+In addition: Warning message:
+````
+**Solution:** Do NOT mix variables. Do NOT randomly copy/paste code examples (like my own code snippets). 
+
+----
 ### R has stopped working
 
 ![R has stopped working](https://cloud.githubusercontent.com/assets/2569565/9978363/930a3f36-5ede-11e5-9c3b-fd45aef7929e.png)
