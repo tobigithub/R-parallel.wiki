@@ -4,6 +4,52 @@ This page features a loose collection of parallel R code that works (# run). How
 This example creates a doSNOW cluster with 120 nodes and plots a Gantt chart. IT will work on any computer. Under Windows each rscript client require 44 Mb memory (120*44=5,280 Mbyte), hence 6 GByte RAM is needed. Execute the following code and you shall be rewarded with the pretty picture below. For lesser memory machines try the example with 64 nodes. R source code is linked below.
 
 ````R
+### Create doSNOW cluster with 120 nodes and plot Gantt chart
+### This works even on a single CPU computer
+### Each rscript client requires 44 Mb memory, hence 6 GByte RAM needed.
+### Example code from doSNOW package
+### Tobias Kind (2015)
+
+# Installation of the doSNOW parallel library with all dependencies
+# Installation of the doSNOW parallel library with all dependencies
+doInstall <- TRUE # Change to FALSE if you don't want packages installed.
+toInstall <- c("doSNOW") 
+if((doInstall) && (!is.element(toInstall, installed.packages()[,1])))
+{
+	cat("Please install required package. Select server:"); chooseCRANmirror();
+	install.packages(toInstall, dependencies = c("Depends", "Imports")) 
+}
+
+# load doSnow library
+library(doSNOW)
+
+# create a sockte cluster with 120 nodes (current max=128)
+# See R source connection.c which defines max number of nodes
+# define NCONNECTIONS 128 /* snow needs one per slave node */
+cl <- makeCluster(120,type="SOCK")
+
+# calculate some data points see plot(x)
+x <- rnorm(1000000)
+
+# time the snow cluster and plot Gantt chart (documentation)
+tm <- snow.time(clusterCall(cl, function(x) for (i in 1:100) sum(x), x))
+
+# print the node timings
+print(tm)
+
+#plot the  Gantt chart
+plot(tm)
+
+# stop the cluster
+stopCluster(cl)
+
+# remove the large x object and clean up memory
+remove(x); gc()
+
+### END
+````
+The link below is for quick access in PRO and Rstudio (https:// is not supported in original R).
+````R
 # Run the doSNOW 120 node cluster demo (copy/paste into R)
 source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/code-snippets/create-120node-doSNOW-cluster.R"))
 # Total time: 10 seconds 
