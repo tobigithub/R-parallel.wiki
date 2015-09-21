@@ -125,7 +125,7 @@ stopCluster(cl)
 
 ----
 ### doParallel - socket not established
-This is a very funny error, it is really reproducible, at least I wasted my time on it. It basically occurs if doSNOW and doParallel are freshly installed after one another and code examples for both are run sequentially using the "cl" variable as cluster object. If that object can not be overwritten, it will create the subsequent error. A classical [cluster-fuck] (https://andrewferguson.net/2005/09/08/one-hell-of-a-clusterfuck/) for lazy typed languages, if I may say so. I blame the user.
+This is a very funny error, it is really reproducible, at least I wasted my time on it. It basically occurs if doSNOW and doParallel are freshly installed after one another and code examples for both are run sequentially using the "cl" variable as cluster object (class(cl) = [1] "SOCKcluster" "cluster"). If that object can not be overwritten, it will create the subsequent error. A classical [cluster-fuck] (https://andrewferguson.net/2005/09/08/one-hell-of-a-clusterfuck/) for lazy typed languages, if I may say so. I blame the user.
 ````R
 > library(doParallel);
 Loading required package: nws
