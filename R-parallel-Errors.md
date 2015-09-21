@@ -179,6 +179,7 @@ Error in makeMPIcluster(spec, ...) :
 
 ---- 
 ###Snow cluster: nodes produced errors; first error: object 'x' not found
+This is a common error, assume the cluster node has no imprints, its an innocent infant, no constants, no variables, no knowledge. One need to tell that node *everything*. The proper function is clusterExport().
 
 ````R
 > loopMax = 100
@@ -189,8 +190,23 @@ Error in checkForRemoteErrors(lapply(cl, recvResult)) :
 
 Error in checkForRemoteErrors(lapply(cl, recvResult)) : 
   4 nodes produced errors; first error: object 'loopMax' not found
+````
+
+````R
+# Use of clusterExport to copy variables and functions to each node.
+library(doSNOW) # make sure library(doSNOW) is installed
+cl <- makeCluster(4,type="SOCK"); x <- rnorm(1000000); loopMax = 100
+cl <- makeCluster(4,type="SOCK"); 
+
+# Make sure all nodes know all variables and functions
+clusterExport(cl,"loopMax");
+
+# Run some code on a 4 socket snow cluster
+tm1 <- snow.time(clusterCall(cl, function(x) for (i in 1:loopMax) sum(x), x))
+print(tm1); plot(tm1); stopCluster(cl);
 
 ````
+
 **Solution:**: Variables and constants must be exported to each node, before doing any calculation. Under library(snow) use function clusterExport(cl, "var1", var2", "...") all included in quotation marks (weird).
 
 ----
