@@ -48,7 +48,7 @@ remove(x); gc()
 
 ### END
 ````
-The link below is for quick access in PRO and Rstudio (https:// is not supported in original R).
+The link below is for quick access in PRO and Rstudio (https:// is not supported in R).
 ````R
 # Run the doSNOW 120 node cluster demo (copy/paste into R)
 source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/code-snippets/create-120node-doSNOW-cluster.R"))
