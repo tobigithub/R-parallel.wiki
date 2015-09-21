@@ -68,7 +68,9 @@ Timing stopped at: 0 0 0
 
 ````
 **Solution:** 
-See [mclapply-WIN-hack] (http://www.stat.cmu.edu/~nmv/2014/07/14/implementing-mclapply-on-windows/)
+See [mclapply-WIN-hack] (http://www.stat.cmu.edu/~nmv/2014/07/14/implementing-mclapply-on-windows/)  
+See [Source on Github] (https://github.com/nathanvan/mcmc-in-irt/blob/master/post-10-mclapply-hack.R)
+
 
 ----
 
