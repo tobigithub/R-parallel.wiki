@@ -11,6 +11,8 @@ source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/c
 
 ![dosnow-120-nodes-cluster](https://cloud.githubusercontent.com/assets/2569565/9982138/b34c3cf6-5f86-11e5-9ab4-f201f91b9610.PNG)
 
+The figure above shows on the x-axis the time spent for calclations (in seconds) and on the y-axis the number of deployed nodes. A very lovely figure indeed.
+
 **Source code**: 
 
 * [create-120node-doSNOW-cluster.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-snippets/create-120node-doSNOW-cluster.R) 
