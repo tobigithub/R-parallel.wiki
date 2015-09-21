@@ -178,5 +178,12 @@ socket cluster with 32 nodes on host ‘localhost’
 0.4479435 sec. per thread
 ````
 
+**Code:**
+
+[Fire empty doSNOW threads] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-benchmarks/doSnow-fire-all-empty-threads.R)
+
+[Fire empty doParallel threads] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-benchmarks/doParallel-fire-all-empty-threads.R)
+
+----
 
 More to follow...
