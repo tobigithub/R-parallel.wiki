@@ -85,7 +85,6 @@ Explained in the [mcfork {parallel} documentation] (https://stat.ethz.ch/R-manua
 ````R
 Error in get(name, envir = asNamespace(pkg), inherits = FALSE) : 
   object 'mcfork' not found
-
 ````
 
 **Solution:** [Do not use Windows](https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/mcfork.html), just kidding, no seriously, just kidding. See also example code that will [not run under Windows] (http://stackoverflow.com/questions/27726134/how-to-track-progress-in-mclapply-in-r-in-parallel-package)
@@ -191,7 +190,7 @@ Error in checkForRemoteErrors(lapply(cl, recvResult)) :
 Error in checkForRemoteErrors(lapply(cl, recvResult)) : 
   4 nodes produced errors; first error: object 'loopMax' not found
 ````
-See below the working solution with the constant LoopMax exported by clusterExport(cl,"loopMax").
+See below the working solution with the constant LoopMax exported by using the function clusterExport(cl,"loopMax").
 ````R
 # Use of clusterExport to copy variables and functions to each node.
 library(doSNOW) # make sure library(doSNOW) is installed
@@ -203,10 +202,35 @@ clusterExport(cl,"loopMax");
 # Run some code on a 4 socket snow cluster
 tm1 <- snow.time(clusterCall(cl, function(x) for (i in 1:loopMax) sum(x), x))
 print(tm1); plot(tm1); stopCluster(cl);
-
 ````
 
 **Solution:**: Variables and constants must be exported to each node, before doing any calculation. Under library(snow) use function clusterExport(cl, "var1", var2", "...") all included in quotation marks (weird).
+
+---- 
+###Error 856
+
+````R
+````
+
+**Solution:**: 
+
+
+---- 
+###Error 857
+
+````R
+````
+
+**Solution:**: 
+
+----
+---- 
+###Error 859
+
+````R
+````
+
+**Solution:**: 
 
 ----
 ### R has stopped working
