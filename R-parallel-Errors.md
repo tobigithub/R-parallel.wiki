@@ -191,12 +191,11 @@ Error in checkForRemoteErrors(lapply(cl, recvResult)) :
 Error in checkForRemoteErrors(lapply(cl, recvResult)) : 
   4 nodes produced errors; first error: object 'loopMax' not found
 ````
-
+See below the working solution with the constant LoopMax exported by clusterExport(cl,"loopMax").
 ````R
 # Use of clusterExport to copy variables and functions to each node.
 library(doSNOW) # make sure library(doSNOW) is installed
 cl <- makeCluster(4,type="SOCK"); x <- rnorm(1000000); loopMax = 100
-cl <- makeCluster(4,type="SOCK"); 
 
 # Make sure all nodes know all variables and functions
 clusterExport(cl,"loopMax");
