@@ -32,6 +32,7 @@ cl <- makeCluster(120,type="SOCK")
 x <- rnorm(1000000)
 
 # time the snow cluster and plot Gantt chart (documentation)
+# clusterCall calls a function fun with identical arguments on each node
 tm <- snow.time(clusterCall(cl, function(x) for (i in 1:100) sum(x), x))
 
 # print the node timings
@@ -67,7 +68,7 @@ The figure above shows on the x-axis the time spent for calclations (in seconds)
 
 ----
 ### Measure timing with 4/8/16/32/64/120 node doSNOW cluster
-We can extend our measurements and test different cluster sizes. The test cluster here only has 16 physical cores and 32 threads and we can see on the picture below that using a cluster in this case does not really make sense, because the overhead is so large. Meaning, with larger cluster size the computational time also extends. You can checkout the source code below. Experiments would be to increase the matrix size (x <- rnorm(1000000)) to 1E9 to simulate several GByte to be loaded to each node or simply increasing the maxLoop number to 1E4 or 1E5.
+We can extend our measurements and test different cluster sizes. The test cluster here only has 16 physical cores and 32 threads and we can see on the picture below that using a cluster in this case does not really make sense, because the overhead is so large. Meaning, with larger cluster size the computational time also extends. You can checkout the source code below. Experiments would be to increase the matrix size (x <- rnorm(1000000)) to 1E9 to simulate several GByte to be loaded to each node or simply increasing the maxLoop number to 1E4 or 1E5. It is important to notice, that the only function used here is clusterCall(). This function calls a function fun with identical arguments on each node, hence no speed-up, just distribution in the current implementation. 
 
 ![dosnow-multiple-nodes](https://cloud.githubusercontent.com/assets/2569565/10008529/6700769c-6084-11e5-91c9-84ae68ad5a7b.png)
 
