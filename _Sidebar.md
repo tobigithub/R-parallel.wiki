@@ -1,3 +1,4 @@
+*  R-parallel [Home] (https://github.com/tobigithub/R-parallel/wiki)
 *  R-parallel [Overview] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-package-overview)
 *  R-parallel [Setups] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Setups)
 *  R-parallel [Benchmarks] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Benchmarks)
