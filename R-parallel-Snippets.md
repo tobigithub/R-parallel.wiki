@@ -66,11 +66,12 @@ The figure above shows on the x-axis the time spent for calclations (in seconds)
 * [create-64node-doSNOW-cluster.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-snippets/create-64node-doSNOW-cluster.R)
 
 ----
-### Measure timing on different cluster sizes with 4/8/16/32/64 and 120 node doSNOW cluster
-That is a test
-![dosnow-multiple-nodes](https://cloud.githubusercontent.com/assets/2569565/10008510/2094085e-6084-11e5-8404-fc9233f09db2.png)
+### Measure timing with 4/8/16/32/64/120 node doSNOW cluster
+We can extend our measurements and test different cluster sizes. The test cluster here only has 16 physical cores and 32 threads and we can see on the picture below that using a cluster in this case does not really make sense, because the overhead is so large. Meaning, with larger cluster size the computational time also extends. You can checkout the source code below. Experiments would be to increase the matrix size (x <- rnorm(1000000)) to 1E9 to simulate several GByte to be loaded to each node or simply increasing the maxLoop number to 1E4 or 1E5.
 
 ![dosnow-multiple-nodes](https://cloud.githubusercontent.com/assets/2569565/10008529/6700769c-6084-11e5-91c9-84ae68ad5a7b.png)
+
+**Source code**: [test-multiple-node-sizes-doSNOW-cluster.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-snippets/test-multiple-node-sizes-doSNOW-cluster.R)
 
 ----
 More to come...
