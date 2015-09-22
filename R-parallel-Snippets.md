@@ -66,5 +66,9 @@ The figure above shows on the x-axis the time spent for calclations (in seconds)
 * [create-64node-doSNOW-cluster.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-snippets/create-64node-doSNOW-cluster.R)
 
 ----
+That is a test
+![dosnow-multiple-nodes](https://cloud.githubusercontent.com/assets/2569565/10008510/2094085e-6084-11e5-8404-fc9233f09db2.png)
 
+
+----
 More to come...
