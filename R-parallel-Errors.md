@@ -178,7 +178,7 @@ Error in makeMPIcluster(spec, ...) :
 
 ---- 
 ###Snow cluster: nodes produced errors; first error: object 'x' not found
-This is a common error, assume the cluster node has no imprints, its an innocent infant, no constants, no variables, no knowledge. One need to tell that node *everything*. The proper function is clusterExport().
+This is a common error, assume the cluster node has no imprints; its an innocent infant, no constants, no variables, no knowledge. One needs to tell that node *everything*. The proper function is clusterExport().
 
 ````R
 > loopMax = 100
