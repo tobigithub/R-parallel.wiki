@@ -69,6 +69,7 @@ The figure above shows on the x-axis the time spent for calclations (in seconds)
 That is a test
 ![dosnow-multiple-nodes](https://cloud.githubusercontent.com/assets/2569565/10008510/2094085e-6084-11e5-8404-fc9233f09db2.png)
 
+![dosnow-multiple-nodes](https://cloud.githubusercontent.com/assets/2569565/10008529/6700769c-6084-11e5-91c9-84ae68ad5a7b.png)
 
 ----
 More to come...
