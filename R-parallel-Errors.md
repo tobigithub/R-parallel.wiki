@@ -226,16 +226,40 @@ Error in make.socket(serverHost, port) : socket not established
 >cl <- makeCluster(8)
 ````
 
-**Solution:**: 
+**Solution:**: Under WINDOWS define the socket type cl <- makeCluster(8,type="SOCK") or use library(parallel).
 
 
 ---- 
-###Error 857
+###Error messages under R and PRO (RevolutionAnalytics R) are different
+Error messages under R and PRO can be different. I always hesitated to use PRO when it came out first, thinking it was a different R, well turns out it is a bit different. Most error messages are the same except for those parallel() issues.
 
 ````R
+# Error under R3.2.1 (WIN 64 bit) + Windows pop-up (MSMPI.dll is missing)
+> library(doSNOW)
+> cl <- makeCluster(8)
+Loading required package: Rmpi
+Error : .onLoad failed in loadNamespace() for 'Rmpi', details:
+  call: inDL(x, as.logical(local), as.logical(now), ...)
+  error: unable to load shared object 'D:/mathematics/R/R-3.2.1/library/Rmpi/libs/x64/Rmpi.dll':
+  LoadLibrary failure:  The specified module could not be found.
+
+In addition: Warning message:
+package ‘Rmpi’ was built under R version 3.2.2 
+Error in makeMPIcluster(spec, ...) : 
+  the `Rmpi' package is needed for MPI clusters.
+
+#-------------------------------------------------
+# Error under PRO 3.2.1 (WIN 64 bit)
+> library(doSNOW)
+> cl <- makeCluster(8)
+Loading required package: nws
+Error in make.socket(serverHost, port) : socket not established
+In addition: Warning message:
+package ‘nws’ was built under R version 3.2.2 
+
 ````
 
-**Solution:**: 
+**Solution:**: See one above error, under WINDOWS define the socket type cl <- makeCluster(8,type="SOCK") or use library(parallel).
 
 ----
 ---- 
