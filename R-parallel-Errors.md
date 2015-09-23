@@ -231,7 +231,7 @@ Error in make.socket(serverHost, port) : socket not established
 
 ---- 
 ###Error messages under R and PRO (RevolutionAnalytics R) are different
-Error messages under R and PRO can be different. I always hesitated to use PRO when it came out first, thinking it was a different R, well turns out it is a bit different. Most error messages are the same except for those parallel() issues.
+Error messages under R and PRO can be different. I always hesitated to use PRO when it came out first, thinking it was a different R, well turns out it is a bit different. Most error messages are the same except for those parallel() issues. {Now I am mosty using PRO, because it can be 100x fold faster one 16 core CPU.
 
 ````R
 # Error under R3.2.1 (WIN 64 bit) + Windows pop-up (MSMPI.dll is missing)
