@@ -261,7 +261,7 @@ package ‘nws’ was built under R version 3.2.2
 
 **Solution:**: See one above error, under WINDOWS define the socket type cl <- makeCluster(8,type="SOCK") or use library(parallel).
 
-----
+
 ---- 
 ###Error 859
 
@@ -271,6 +271,31 @@ package ‘nws’ was built under R version 3.2.2
 **Solution:**: 
 
 ----
+###Error 859
+
+````R
+````
+
+**Solution:**: 
+
+----
+###Error 859
+
+````R
+````
+
+**Solution:**: 
+
+----
+###Error 859
+
+````R
+````
+
+**Solution:**: 
+
+----
+
 ### R has stopped working
 
 ![R has stopped working](https://cloud.githubusercontent.com/assets/2569565/9978363/930a3f36-5ede-11e5-9c3b-fd45aef7929e.png)
