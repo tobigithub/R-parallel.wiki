@@ -207,9 +207,23 @@ print(tm1); plot(tm1); stopCluster(cl);
 **Solution:**: Variables and constants must be exported to each node, before doing any calculation. Under library(snow) use function clusterExport(cl, "var1", var2", "...") all included in quotation marks (weird).
 
 ---- 
-###Error 856
+###doSNOW: Error in make.socket(serverHost, port) : socket not established
+This is an oldie but no goldie. It comes from using libary(doSNOW) with incorrect parameters used under Windows. 
 
 ````R
+# not correct, forgot to define type under WINDOWS
+>library(doSNOW)
+>cl <- makeCluster(8)
+Loading required package: nws
+Error in make.socket(serverHost, port) : socket not established
+
+# correct solution define (type="SOCK")
+>library(doSNOW)
+>cl <- makeCluster(8,type="SOCK")
+
+# correct solution use parallel()
+>library(parallel)
+>cl <- makeCluster(8)
 ````
 
 **Solution:**: 
