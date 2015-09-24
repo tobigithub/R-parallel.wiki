@@ -263,12 +263,18 @@ package ‘nws’ was built under R version 3.2.2
 
 
 ---- 
-###Error 859
-
+###Error in stopNode(n)
+This happens when code from library(doSNOW) and library(parallel) is mixed.
 ````R
+> #stop it
+> stopCluster(cluster)
+Error in for (n in cl) stopNode(n) : invalid for() loop sequence
+> 
+> # really stop it
+> stopCluster(cl)
 ````
 
-**Solution:**: 
+**Solution:**: stopCluster(cl)
 
 ----
 ###Error 859
