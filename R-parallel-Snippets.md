@@ -11,7 +11,6 @@ This example creates a doSNOW cluster with 120 nodes and plots a Gantt chart. IT
 ### Tobias Kind (2015)
 
 # Installation of the doSNOW parallel library with all dependencies
-# Installation of the doSNOW parallel library with all dependencies
 doInstall <- TRUE # Change to FALSE if you don't want packages installed.
 toInstall <- c("doSNOW") 
 if((doInstall) && (!is.element(toInstall, installed.packages()[,1])))
