@@ -1,4 +1,4 @@
-This page features a loose collection of parallel R code that works (# run). However I am currently not using [Rocker](https://github.com/rocker-org/rocker) so R example code may fail at any momement with any update or package upgrade. All examples were deployed under PRO 3.2.2 under Windows7 with a clean installations. 
+This page features a loose collection of parallel R code that works (# run). However I am currently not using [Rocker](https://github.com/rocker-org/rocker) so R example code may fail at any momement with any update or package upgrade. All examples were deployed under R PRO 3.2.2 under Windows7 with clean installations. 
 
 ### Create 120 node doSNOW cluster
 This example creates a doSNOW cluster with 120 nodes and plots a Gantt chart. IT will work on any computer. Under Windows each rscript client require 44 Mb memory (120*44=5,280 Mbyte), hence 6 GByte RAM is needed. Execute the following code and you shall be rewarded with the pretty picture below. For lesser memory machines try the example with 64 nodes. R source code is linked below.
