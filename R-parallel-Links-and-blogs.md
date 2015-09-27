@@ -26,6 +26,6 @@ Photo: [(Alan Cleaver@Flickr)] (https://www.flickr.com/photos/alancleaver/237852
 
 * [Benchmarking and profiling in R] (https://github.com/lgatto/R-bmark-prof-optim/blob/master/bmark-prof-optim.md) - instructions for R coders by Laurent Gatto, the repository also includes teaching material and R code.
 
-* [Introduction to Parallel Computing] (http://r-pbd.org/) - General parallel computing essay by Blaise Barney (LLNL).
+* [Introduction to Parallel Computing] (https://computing.llnl.gov/tutorials/parallel_comp/) - General parallel computing essay by Blaise Barney (LLNL).
 
 * [A Fundamental Turn Toward Concurrency in Software] (http://www.gotw.ca/publications/concurrency-ddj.htm) - essay by Herb Sutter 
