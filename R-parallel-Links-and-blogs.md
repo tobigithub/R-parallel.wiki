@@ -28,4 +28,6 @@ Photo: [(Alan Cleaver@Flickr)] (https://www.flickr.com/photos/alancleaver/237852
 
 * [Introduction to Parallel Computing] (https://computing.llnl.gov/tutorials/parallel_comp/) - General parallel computing essay by Blaise Barney (LLNL).
 
+* [Data-Intensive Computing with R] (http://www.glennklockwood.com/data-intensive/) - Data-Intensive Computing with R by Glenn Lockwood
+
 * [A Fundamental Turn Toward Concurrency in Software] (http://www.gotw.ca/publications/concurrency-ddj.htm) - essay by Herb Sutter 
