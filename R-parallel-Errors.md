@@ -292,7 +292,8 @@ stopCluster(cl)
 
 **Solution:**: Do not crated parallel socket clusters > 128 nodes in R (2015). Nope. There is no reason to own clusters with more than 128 threads, also I see no use for hard disks with more than 4 TByte and computers with more than 4 CPUs..
 
-Yeah, I hear you, talking BS, come back in 20 years. I know, there is no Samsung [SSD with 16 TByte] (http://arstechnica.com/gadgets/2015/08/samsung-unveils-2-5-inch-16tb-ssd-the-worlds-largest-hard-drive/) (2015), there is no Windows Server OS that supports more than [640 logical processors] (http://blogs.technet.com/b/matthts/archive/2012/10/14/windows-server-sockets-logical-processors-symmetric-multi-threading.aspx) and certainly no CPU with more than [200 threads] (www.intel.com/XeonPhi) plus no R support. Anyway. Whatever. Sure.
+Yeah, I hear you. I know, there is no Samsung [SSD with 16 TByte] (http://arstechnica.com/gadgets/2015/08/samsung-unveils-2-5-inch-16tb-ssd-the-worlds-largest-hard-drive/) (2015), there is no Windows Server OS that supports more than [640 logical processors] (http://blogs.technet.com/b/matthts/archive/2012/10/14/windows-server-sockets-logical-processors-symmetric-multi-threading.aspx) and certainly no CPU with more than [200 threads] (http://www.intel.com/XeonPhi) plus no R support.  
+
 ----
 ###Error 859
 
