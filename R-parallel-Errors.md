@@ -278,7 +278,7 @@ Error in for (n in cl) stopNode(n) : invalid for() loop sequence
 
 ----
 ###Error Error in defaultCluster(cl) : object 'cl' not found
-This error occours with the libary(parallel) if a cluster was created, the cl object exists and then another unreasonably large cluster is created (number of connections is hardcoded = 128).
+This error occours with the libary(parallel) if a cluster was created, the cl object exists and then another unreasonably large cluster is created (number of connections is hardcoded = 128 in R/src/main/connections.c).
 
 ````R
 library(parallel)
