@@ -74,6 +74,12 @@ registerDoSNOW(cluster)
 stopCluster(cluster)
 ```
 
+**Source code**: 
+
+* [Install-doSNOW-parallel.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-setups/Install-doSNOW-parallel.R) 
+
+* [Install-doSNOW-parallel-DeLuxe.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-setups/Install-doSNOW-parallel-DeLuxe.R)
+
 -----
 
 ### library(parallel) installation
