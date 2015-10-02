@@ -30,4 +30,6 @@ Photo: [(Alan Cleaver@Flickr)] (https://www.flickr.com/photos/alancleaver/237852
 
 * [Data-Intensive Computing with R] (http://www.glennklockwood.com/data-intensive/) - Data-Intensive Computing with R by Glenn Lockwood
 
+* [Parallel Computing for Data Science with Examples in R and Beyond] (http://heather.cs.ucdavis.edu/paralleldatasci.pdf) - a book by Norm Matloff from UC Davis
+
 * [A Fundamental Turn Toward Concurrency in Software] (http://www.gotw.ca/publications/concurrency-ddj.htm) - essay by Herb Sutter 
