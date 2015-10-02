@@ -47,7 +47,7 @@ system.time (B <- crossprod(A))
 
 **Code:**
 
-[MKL-benchmark.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/MKL-benchmark.R) - download the code for above R Pro MKL benchmark
+[MKL-benchmark.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-benchmarks/MKL-benchmark.R) - download the code for above R Pro MKL benchmark
 
 **Links:**
 
