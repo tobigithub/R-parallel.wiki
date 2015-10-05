@@ -295,12 +295,25 @@ stopCluster(cl)
 Yeah, I hear you. I know, there is no Samsung [SSD with 16 TByte] (http://arstechnica.com/gadgets/2015/08/samsung-unveils-2-5-inch-16tb-ssd-the-worlds-largest-hard-drive/) (2015), there is no Windows Server OS that supports more than [640 logical processors] (http://blogs.technet.com/b/matthts/archive/2012/10/14/windows-server-sockets-logical-processors-symmetric-multi-threading.aspx) and certainly no CPU with more than [200 threads] (http://www.intel.com/XeonPhi) plus no R support.  
 
 ----
-###Error 859
+###Error Error in summary.connection(connection) : invalid connection
+This is related to the doSNOW parallel wrapper function, which is the Foreach parallel function for snow. The error occurs for example after a caret training run when the cluster is initiated and then stopped, and then initiated and stopped again.
 
 ````R
+socket cluster with 32 nodes on host ‘localhost’
+mlMethod <- train(diagnosis ~ ., data=training, method="rf"))
+Error in summary.connection(connection) : invalid connection
 ````
+can be resolved by using the [Install-doSNOW-parallel-DeLuxe.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-setups/Install-doSNOW-parallel-DeLuxe.R) installation script.
 
-**Solution:**: 
+````R
+# Make sure to stop cluster *plus* insert serial backend
+# stop cluster and remove clients
+stopCluster(cluster); print("Cluster stopped.")
+
+# insert serial backend, otherwise error in repetetive tasks
+registerDoSEQ()
+````
+**Solution:**: Use [registerDoSEQ()](http://stackoverflow.com/questions/25097729/un-register-a-doparallel-cluster) after stopping the cluster. The correct solution would be to define this function in the doSNOW wrapper package. At least that should be mentioned in the FAQ. 
 
 ----
 ###Error 859
