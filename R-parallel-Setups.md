@@ -43,6 +43,8 @@ The doSNOW package is a "foreach" parallel adaptor for the snow package. The ins
 
 Once can simply increase the number of local cluster nodes to 128, each rscript.exe requires around 44 MByte RAM so around 6-8 GByte RAM are required to create a snow 128 node cluster. Even if the computer has a lower CPU core count the cluster can be started. Using a local workstation cluster with nNodes > nThreads will not increase performance.
 
+It is important that after the cluster is stopped to re-register the serial backend using the function registerDoSEQ(), otherwise the following error occours for subsequent code tests: "Error in summary.connection(connection) : invalid connection". This is currently not documented in doSNOW.
+
 ```R
 
 ### Installation of the doSNOW parallel library with all dependencies
@@ -72,6 +74,10 @@ registerDoSNOW(cluster)
 
 # stop cluster and remove clients
 stopCluster(cluster)
+
+# insert serial backend, otherwise error in repetetive tasks
+registerDoSEQ()
+
 ```
 
 **Source code**: 
