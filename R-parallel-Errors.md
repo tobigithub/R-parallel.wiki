@@ -1,6 +1,8 @@
-This is a loose collection of errors thrown from multiple R packages and potential solutions.
+This is a loose collection of errors thrown from multiple R packages and potential solutions. These errors were collected over the range of, let me double check, 4 weeks. Please excuse my ignorance.
 
 ![R has stopped working](https://cloud.githubusercontent.com/assets/2569565/9978363/930a3f36-5ede-11e5-9c3b-fd45aef7929e.png)
+
+---
 
 ### R engine killed or unresponsive
 In case of the snow() and other parallel libraries make sure to kill the Rscript.exe and conhost.exe zombie processes too, once the Rgui was crashed. If for example the Rgui.exe is killed, the associated (independent) Rscript.exe processes are still alive as ghost processes and may eat CPU or your valuable memory. Under Windows invoke the task manager by pressing Ctrl-Alt-Del or calling  taskmgr.exe in the run box. This error also happens if the stopCluster(cl) command is not invoked after a parallel session.
