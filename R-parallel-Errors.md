@@ -320,6 +320,22 @@ registerDoSEQ()
 **Solution:**: Use [registerDoSEQ()](http://stackoverflow.com/questions/25097729/un-register-a-doparallel-cluster) after stopping the cluster. The correct solution would be to define this function in the doSNOW wrapper package. At least that should be mentioned in the FAQ. 
 
 ----
+###Error 857
+
+````R
+````
+
+**Solution:**: 
+
+----
+###Error 858
+
+````R
+````
+
+**Solution:**: 
+
+----
 ###Error 859
 
 ````R
