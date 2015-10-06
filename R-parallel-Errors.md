@@ -1,4 +1,4 @@
-This is a loose collection of errors thrown from multiple R packages and potential solutions. These errors were collected over the range of, let me double check, 4 weeks. Please excuse my ignorance.
+This is a loose collection of errors thrown from multiple R packages and potential solutions. These errors were collected over the range of, let me double check, 4 weeks. 
 
 ![R has stopped working](https://cloud.githubusercontent.com/assets/2569565/9978363/930a3f36-5ede-11e5-9c3b-fd45aef7929e.png)
 
