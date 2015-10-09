@@ -32,6 +32,8 @@ Photo: [(Alan Cleaver@Flickr)] (https://www.flickr.com/photos/alancleaver/237852
 
 * [Parallel Computing for Data Science with Examples in R and Beyond] (http://heather.cs.ucdavis.edu/paralleldatasci.pdf) - a book by Norm Matloff from UC Davis
 
-* [Moving from for to parallel foreach] - a tutorial by Henry Scharf (http://www.stat.colostate.edu/~scharfh/CSP_parallel/handouts/foreach_handout.html)
+* [Moving from for to parallel foreach] (http://www.stat.colostate.edu/~scharfh/CSP_parallel/handouts/foreach_handout.html) - a tutorial by Henry Scharf 
+
+* [Out of sample procedures](http://www.win-vector.com/blog/2015/09/willyourmodelworkpart3/) - Win-vector blog by John Mount and Nina Zumel
 
 * [A Fundamental Turn Toward Concurrency in Software] (http://www.gotw.ca/publications/concurrency-ddj.htm) - essay by Herb Sutter 
