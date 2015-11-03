@@ -113,25 +113,6 @@ stopCluster(cl)
 ```
 -----
 
-### library () installation
-
-```R
-
-```
------
-
-### library () installation
-
-```R
-
-```
------
-
-### library () installation
-
-```R
-
-```
 -----
 
 **Other packages:** doMC, doSMP, doSNOW, foreach
