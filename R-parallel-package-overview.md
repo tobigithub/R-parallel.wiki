@@ -1,10 +1,10 @@
-The world of parallel R packages is wonderfully cluttered and is based on OS divergence (Linux, Mac, Win) plus the history of clusters, grids and now clouds. The reason that many parallel code snippets do not work out of the box (see R parallel issues on [stackexchange.com] (www.stackexchange.com) and [stackoverflow.com] (www.stackoverflow.com)) and endless discussions about simple parallel code is what the end-user gets. 
+The world of parallel R packages is wonderfully cluttered and is based on OS divergence (Linux, Mac, Win) plus the history of clusters, grids and now clouds. The reason that many parallel code snippets do not work out of the box (see R parallel issues on [stackexchange.com](www.stackexchange.com) and [stackoverflow.com](www.stackoverflow.com)) and endless discussions about simple parallel code is what the end-user gets. 
 
 --
 
 ![6959548877_9a5b8e1b0f_m](https://cloud.githubusercontent.com/assets/2569565/9974650/039f89c6-5e4f-11e5-973c-a03b68f3f14e.jpg)
 
-Photo: [Tony Hisgett@Flickr] (https://www.flickr.com/photos/hisgett/6959548877)
+Photo: [Tony Hisgett@Flickr](https://www.flickr.com/photos/hisgett/6959548877)
 
 --
 I understand that parallel packages that support large clusters have other requirements such as complex schedulers than those for simple multi CPU workstations and therefore I can offer no remedy, just some simple guidance in tables and text. There are also some OpenCL and CUDA packages, few have Windows support, the list below is a compilation of the most commonly used R packages.
