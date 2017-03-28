@@ -1,12 +1,12 @@
 ![3297205226_a12b175d49_z 480x360](https://cloud.githubusercontent.com/assets/2569565/9974666/cf4c0298-5e4f-11e5-9e40-e7cc07a2a89b.jpg)
 
-Photo: [William Warby@Flickr] (https://www.flickr.com/photos/wwarby/3297205226)
+Photo: [William Warby@Flickr](https://www.flickr.com/photos/wwarby/3297205226)
 
 ----
 
 
 ### Revolution Analytics R
-The simplest way to introduce an (automatic) level of parallelism without any code change is to use the MKL libraries (Intel Math Kernel Library) within the freely available [Revolution Analytics R] (http://www.revolutionanalytics.com/). Unfortunately not all calculational procedures will take advantage of the MKL, nevertheless the speedups are simply impressive. It basically shows that *not* using parallelism is a big scam, one looses a 100-fold speed advantage for specific calculations such as the Matrix multiply. 
+The simplest way to introduce an (automatic) level of parallelism without any code change is to use the MKL libraries (Intel Math Kernel Library) within the freely available [Revolution Analytics R](http://www.revolutionanalytics.com/). Unfortunately not all calculational procedures will take advantage of the MKL, nevertheless the speedups are simply impressive. It basically shows that *not* using parallelism is a big scam, one looses a 100-fold speed advantage for specific calculations such as the Matrix multiply. 
 
 ![RRR](https://cloud.githubusercontent.com/assets/2569565/9829712/97567be6-58c5-11e5-8c44-0d918c41ef3f.png)
 
@@ -47,28 +47,28 @@ system.time (B <- crossprod(A))
 
 **Code:**
 
-[MKL-benchmark.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-benchmarks/MKL-benchmark.R) - download the code for above R Pro MKL benchmark
+[MKL-benchmark.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-benchmarks/MKL-benchmark.R) - download the code for above R Pro MKL benchmark
 
 **Links:**
 
-[MKL blog] (http://blog.revolutionanalytics.com/2014/10/revolution-r-open-mkl.html) - Microbenchmark of the Pro R engine
+[MKL blog](http://blog.revolutionanalytics.com/2014/10/revolution-r-open-mkl.html) - Microbenchmark of the Pro R engine
 
-[MKL bench] (https://github.com/ozzyjohnson/docker-rro) - Additional MKL Revo R benchmarks
+[MKL bench](https://github.com/ozzyjohnson/docker-rro) - Additional MKL Revo R benchmarks
 
-[Revo R] (http://www.revolutionanalytics.com/revolution-revor-enterprise-benchmark-details) - Info about RevoR
+[Revo R](http://www.revolutionanalytics.com/revolution-revor-enterprise-benchmark-details) - Info about RevoR
 
-[Pro R] (https://mran.revolutionanalytics.com/documents/rro/multithread/) - Benefits of Multithreaded Performance with RRO
+[Pro R](https://mran.revolutionanalytics.com/documents/rro/multithread/) - Benefits of Multithreaded Performance with RRO
 
 ----
 ###The ATT R benchmark revisited
-The original [R2.5 benchmark] (http://r.research.att.com/benchmarks/R-benchmark-25.R) has been extended and modified for a number of years. It can be invoked directly in R via copy/paste of following single line:  
+The original [R2.5 benchmark](http://r.research.att.com/benchmarks/R-benchmark-25.R) has been extended and modified for a number of years. It can be invoked directly in R via copy/paste of following single line:  
 
 ```R
 # Run the old R Benchmark v2.5 (not recommended)
 source(url("http://r.research.att.com/benchmarks/R-benchmark-25.R"))
 # Total time: 5.5 seconds on (2x Xeon E5-2687W 3.1 GHz)
 ```
-Unfortunately it is a micro-benchmark and runs only millisecond wise on newer CPUs or systems. That means times are variable, because threads are not allowed to fire up completely and many CPUs have energy saver on, so these short runs will have a high error rate. The benchmark is also used by Microsoft to showcase the [Revolution R (PRO)] (http://www.revolutionanalytics.com/) engine, so I extended the current ATT Benchmark 3.0 to match a modern 16 core CPU workstation (2x Xeon E5-2687W 3.1 GHz). It is not the latest CPU from Intel and also not the biggest or oldest see [Dual CPU setups] (https://www.cpubenchmark.net/multi_cpu.html), just an 2 year old high end dual-CPU workstation. Interestingly even the latest Desktop Core i7 such as the [Intel Core i7-5960X] (https://www.cpubenchmark.net/high_end_cpus.html) are now faster than that system, at least in single CPU mode. 
+Unfortunately it is a micro-benchmark and runs only millisecond wise on newer CPUs or systems. That means times are variable, because threads are not allowed to fire up completely and many CPUs have energy saver on, so these short runs will have a high error rate. The benchmark is also used by Microsoft to showcase the [Revolution R (PRO)](http://www.revolutionanalytics.com/) engine, so I extended the current ATT Benchmark 3.0 to match a modern 16 core CPU workstation (2x Xeon E5-2687W 3.1 GHz). It is not the latest CPU from Intel and also not the biggest or oldest see [Dual CPU setups](https://www.cpubenchmark.net/multi_cpu.html), just an 2 year old high end dual-CPU workstation. Interestingly even the latest Desktop Core i7 such as the [Intel Core i7-5960X](https://www.cpubenchmark.net/high_end_cpus.html) are now faster than that system, at least in single CPU mode. 
 
 ```
    R Benchmark 3.0
@@ -139,13 +139,13 @@ source(url("https://raw.githubusercontent.com/tobigithub/R-parallel/gh-pages/R/R
 
 **Code:**
 
-[R-benchmark-30.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/R-benchmark-30.R)
+[R-benchmark-30.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/R-benchmark-30.R)
 
-[R-benchmark-30-10s.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/R-benchmark-30-10s.R)
+[R-benchmark-30-10s.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/R-benchmark-30-10s.R)
 
 **Links:**
 
-[Benefits of Multithreaded Performance with RRO] (https://mran.revolutionanalytics.com/documents/rro/multithread/)
+[Benefits of Multithreaded Performance with RRO](https://mran.revolutionanalytics.com/documents/rro/multithread/)
 
 
 ----
@@ -196,9 +196,9 @@ socket cluster with 32 nodes on host ‘localhost’
 
 **Code:**
 
-[Fire empty doSNOW threads] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-benchmarks/doSnow-fire-all-empty-threads.R)
+[Fire empty doSNOW threads](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-benchmarks/doSnow-fire-all-empty-threads.R)
 
-[Fire empty doParallel threads] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-benchmarks/doParallel-fire-all-empty-threads.R)
+[Fire empty doParallel threads](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/code-benchmarks/doParallel-fire-all-empty-threads.R)
 
 ----
 
