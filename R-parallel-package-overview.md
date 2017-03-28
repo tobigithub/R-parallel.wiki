@@ -36,8 +36,8 @@ I understand that parallel packages that support large clusters have other requi
 **Links**:
 
 
-* [A Survey of R Software for Parallel Computing] (http://pubs.sciepub.com/ajams/2/4/9/) - Esam Mahdi
+* [A Survey of R Software for Parallel Computing](http://pubs.sciepub.com/ajams/2/4/9/) - Esam Mahdi
 
-* [CRAN Parallel package overview] (https://cran.r-project.org/web/views/HighPerformanceComputing.html) - High Performance Computing with R
+* [CRAN Parallel package overview](https://cran.r-project.org/web/views/HighPerformanceComputing.html) - High Performance Computing with R
 
-* [Difference or parallel packages] (http://stackoverflow.com/questions/28989855/the-difference-between-domc-and-doparallel-in-r) explains some heritage of R parallel packages
+* [Difference or parallel packages](http://stackoverflow.com/questions/28989855/the-difference-between-domc-and-doparallel-in-r) explains some heritage of R parallel packages
