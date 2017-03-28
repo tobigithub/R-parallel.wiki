@@ -213,7 +213,7 @@ print(tm1); plot(tm1); stopCluster(cl);
 **Solution:**: Variables and constants must be exported to each node, before doing any calculation. Under library(snow) use function clusterExport(cl, "var1", var2", "...") all included in quotation marks (weird).
 
 ---- 
-###doSNOW: Error in make.socket(serverHost, port) : socket not established
+### doSNOW: Error in make.socket(serverHost, port) : socket not established
 This is an oldie but no goldie. It comes from using libary(doSNOW) with incorrect parameters used under Windows. 
 
 ````R
@@ -236,7 +236,7 @@ Error in make.socket(serverHost, port) : socket not established
 
 
 ---- 
-###Error messages under R and PRO (RevolutionAnalytics R) are different
+### Error messages under R and PRO (RevolutionAnalytics R) are different
 Error messages under R and PRO can be different. I always hesitated to use PRO when it came out first, thinking it was a different R, well turns out it is a bit different. Most error messages are the same except for those parallel() issues. Now I am mosty using PRO, because it can be 100x fold faster one 16 core CPU.
 
 ````R
@@ -269,7 +269,7 @@ package ‘nws’ was built under R version 3.2.2
 
 
 ---- 
-###Error in stopNode(n)
+### Error in stopNode(n)
 This happens when code from library(doSNOW) and library(parallel) is mixed.
 ````R
 > #stop it
@@ -283,7 +283,7 @@ Error in for (n in cl) stopNode(n) : invalid for() loop sequence
 **Solution:**: stopCluster(cl)
 
 ----
-###Error Error in defaultCluster(cl) : object 'cl' not found
+### Error Error in defaultCluster(cl) : object 'cl' not found
 This error occours with the libary(parallel) if a cluster was created, the cl object exists and then another unreasonably large cluster is created (number of connections is hardcoded = 128 in R/src/main/connections.c).
 
 ````R
@@ -301,7 +301,7 @@ stopCluster(cl)
 Yeah, I hear you. I know, there is no Samsung [SSD with 16 TByte] (http://arstechnica.com/gadgets/2015/08/samsung-unveils-2-5-inch-16tb-ssd-the-worlds-largest-hard-drive/) (2015), there is no Windows Server OS that supports more than [640 logical processors] (http://blogs.technet.com/b/matthts/archive/2012/10/14/windows-server-sockets-logical-processors-symmetric-multi-threading.aspx) and certainly no CPU with more than [200 threads] (http://www.intel.com/XeonPhi) plus no R support.  
 
 ----
-###Error Error in summary.connection(connection) : invalid connection
+### Error Error in summary.connection(connection) : invalid connection
 This is related to the doSNOW parallel wrapper function, which is the Foreach parallel function for snow. The error occurs for example after a caret training run when the cluster is initiated and then stopped, and then initiated and stopped again.
 
 ````R
@@ -322,7 +322,7 @@ registerDoSEQ()
 **Solution:**: Use [registerDoSEQ()](http://stackoverflow.com/questions/25097729/un-register-a-doparallel-cluster) after stopping the cluster. The correct solution would be to define this function in the doSNOW wrapper package. At least that should be mentioned in the FAQ. 
 
 ----
-###Error 857
+### Error 857
 
 ````R
 ````
@@ -330,7 +330,7 @@ registerDoSEQ()
 **Solution:**: 
 
 ----
-###Error 858
+### Error 858
 
 ````R
 ````
