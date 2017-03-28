@@ -1,7 +1,7 @@
-Simplified setups for the most common parallel packages are collected here. Many of the examples will work on OSX, Windows and LINUX. For the sake of laziness ***I focus mostly on Windows***. R has a decent history of messing up working code after [package updates] (http://stackoverflow.com/search?q=R+package+update+), and although many problems can be solved by experts the setup and use of old working scripts can be quite frustrating. All setups were performed on a fresh install of R 3.2.2 or PRO 3.2.2 under Windows. Here we go.
+Simplified setups for the most common parallel packages are collected here. Many of the examples will work on OSX, Windows and LINUX. For the sake of laziness ***I focus mostly on Windows***. R has a decent history of messing up working code after [package updates](http://stackoverflow.com/search?q=R+package+update+), and although many problems can be solved by experts the setup and use of old working scripts can be quite frustrating. All setups were performed on a fresh install of R 3.2.2 or PRO 3.2.2 under Windows. Here we go.
 
 ### library (doParallel) installation
-This gist describes the installation of the doParallel package, if errors occur during installation check the R-parallel [error page] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Errors#lib-is-not-writable). Common installation errors include that R needs to be run as administrator or better installed into a different user directory.
+This gist describes the installation of the doParallel package, if errors occur during installation check the R-parallel [error page](https://github.com/tobigithub/R-parallel/wiki/R-parallel-Errors#lib-is-not-writable). Common installation errors include that R needs to be run as administrator or better installed into a different user directory.
 
 ```R
 ### Installation of package with all dependent packages
@@ -24,7 +24,7 @@ getDoParWorkers()
 # insert parallel calculations here
 # stop the cluster and remove  Rscript.exe childs (WIN)
 stopCluster(cl)
-```
+````
 Once this script is invoked for the first time, the Windows firewall and all other personal firewalls will ask for permission. Windows Firewall has blocked some features of this program; Private Networks, ALLOW, Allow access
 
 Allow Rscript.exe to access
@@ -78,7 +78,7 @@ stopCluster(cluster)
 # insert serial backend, otherwise error in repetetive tasks
 registerDoSEQ()
 
-```
+````
 
 **Source code**: 
 
@@ -110,16 +110,14 @@ cl <- makeCluster(nThreads); cl;
 stopCluster(cl)
 
 # END
-```
+````
 -----
-
------
-
+ 
 **Other packages:** doMC, doSMP, doSNOW, foreach
 
 **Links:**
 
-* [R and reproducibility] (http://www.slideshare.net/RevolutionAnalytics/r-reproducibility) - some slides with ideas about running reproducible R code 
+* [R and reproducibility](http://www.slideshare.net/RevolutionAnalytics/r-reproducibility) - some slides with ideas about running reproducible R code 
 
-* [Docker for R - Rocker] (http://dirk.eddelbuettel.com/blog/2014/10/23/) - how to deplay R code with all dependencies and program settings for better reproducibility
+* [Docker for R - Rocker](http://dirk.eddelbuettel.com/blog/2014/10/23/) - how to deplay R code with all dependencies and program settings for better reproducibility
 
