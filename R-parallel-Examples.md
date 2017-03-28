@@ -1,8 +1,8 @@
 ## XCMS with 24,000 samples on 32 threads
 
-****Tobias Kind (2015) ****
+****Tobias Kind (2015)****
 
-The [xcms package] (https://bioconductor.org/packages/release/bioc/html/xcms.html) is used in life sciences for alignment of LC-MS and GC-MS datasets. XCMS uses the snow library under Windows and RMPI under LINUX. The peak finding algorithm distributes the tasks to all available processors and then collects the data for final alignment. For this example the faahKO samples were simply replicated (copied) so that  more than 24,000 files with a total **85 Gbyte size** were obtained (12k in WT and KO respectively).
+The [xcms package](https://bioconductor.org/packages/release/bioc/html/xcms.html) is used in life sciences for alignment of LC-MS and GC-MS datasets. XCMS uses the snow library under Windows and RMPI under LINUX. The peak finding algorithm distributes the tasks to all available processors and then collects the data for final alignment. For this example the faahKO samples were simply replicated (copied) so that  more than 24,000 files with a total **85 Gbyte size** were obtained (12k in WT and KO respectively).
 
 ![](https://cloud.githubusercontent.com/assets/2569565/9664762/cae69078-5220-11e5-9fe4-674b76b06258.PNG)
 
@@ -23,7 +23,7 @@ user   	  system  elapsed [s]
 25672.34  2135.20 31232.23 
 ````
 
-Here for additional benchmark reasons the somewhat more recent [mtbls2] (https://github.com/sneumann/mtbls2) package can be used. These are 20 minute LC-MS runs obtained on a [QTOF instrument] (http://www.ebi.ac.uk/metabolights/MTBLS2). Using a replicate number of 400 samples, the memory requirement has grown to 8 Gbyte for 32 threads and processing time slightly increases to 2.5 seconds per sample. There are many more settings possible such as deisotoping and other deconvolution methods, however the power of parallelism is shown quite beautifully. The IPO package can be used to optimize XCMS parameters. Metabonexus can be utilized for preconfigured XCMS settings.
+Here for additional benchmark reasons the somewhat more recent [mtbls2](https://github.com/sneumann/mtbls2) package can be used. These are 20 minute LC-MS runs obtained on a [QTOF instrument](http://www.ebi.ac.uk/metabolights/MTBLS2). Using a replicate number of 400 samples, the memory requirement has grown to 8 Gbyte for 32 threads and processing time slightly increases to 2.5 seconds per sample. There are many more settings possible such as deisotoping and other deconvolution methods, however the power of parallelism is shown quite beautifully. The IPO package can be used to optimize XCMS parameters. Metabonexus can be utilized for preconfigured XCMS settings.
 
 The final xcms processing time for 24,000 samples or system time of 31232.23 seconds equals 8 hours 40 minutes 32.23 seconds. There was no file system bottleneck, all 32 threads were processing at 100%, disk system was a SSD RAID system with 4 SSDs. The final result file could not be loaded into EXCEL or OpenOffice, both of them have a column limit of 16k, however Dell Statistica was able to open the file myAlign.tsv (375x24879 matrix) with a small filesize of 144 MByte.
 
@@ -60,7 +60,7 @@ Table generated with [MarkDownTableGenerator](http://www.tablesgenerator.com/mar
 To come to an conclusion, the obtained average time of 1.3 seconds per sample for the overall xcms run is far away from the 0.24 seconds per samples that we could obtain theoretically here only from the parallelized section. Basically without parallel overhead and the additional retention time grouping calculations of XCMS the run of 24,000 samples could be finished in 1.6 hours. 60% of the total time during the processing of the 24,000 samples was used for other tasks and computational overhead. Here techniques such as line-by-line time and memory profiling with the [library(lineprof)](http://adv-r.had.co.nz/Profiling.html) could help to further improve the parallel performance of any R package.
 
 Is there any advantage of using a fast disk system with xcms? A small subset of 200 samples running the whole 
-[XCMS-TK-demo-snow-cluster.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster.R) xcms script with 16 CPUs, revealed that there is almost no difference. DISK RAID > SSD RAID > RamDisK or for 200 samples 149sec >143sec >144sec. This is despite the fact that the [RAMDISK](http://fiehnlab.ucdavis.edu/staff/kind/Collector/Benchmark/RamDisk/)  is almost 1000-fold faster than a simple disk system in 4k sequential speed. Hence xcms is mostly computational active and has very little disk overhead, plus the OS disk caching with enough RAM can sufficiently cache all data input/output.
+[XCMS-TK-demo-snow-cluster.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster.R) xcms script with 16 CPUs, revealed that there is almost no difference. DISK RAID > SSD RAID > RamDisK or for 200 samples 149sec >143sec >144sec. This is despite the fact that the [RAMDISK](http://fiehnlab.ucdavis.edu/staff/kind/Collector/Benchmark/RamDisk/)  is almost 1000-fold faster than a simple disk system in 4k sequential speed. Hence xcms is mostly computational active and has very little disk overhead, plus the OS disk caching with enough RAM can sufficiently cache all data input/output.
 
 The table below shows the specific run times for each xcms command (16 threads used). Only the xcmsSet()	find peak section is parallelized, nothing else. It becomes clear that when running more than 5000 samples the peak finding algorithm only contributes 20% of the total time, but the reporting function increases almost exponentially. Of course the peak finding can have additional deconvolution parameters that will change the whole statistics, but using a more detailed time profiling even going in more detail on the sub-routine level could reveal many many more sections that could be potentially parallelized. 
 
@@ -100,18 +100,18 @@ The table above basically shows that for an estimated 1000 samples of the faahKO
 
 **Additional material**: 
 
-* [snow] (https://cran.r-project.org/web/packages/snow/) and [xcms] (https://bioconductor.org/packages/release/bioc/html/xcms.html) - the packages used here
-* [IPO] (https://github.com/glibiseller/IPO) - for using design of experiment to optimize XCMS parameters
-* [metabonexus] (http://www.sph.nus.edu.sg/index.php/research-services/research-centres/ceohr/metabonexus) - for optimized LC and GC XCMS parameters
-* [MetaXCMS] (http://www.nature.com/nprot/journal/v7/n3/full/nprot.2011.454.html) - contains recommendations for QTOF and Orbitraps
-* [MS-Dial] (http://www.nature.com/nmeth/journal/v12/n6/full/nmeth.3393.html) - true LC-MS/MS based mass spectral deconvolution
+* [snow](https://cran.r-project.org/web/packages/snow/) and [xcms] (https://bioconductor.org/packages/release/bioc/html/xcms.html) - the packages used here
+* [IPO](https://github.com/glibiseller/IPO) - for using design of experiment to optimize XCMS parameters
+* [metabonexus](http://www.sph.nus.edu.sg/index.php/research-services/research-centres/ceohr/metabonexus) - for optimized LC and GC XCMS parameters
+* [MetaXCMS](http://www.nature.com/nprot/journal/v7/n3/full/nprot.2011.454.html) - contains recommendations for QTOF and Orbitraps
+* [MS-Dial](http://www.nature.com/nmeth/journal/v12/n6/full/nmeth.3393.html) - true LC-MS/MS based mass spectral deconvolution
 
 **Source code**: 
 
-*  [XCMS-TK-demo-snow-cluster.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster.R)
+*  [XCMS-TK-demo-snow-cluster.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster.R)
 
-* [XCMS-TK-demo-snow-cluster-timings.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster-timings.R)
+* [XCMS-TK-demo-snow-cluster-timings.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-demo-snow-cluster-timings.R)
 
-* [XCMS-TK-peak-finding-timings.R] (https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-peak-finding-timings.R)
+* [XCMS-TK-peak-finding-timings.R](https://github.com/tobigithub/R-parallel/blob/gh-pages/R/XCMS-TK-peak-finding-timings.R)
 
 ----
