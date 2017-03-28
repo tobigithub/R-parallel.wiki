@@ -338,7 +338,7 @@ registerDoSEQ()
 **Solution:**: 
 
 ----
-###Error 859
+### Error 859
 
 ````R
 ````
