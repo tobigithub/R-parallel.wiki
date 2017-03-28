@@ -1,6 +1,6 @@
 ![2378525120_8580014c98_z](https://cloud.githubusercontent.com/assets/2569565/9974589/bc3fdafc-5e4b-11e5-9225-db2e8ffe1ce1.jpg)
 
-Photo: [(Alan Cleaver@Flickr)] (https://www.flickr.com/photos/alancleaver/2378525120)
+Photo: [(Alan Cleaver@Flickr)](https://www.flickr.com/photos/alancleaver/2378525120)
 
 --
 
