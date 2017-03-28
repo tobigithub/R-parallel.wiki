@@ -11,7 +11,7 @@ In case of the snow() and other parallel libraries make sure to kill the Rscript
 
 ![rscript-zombies-under-windows](https://cloud.githubusercontent.com/assets/2569565/9942934/ddcb42f2-5d32-11e5-8617-4d7fece2acc8.PNG)
 
-**Solution:** In case of more than 60 threads to be removed use "**taskkill /IM rscript.exe**" under the command line or download the [PSTools with PSKill] (https://technet.microsoft.com/en-us/sysinternals/bb896683.aspx).
+**Solution:** In case of more than 60 threads to be removed use "**taskkill /IM rscript.exe**" under the command line or download the [PSTools with PSKill](https://technet.microsoft.com/en-us/sysinternals/bb896683.aspx).
 
 ---
 
@@ -22,7 +22,7 @@ Error in mpi.comm.spawn(slave = mpitask, slavearg = args, nslaves = count,  :
 MPI_Comm_spawn(cmd="C:/RRO/R-3.2.1/bin/Rscript.exe", argv=0x0000000006DE2088, maxprocs=3, MPI_INFO_NULL, root=0, MPI_COMM_SELF, intercomm=0x000000001149C2F0, errors=0x0000000012067D68) failed
 Function not implemented
 ````
-**Solution:** None, the RMPI spawn function is not implemented for Windows. See [RMPI code] (https://github.com/cran/Rmpi/blob/master/R/Rparutilities.R)
+**Solution:** None, the RMPI spawn function is not implemented for Windows. See [RMPI code](https://github.com/cran/Rmpi/blob/master/R/Rparutilities.R)
 
 In special case of xcms, uninstall Rmpi and snow will be used.
 
@@ -74,14 +74,14 @@ Timing stopped at: 0 0 0
 
 ````
 **Solution:** 
-See [mclapply-WIN-hack] (http://www.stat.cmu.edu/~nmv/2014/07/14/implementing-mclapply-on-windows/)  
-See [Source on Github] (https://github.com/nathanvan/mcmc-in-irt/blob/master/post-10-mclapply-hack.R)
+See [mclapply-WIN-hack](http://www.stat.cmu.edu/~nmv/2014/07/14/implementing-mclapply-on-windows/)  
+See [Source on Github](https://github.com/nathanvan/mcmc-in-irt/blob/master/post-10-mclapply-hack.R)
 
 
 ----
 
 ###  object 'mcfork' not found under Windows
-Explained in the [mcfork {parallel} documentation] (https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/mcfork.html). These are low-level functions, not available on Windows, and not exported from the namespace. Question is, why deploy it in the first place when it is not working under Windows? These errors really go on my nerves. Basically every second code snippet for R parallel does not work under Windows. Reminds me of the [DLL hell](http://www.drdobbs.com/windows/a-brief-history-of-windows-programming-r/225701475) under Windows. Now its _R dependency hell_ and _R library hell_ for the poor Windows guys (sob).
+Explained in the [mcfork {parallel} documentation](https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/mcfork.html). These are low-level functions, not available on Windows, and not exported from the namespace. Question is, why deploy it in the first place when it is not working under Windows? These errors really go on my nerves. Basically every second code snippet for R parallel does not work under Windows. Reminds me of the [DLL hell](http://www.drdobbs.com/windows/a-brief-history-of-windows-programming-r/225701475) under Windows. Now its _R dependency hell_ and _R library hell_ for the poor Windows guys (sob).
 
 ````R
 # example code not working under Windows
@@ -93,7 +93,7 @@ Error in get(name, envir = asNamespace(pkg), inherits = FALSE) :
   object 'mcfork' not found
 ````
 
-**Solution:** [Do not use Windows](https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/mcfork.html), just kidding, no seriously, just kidding. See also example code that will [not run under Windows] (http://stackoverflow.com/questions/27726134/how-to-track-progress-in-mclapply-in-r-in-parallel-package)
+**Solution:** [Do not use Windows](https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/mcfork.html), just kidding, no seriously, just kidding. See also example code that will [not run under Windows](http://stackoverflow.com/questions/27726134/how-to-track-progress-in-mclapply-in-r-in-parallel-package)
 
 ----
 
@@ -131,7 +131,7 @@ stopCluster(cl)
 -----
 
 ### doParallel - socket not established
-This is a very funny error, it is really reproducible, at least I wasted my time on it. It basically occurs if doSNOW and doParallel are freshly installed after one another and code examples for both are run sequentially using the "cl" variable as cluster object (class(cl) = [1] "SOCKcluster" "cluster"). If that object can not be overwritten, it will create the subsequent error. A classical [cluster-fuck] (https://andrewferguson.net/2005/09/08/one-hell-of-a-clusterfuck/) for lazy typed languages, if I may say so. I blame the user.
+This is a very funny error, it is really reproducible, at least I wasted my time on it. It basically occurs if doSNOW and doParallel are freshly installed after one another and code examples for both are run sequentially using the "cl" variable as cluster object (class(cl) = [1] "SOCKcluster" "cluster"). If that object can not be overwritten, it will create the subsequent error. A classical [cluster-fuck](https://andrewferguson.net/2005/09/08/one-hell-of-a-clusterfuck/) for lazy typed languages, if I may say so. I blame the user.
 ````R
 > library(doParallel);
 Loading required package: nws
@@ -160,7 +160,7 @@ library(doParallel); library(doSNOW);
 
 ````
 
-**Solution:** Use [registerDoSEQ()] (http://stackoverflow.com/questions/25097729/un-register-a-doparallel-cluster) Do NOT mix variables. Do NOT randomly copy/paste code examples (like my own code snippets). Clean up after you(r) code in R. Remove all your unused objects with remove(x) or here remove(cl) (does not help here). 
+**Solution:** Use [registerDoSEQ()](http://stackoverflow.com/questions/25097729/un-register-a-doparallel-cluster) Do NOT mix variables. Do NOT randomly copy/paste code examples (like my own code snippets). Clean up after you(r) code in R. Remove all your unused objects with remove(x) or here remove(cl) (does not help here). 
 
 ----
 ### R MSMPI.dll is missing
@@ -298,7 +298,7 @@ stopCluster(cl)
 
 **Solution:**: Do not crated parallel socket clusters > 128 nodes in R (2015). Nope. There is no reason to own clusters with more than 128 threads, also I see no use for hard disks with more than 4 TByte and computers with more than 4 CPUs..
 
-Yeah, I hear you. I know, there is no Samsung [SSD with 16 TByte] (http://arstechnica.com/gadgets/2015/08/samsung-unveils-2-5-inch-16tb-ssd-the-worlds-largest-hard-drive/) (2015), there is no Windows Server OS that supports more than [640 logical processors] (http://blogs.technet.com/b/matthts/archive/2012/10/14/windows-server-sockets-logical-processors-symmetric-multi-threading.aspx) and certainly no CPU with more than [200 threads] (http://www.intel.com/XeonPhi) plus no R support.  
+Yeah, I hear you. I know, there is no Samsung [SSD with 16 TByte](http://arstechnica.com/gadgets/2015/08/samsung-unveils-2-5-inch-16tb-ssd-the-worlds-largest-hard-drive/) (2015), there is no Windows Server OS that supports more than [640 logical processors](http://blogs.technet.com/b/matthts/archive/2012/10/14/windows-server-sockets-logical-processors-symmetric-multi-threading.aspx) and certainly no CPU with more than [200 threads](http://www.intel.com/XeonPhi) plus no R support.  
 
 ----
 ### Error Error in summary.connection(connection) : invalid connection
