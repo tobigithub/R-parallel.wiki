@@ -100,7 +100,7 @@ The table above basically shows that for an estimated 1000 samples of the faahKO
 
 **Additional material**: 
 
-* [snow](https://cran.r-project.org/web/packages/snow/) and [xcms] (https://bioconductor.org/packages/release/bioc/html/xcms.html) - the packages used here
+* [snow](https://cran.r-project.org/web/packages/snow/) and [xcms](https://bioconductor.org/packages/release/bioc/html/xcms.html) - the packages used here
 * [IPO](https://github.com/glibiseller/IPO) - for using design of experiment to optimize XCMS parameters
 * [metabonexus](http://www.sph.nus.edu.sg/index.php/research-services/research-centres/ceohr/metabonexus) - for optimized LC and GC XCMS parameters
 * [MetaXCMS](http://www.nature.com/nprot/journal/v7/n3/full/nprot.2011.454.html) - contains recommendations for QTOF and Orbitraps
