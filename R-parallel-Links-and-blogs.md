@@ -8,8 +8,6 @@ Photo: [(Alan Cleaver@Flickr)](https://www.flickr.com/photos/alancleaver/2378525
 
 *  **[R High Performance Programming](https://www.packtpub.com/application-development/r-high-performance-programming)** - A book by: Aloysius Lim, William Tjhi. Code examples from the book can be found [here](https://github.com/r-high-performance-programming/rhpp-2015).
 
---
-
 * [High Performance Computing with R](https://cran.r-project.org/web/views/HighPerformanceComputing.html) - An overview of different R packages and explicit parallelism, implicit parallelism, grid computing, MapReduce and HaDOOP and applications. 
 
 * [A brief foray into parallel processing with R](https://beckmw.wordpress.com/2014/01/21/a-brief-foray-into-parallel-processing-with-r/) - BlogPost
