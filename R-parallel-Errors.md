@@ -6,7 +6,7 @@ BTW, big lie, "WINDOWS" never notified me when there was a solution available. (
 
 Reality check, this has not much to do with Windows itself (besides the DLL hell) but rather sloppy programming and missing unit, version and dependency testing of R packages by multiple authors. The **R dependency hell** is especially unfortunate. Each package that depends on multiple other packages is doomed to fail, if one of the weakest links is failing. The **R versioning hell** adds another dimension, because updated R packages (good) may increase error rates due to incompatibility in older versions. In principle that only could be solved by authoritative code review and testing of all (in-)dependent functions.
 
-The dilemma is of course: do we want a fireworks of new and exciting functions, quickly and widely available? Yes! On the other hand this will lead to incompatibilities, errors, crashes, versioning hell, dependency hell and other issues because of untested code. So here we go, a loose collection of a few R parallel errors.
+The dilemma is of course: do we want fireworks of new and exciting functions, quickly and widely available? Yes! On the other hand this will lead to incompatibilities, errors, crashes, versioning hell, dependency hell and other issues because of untested code. So here we go, a loose collection of a few R parallel errors.
 
 ---
 
