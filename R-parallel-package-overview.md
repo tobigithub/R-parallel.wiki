@@ -19,8 +19,9 @@ I understand that parallel packages that support large clusters have other requi
 | 8   | [doMPI](https://cran.r-project.org/web/packages/doMPI/index.html)              | N     | Y        | Y      | Foreach parallel for Rmpi|[281](https://github.com/search?l=r&q=%22library%28doMPI%29%22&ref=searchresults&type=Code&utf8=%E2%9C%93) |
 | 9  | [doRNG](https://cran.r-project.org/web/packages/doRNG/index.html)             | Y     | Y       | Y     | parallel foreach loops|[267](https://github.com/search?l=r&q=%22library%28doRNG%29%22&ref=searchresults&type=Code&utf8=%E2%9C%93) |
 | 11  | [Rth](https://github.com/Rth-org/Rth)               | -   | Y     | Y   | allows CUDA and OpenMP |[18](https://github.com/search?l=r&q=%22library%28Rth%29%22&ref=searchresults&type=Code&utf8=%E2%9C%93)|
-| 12  | rvpm               | -   | -     | -   | removed from CRAN (do not use) |
-| 13  | multicore          | -   | -     | -   | removed from CRAN (do not use) |
+| 12  | future             | -   | -     | -   | [179](https://github.com/search?l=R&q=%22library%28future%29%22&type=Code&utf8=%E2%9C%93) |
+| 13  | rvpm               | -   | -     | -   | removed from CRAN (do not use) |
+| 14  | multicore          | -   | -     | -   | removed from CRAN (do not use) |
 
 **Which library to use for Windows?** I think the R core library(parallel) and the library(doParallel), library(doSNOW) were the least painful to install and almost worked out of the box. 
 
